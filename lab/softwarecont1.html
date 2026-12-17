@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Ollama调用 - 方飞鸿的主页</title>
+        <title>软件 - HelioFun&#x27;s Blog</title>
 
 
         <!-- Custom HTML head -->
@@ -34,10 +34,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-2e7c5d07.js";
+            window.path_to_searchindex_js = "../searchindex-2f527856.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-54b010ba.js"></script>
+        <script src="../toc-f743316b.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -136,7 +136,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">方飞鸿的主页</h1>
+                    <h1 class="menu-title">HelioFun&#x27;s Blog</h1>
 
                     <div class="right-buttons">
                         <a href="../print.html" title="Print this book" aria-label="Print this book">
@@ -173,110 +173,17 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="mac本地大模型ollama命令"><a class="header" href="#mac本地大模型ollama命令">mac本地大模型ollama命令</a></h1>
-<p>一、基础完整流程（日常标准操作）</p>
-<ol>
-<li>确认后台服务开启（只需开机执行一次）</li>
-</ol>
-<pre><code class="language-zsh">brew services start ollama
-</code></pre>
-<p>关闭服务：</p>
-<pre><code class="language-zsh">brew services stop ollama
-</code></pre>
-<ol start="2">
-<li>进入交互式对话（最常用）</li>
-</ol>
-<pre><code class="language-zsh">ollama run qwen3:8b
-</code></pre>
-<p>出现 &gt;&gt;&gt; 就可以持续聊天</p>
-<p>• /bye 退出对话，释放模型内存</p>
-<p>• /help 查看终端内置指令</p>
-<ol start="3">
-<li>单次提问（不进入持续对话，用完立刻释放）</li>
-</ol>
-<pre><code class="language-zsh">ollama run qwen3:8b "大一医学生如何联系导师进课题组"
-</code></pre>
-<hr>
-<p>二、高频日常终端命令整理</p>
-<p>📦 模型管理
-查看本地所有已下载模型</p>
-<pre><code class="language-zsh">ollama list
-</code></pre>
-<p>下载模型</p>
-<pre><code class="language-zsh">ollama pull qwen3:8b
-</code></pre>
-<p>删除模型（释放硬盘）</p>
-<pre><code class="language-zsh">ollama rm qwen3:8b
-</code></pre>
-<p>查看模型参数信息</p>
-<pre><code class="language-zsh">ollama show qwen3:8b
-</code></pre>
-<p>⚙️ 运行监控
-查看当前正在加载运行的模型</p>
-<pre><code class="language-zsh">ollama ps
-</code></pre>
-<p>停止正在运行的模型，立刻回收内存</p>
-<pre><code class="language-zsh">ollama stop qwen3:8b
-</code></pre>
-<hr>
-<p>三、两种启动模式区别（重点区分，避免混乱）</p>
-<ol>
-<li>
-<p>brew services start ollama
-✅ 后台常驻服务，关闭终端服务依然运行，推荐日常使用</p>
-</li>
-<li>
-<p>ollama serve
-前台运行服务，关掉终端窗口服务直接终止，仅用于调试，不要日常用</p>
-</li>
-</ol>
-<p>四、适合你16G Mac：带内存优化临时启动</p>
-<p>如果你不想用brew常驻，前台启动带上优化参数：
-OLLAMA_FLASH_ATTENTION=“1” OLLAMA_KV_CACHE_TYPE=“q8_0” ollama serve
-五、实用小技巧</p>
-<ol>
-<li>不要长期挂着模型占用内存
-不用AI时执行：
-ollama stop qwen3:8b</li>
-<li>想直接把回答保存成文本
-ollama run qwen3:8b “总结噬菌体癌症治疗进展” &gt; answer.txt
-六、最简日常工作流（直接照抄使用）
-开机首次执行</li>
-</ol>
-<pre><code class="language-zsh">brew services start ollama
-</code></pre>
-<p>开启对话</p>
-<pre><code class="language-zsh">ollama run qwen3:8b
-</code></pre>
-<p>使用完毕退出对话</p>
-<blockquote>
-<p>/bye</p>
-</blockquote>
-<h1 id="长时间不用释放模型内存"><a class="header" href="#长时间不用释放模型内存">长时间不用，释放模型内存</a></h1>
-<pre><code class="language-zsh">ollama stop qwen3:8b
-</code></pre>
-<ol>
-<li>
-<p>所有模型文件默认存放路径（Mac Apple Silicon）
-~/.ollama/models</p>
-</li>
-<li>
-<p>如果局域网平板/手机访问本机AI，我可以给你局域网开放配置指令；</p>
-</li>
-<li>
-<p>OpenWebUI下载模型 ≡ ollama pull，图形界面操作不需要敲命令。</p>
-</li>
-</ol>
+                        <h1 id="必不可少的软件技能"><a class="header" href="#必不可少的软件技能">必不可少的软件技能</a></h1>
 
                     </main>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
-                            <a rel="prev" href="../notes/Markdown.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                            <a rel="prev" href="../lab/software_set.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
                                 <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
 
-                            <a rel="next prefetch" href="../notes/terminal&amp;brew.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                            <a rel="next prefetch" href="../lab/Pymol作图入门.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
                                 <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                             </a>
 
@@ -286,11 +193,11 @@ ollama run qwen3:8b “总结噬菌体癌症治疗进展” &gt; answer.txt
             </div>
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
-                    <a rel="prev" href="../notes/Markdown.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                    <a rel="prev" href="../lab/software_set.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
                         <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
 
-                    <a rel="next prefetch" href="../notes/terminal&amp;brew.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                    <a rel="next prefetch" href="../lab/Pymol作图入门.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
                         <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                     </a>
             </nav>

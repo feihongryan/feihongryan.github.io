@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>R语言笔记 - 方飞鸿的主页</title>
+        <title>AlphaFold - HelioFun&#x27;s Blog</title>
 
 
         <!-- Custom HTML head -->
@@ -34,10 +34,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-2e7c5d07.js";
+            window.path_to_searchindex_js = "../searchindex-2f527856.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-54b010ba.js"></script>
+        <script src="../toc-f743316b.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -136,7 +136,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">方飞鸿的主页</h1>
+                    <h1 class="menu-title">HelioFun&#x27;s Blog</h1>
 
                     <div class="right-buttons">
                         <a href="../print.html" title="Print this book" aria-label="Print this book">
@@ -173,272 +173,63 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="r语言笔记集合"><a class="header" href="#r语言笔记集合">R语言笔记集合</a></h1>
-<h2 id="什么是r语言"><a class="header" href="#什么是r语言">什么是R语言？</a></h2>
-<blockquote>
-<p>R语言是一种专为统计计算、数据可视化和数据分析而设计的编程语言，自1993年诞生以来，已广泛应用于多个领域。以下是R语言的主要功能和应用场景，分门别类说明：</p>
-</blockquote>
-<hr>
-<h3 id="1-统计分析与建模"><a class="header" href="#1-统计分析与建模"><strong>1. 统计分析与建模</strong></a></h3>
-<ul>
-<li><strong>基础统计方法</strong>：
-<ul>
-<li>假设检验（t检验、卡方检验等）</li>
-<li>回归分析（线性回归、逻辑回归、多元回归）</li>
-<li>方差分析（ANOVA）</li>
-<li>时间序列分析（ARIMA、季节性分解）</li>
-</ul>
-</li>
-<li><strong>高级统计方法</strong>：
-<ul>
-<li>非参数方法（如Kruskal-Wallis检验）</li>
-<li>贝叶斯统计（使用<code>rstan</code>、<code>brms</code>等包）</li>
-<li>机器学习（如随机森林、支持向量机）</li>
-</ul>
-</li>
-<li><strong>工具包</strong>：
-<ul>
-<li><code>stats</code>（基础统计）</li>
-<li><code>lme4</code>（混合效应模型）</li>
-<li><code>survival</code>（生存分析）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="2-数据可视化"><a class="header" href="#2-数据可视化"><strong>2. 数据可视化</strong></a></h3>
-<ul>
-<li><strong>核心功能</strong>：
-<ul>
-<li>生成高质量图表（折线图、散点图、直方图、箱线图等）</li>
-<li>动态交互式可视化（使用<code>plotly</code>、<code>shiny</code>）</li>
-</ul>
-</li>
-<li><strong>流行工具</strong>：
-<ul>
-<li><code>ggplot2</code>（语法灵活，支持分面、主题定制）</li>
-<li><code>lattice</code>（多变量数据可视化）</li>
-<li><code>gganimate</code>（动态图表）</li>
-</ul>
-</li>
-<li><strong>应用场景</strong>：
-<ul>
-<li>探索性数据分析（EDA）</li>
-<li>报告中的图表生成（R Markdown）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="3-数据处理与清洗"><a class="header" href="#3-数据处理与清洗"><strong>3. 数据处理与清洗</strong></a></h3>
-<ul>
-<li><strong>数据操作</strong>：
-<ul>
-<li>使用<code>dplyr</code>、<code>tidyverse</code>进行数据筛选、排序、分组、聚合</li>
-<li>用<code>tidyr</code>处理缺失值、重塑数据（如长格式转宽格式）</li>
-</ul>
-</li>
-<li><strong>数据导入/导出</strong>：
-<ul>
-<li>读取CSV、Excel、数据库（<code>readr</code>、<code>sqldf</code>、<code>RMySQL</code>）</li>
-<li>导出为PDF、PNG、Excel等格式</li>
-</ul>
-</li>
-<li><strong>大数据处理</strong>：
-<ul>
-<li><code>data.table</code>（高效处理大型数据集）</li>
-<li><code>arrow</code>（支持Parquet、Feather等格式）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="4-机器学习与数据挖掘"><a class="header" href="#4-机器学习与数据挖掘"><strong>4. 机器学习与数据挖掘</strong></a></h3>
-<ul>
-<li><strong>监督学习</strong>：
-<ul>
-<li>分类（逻辑回归、随机森林、XGBoost）</li>
-<li>回归（线性回归、岭回归、Lasso）</li>
-</ul>
-</li>
-<li><strong>无监督学习</strong>：
-<ul>
-<li>聚类（K-means、DBSCAN）</li>
-<li>降维（PCA、t-SNE）</li>
-</ul>
-</li>
-<li><strong>工具包</strong>：
-<ul>
-<li><code>caret</code>（统一机器学习流程）</li>
-<li><code>randomForest</code>、<code>xgboost</code>、<code>kernlab</code></li>
-<li><code>mlr</code>（机器学习框架）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="5-数据科学与商业分析"><a class="header" href="#5-数据科学与商业分析"><strong>5. 数据科学与商业分析</strong></a></h3>
-<ul>
-<li><strong>业务场景</strong>：
-<ul>
-<li>客户细分（聚类分析）</li>
-<li>市场篮子分析（关联规则挖掘）</li>
-<li>预测建模（如销售预测、客户流失预测）</li>
-</ul>
-</li>
-<li><strong>工具集成</strong>：
-<ul>
-<li>与数据库（如PostgreSQL、MySQL）连接</li>
-<li>与Python（通过<code>reticulate</code>包）混合编程</li>
-<li>生成可交互的仪表盘（<code>shiny</code>）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="6-生物信息学与基因组学"><a class="header" href="#6-生物信息学与基因组学"><strong>6. 生物信息学与基因组学</strong></a></h3>
-<ul>
-<li><strong>核心应用</strong>：
-<ul>
-<li>基因表达数据分析（如微阵列、RNA-seq）</li>
-<li>基因组数据可视化（如基因注释、变异分析）</li>
-<li>差异表达分析（使用<code>limma</code>、<code>edgeR</code>）</li>
-</ul>
-</li>
-<li><strong>资源</strong>：
-<ul>
-<li>Bioconductor（R的生物信息学专用包）</li>
-<li>与NGS数据处理工具（如<code>Bioconductor</code>、<code>DESeq2</code>）集成</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="7-金融分析"><a class="header" href="#7-金融分析"><strong>7. 金融分析</strong></a></h3>
-<ul>
-<li><strong>应用场景</strong>：
-<ul>
-<li>风险管理（VaR、压力测试）</li>
-<li>投资组合优化（均值-方差模型）</li>
-<li>金融时间序列分析（如<code>quantmod</code>、<code>PerformanceAnalytics</code>）</li>
-</ul>
-</li>
-<li><strong>工具包</strong>：
-<ul>
-<li><code>rugarch</code>（GARCH模型）</li>
-<li><code>fGarch</code>（金融时间序列分析）</li>
-<li><code>PortfolioAnalytics</code>（投资组合优化）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="8-教育与科研"><a class="header" href="#8-教育与科研"><strong>8. 教育与科研</strong></a></h3>
-<ul>
-<li><strong>学术研究</strong>：
-<ul>
-<li>社会科学（如心理学、经济学）</li>
-<li>医学研究（临床试验数据分析）</li>
-<li>人文数据分析（如文本挖掘）</li>
-</ul>
-</li>
-<li><strong>教学工具</strong>：
-<ul>
-<li>用于统计课程教学（如R Markdown生成报告）</li>
-<li>生成教学案例（如模拟实验）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="9-报告生成与自动化"><a class="header" href="#9-报告生成与自动化"><strong>9. 报告生成与自动化</strong></a></h3>
-<ul>
-<li><strong>R Markdown</strong>：
-<ul>
-<li>将代码、文本、图表整合为PDF、HTML、Word文档</li>
-<li>支持LaTeX和Markdown语法</li>
-</ul>
-</li>
-<li><strong>自动化报告</strong>：
-<ul>
-<li>定期生成分析报告（如每日销售数据汇总）</li>
-<li>与邮件系统集成（如通过<code>gmailr</code>发送报告）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="10-其他领域"><a class="header" href="#10-其他领域"><strong>10. 其他领域</strong></a></h3>
-<ul>
-<li><strong>自然语言处理（NLP）</strong>：
-<ul>
-<li>文本情感分析（使用<code>tm</code>、<code>quanteda</code>）</li>
-<li>关键词提取（如<code>tm</code>包）</li>
-</ul>
-</li>
-<li><strong>网络分析</strong>：
-<ul>
-<li>社交网络分析（使用<code>igraph</code>）</li>
-<li>节点度、中心性等指标计算</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="r语言的优势"><a class="header" href="#r语言的优势"><strong>R语言的优势</strong></a></h3>
-<ul>
-<li><strong>统计功能强大</strong>：专为统计分析设计，内置大量统计方法。</li>
-<li><strong>社区资源丰富</strong>：CRAN（Comprehensive R Archive Network）拥有超过10,000个包。</li>
-<li><strong>可视化能力卓越</strong>：<code>ggplot2</code>等工具能生成高质量图表。</li>
-<li><strong>学术与科研支持</strong>：广泛应用于学术研究和论文发表。</li>
-</ul>
-<hr>
-<h3 id="适用场景总结"><a class="header" href="#适用场景总结"><strong>适用场景总结</strong></a></h3>
+                        <h1 id="alpha-fold-3实操"><a class="header" href="#alpha-fold-3实操">Alpha Fold 3实操</a></h1>
+<h2 id="一个-entity-就相当于一条链或多条完全相同的链点--add-entity-就行"><a class="header" href="#一个-entity-就相当于一条链或多条完全相同的链点--add-entity-就行">一个 Entity 就相当于一条链（或多条完全相同的链），点 <strong>“+ Add entity”</strong> 就行</a></h2>
+<p>对于由 A、B、C 三条<strong>不同序列</strong>组成的复合物，就是建 3 个 entity：</p>
+<p><strong>操作步骤</strong></p>
+<ol>
+<li>第 1 行：<code>Entity type = Protein</code>，<code>Copies = 1</code>，在右边框里贴 <strong>chain A</strong> 的序列。</li>
+<li>点左下 <strong><code>+ Add entity</code></strong> → 出现第 2 行，同样选 Protein、Copies 1，贴 <strong>chain B</strong> 序列。</li>
+<li>再点一次 <strong><code>+ Add entity</code></strong> → 第 3 行贴 <strong>chain C</strong> 序列。</li>
+<li>顺序决定链字母：<strong>第 1 个 entity = 链 A，第 2 个 = 链 B，第 3 个 = 链 C</strong>。如果顺序填错，拖每行左侧的 ⠿⠿ 六点手柄上下移动即可调整，输出 mmCIF 会跟随这个顺序。</li>
+<li>点 <strong><code>Continue and preview job</code></strong> → 预览页会列出 3 条 entity 及其链分配，<strong>在这里核对一遍链和序列的对应关系</strong>，再点 <code>Confirm and submit job</code>。</li>
+</ol>
+<p><strong>更快的做法（推荐）</strong>：把 3 条 FASTA 按顺序拼在一起，一次性粘到第一个输入框里；Server 会自动识别 FASTA 格式、拆成多个 entity，还会自动判断该条序列是 protein、DNA 还是 RNA（<a href="https://www.ebi.ac.uk/training/online/courses/alphafold/alphafold-3-and-alphafold-server/alphafold-server-your-gateway-to-alphafold-3/a-step-by-step-guide-to-generating-predictions-with-alphafold-server/">EBI 官方教程</a>）。粘贴后，你要检查行数和顺序是否正确。</p>
+<pre><code>&gt;A
+MSTN...（A 序列）
+&gt;B
+MGSS...（B 序列）
+&gt;C
+MKTA...（C 序列）
+</code></pre>
+<p><strong>两个最容易搞错、也最重要的一点</strong></p>
 <div class="table-wrapper">
 <table>
 <thead>
-<tr><th>领域</th><th>R语言适用性</th></tr>
+<tr><th>情况</th><th>正确填法</th></tr>
 </thead>
 <tbody>
-<tr><td>统计分析</td><td>✅ 高度适用（核心领域）</td></tr>
-<tr><td>数据可视化</td><td>✅ 强大（<code>ggplot2</code>等工具）</td></tr>
-<tr><td>机器学习</td><td>✅ 支持（需依赖第三方包）</td></tr>
-<tr><td>生物信息学</td><td>✅ 领先（Bioconductor项目）</td></tr>
-<tr><td>金融分析</td><td>✅ 支持（时间序列、风险模型）</td></tr>
-<tr><td>教育/科研</td><td>✅ 广泛使用（统计课程、学术研究）</td></tr>
-<tr><td>数据清洗/处理</td><td>✅ 高效（<code>dplyr</code>、<code>tidyverse</code>）</td></tr>
+<tr><td>三条链序列<strong>各不相同</strong>（异源三聚体 A/B/C）</td><td>3 个 entity，每个 <code>Copies = 1</code></td></tr>
+<tr><td>三条链序列<strong>完全相同</strong>（同源三聚体 A/A/A）</td><td>1 个 entity，<code>Copies = 3</code></td></tr>
+<tr><td>混合，如 A₂B₂</td><td>2 个 entity：A 的 <code>Copies=2</code>、B 的 <code>Copies=2</code></td></tr>
 </tbody>
 </table>
 </div>
-<hr>
-<h3 id="与其他语言的对比"><a class="header" href="#与其他语言的对比"><strong>与其他语言的对比</strong></a></h3>
+<h2 id="常见问题提醒"><a class="header" href="#常见问题提醒">常见问题提醒</a></h2>
 <ul>
-<li><strong>Python</strong>：R在统计和可视化上更专精，而Python在通用编程、大数据处理（如Spark）上更强大。</li>
-<li><strong>SQL</strong>：R更适合复杂分析，而SQL更适合数据查询和数据库操作。</li>
+<li><strong>别把三条序列直接首尾相连，塞进同一个框</strong>。界面会把它当成一条连续的链，A 链和 B 链之间会被硬接上，跑出来的结构没有意义。</li>
+<li><strong>只能使用 20 种标准单字母氨基酸</strong>。序列里出现 <code>B/J/O/U/X/Z</code> 会被拒绝。DNA 用 ACGT，RNA 用 ACGU；DNA 和 RNA 的 entity 是<strong>单链</strong>概念，如果要建双链，先用 DNA entity，再在右侧 ⋮ 菜单里选 <code>+ Reverse complement</code> 自动加互补链。</li>
+<li><strong>总量 ≤ 5,000 tokens</strong>（截图里那条说明），每条链的拷贝数量也会计入总长，超了无法提交。</li>
+<li><strong>网页版不能把链名自定义成 H/L</strong>。链 ID 由输入顺序自动分配为 A、B、C…… 如果一定要自定义链 ID（例如抗体 H/L 链）或批量提交，可以用右上角的 <strong><code>Upload JSON</code></strong>（JSON 里每条序列带 <code>id</code> 字段指定链名），格式见 Server 的 FAQ。</li>
+<li>每条 entity 的 ⋮ 菜单还能加 <strong>PTM（磷酸化、糖基化等）</strong>、改化学修饰。注意：一旦保存了 PTM，这条链的序列就不能再编辑了。</li>
 </ul>
-<hr>
-<h3 id="学习资源推荐"><a class="header" href="#学习资源推荐"><strong>学习资源推荐</strong></a></h3>
+<h2 id="提交后怎么判断组合对不对"><a class="header" href="#提交后怎么判断组合对不对">提交后怎么判断“组合对不对”</a></h2>
+<p>预测结果里 <strong>chain A/B/C 与输入顺序一一对应</strong>。重点看两个指标：</p>
 <ul>
-<li><strong>书籍</strong>：
-<ul>
-<li>《R for Data Science》（Hadley Wickham）</li>
-<li>《The Art of R Programming》（Norman Matloff）</li>
+<li><strong>ipTM</strong>（复合物才有）：低于 ~0.6 基本说明三条链之间没有可信的相互作用界面；</li>
+<li><strong>PAE 图</strong>：看 A-B、A-C、B-C 三个跨链区块是否发绿（置信度高）。</li>
 </ul>
-</li>
-<li><strong>在线课程</strong>：
-<ul>
-<li>Coursera（R课程）</li>
-<li>DataCamp（交互式R学习）</li>
-</ul>
-</li>
-<li><strong>社区</strong>：
-<ul>
-<li>R-bloggers（博客聚合）</li>
-<li>Stack Overflow（R问题解答）</li>
-</ul>
-</li>
-</ul>
-<p>R语言的灵活性和统计功能使其成为数据科学领域的核心工具之一，尤其适合需要深度统计分析和可视化的工作场景</p>
+<p>AF3 对任何输入都会“强行”输出一个复合物，所以链间是不是真的结合，只能靠 ipTM 和 PAE 判断。如果你本来就知道这三条链没有互作，只是想把三段序列各自建模，那更合理的做法是分 3 个 job 分别提交。</p>
 
                     </main>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
-                            <a rel="prev" href="../lab/software_set.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                            <a rel="prev" href="../lab/Pymol作图入门.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
                                 <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
 
-                            <a rel="next prefetch" href="../notes_for_r/R0.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                            <a rel="next prefetch" href="../lab/RFD4-Proteina.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
                                 <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                             </a>
 
@@ -448,11 +239,11 @@
             </div>
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
-                    <a rel="prev" href="../lab/software_set.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                    <a rel="prev" href="../lab/Pymol作图入门.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
                         <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
 
-                    <a rel="next prefetch" href="../notes_for_r/R0.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                    <a rel="next prefetch" href="../lab/RFD4-Proteina.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
                         <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                     </a>
             </nav>

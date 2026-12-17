@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>方飞鸿的主页</title>
+        <title>HelioFun&#x27;s Blog</title>
         <meta name="robots" content="noindex">
 
 
@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-2e7c5d07.js";
+            window.path_to_searchindex_js = "searchindex-2f527856.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-54b010ba.js"></script>
+        <script src="toc-f743316b.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -137,7 +137,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">方飞鸿的主页</h1>
+                    <h1 class="menu-title">HelioFun&#x27;s Blog</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
@@ -174,1395 +174,1074 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="简介"><a class="header" href="#简介">简介</a></h1>
-<p><strong>Hello!</strong></p>
-<h2 id="在这里发布学习笔记相关成果与文献等动态"><a class="header" href="#在这里发布学习笔记相关成果与文献等动态">在这里发布学习笔记,相关成果与文献等动态</a></h2>
-<hr>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/IMG_0025.jpg" alt="小猫咪"><span class="img-wrapper"><img src="images/IMG_0025.jpg" alt="小猫咪"></span></label></p>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="关于流程"><a class="header" href="#关于流程">关于流程</a></h1>
-<p>首先进入vscode，在文稿中打开mdbook-site</p>
-<p>1.本地预览</p>
-<pre><code class="language-bash">rm -rf book
-mdbook serve
-</code></pre>
-<p>后control+c关闭本地网址。</p>
-<p>2.以下为提交至git的命令</p>
-<pre><code class="language-bash">mdbook build
-git add .
-git commit -m "更新文档内容"
-git push origin main
-</code></pre>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/cats.jpg" alt="小猫咪们"><span class="img-wrapper"><img src="images/cats.jpg" alt="小猫咪们"></span></label></p>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="通用笔记合集"><a href="#通用笔记合集" class="header">通用笔记合集</a></h1>
-<h2 id="常用的一些操作"><a class="header" href="#常用的一些操作">常用的一些操作</a></h2>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="markdown集合"><a href="#markdown集合" class="header">Markdown集合</a></h1>
-<hr>
-<h2 id="-一基础语法"><a class="header" href="#-一基础语法">📝 一、基础语法</a></h2>
-<h3 id="1-标题"><a class="header" href="#1-标题">1. 标题</a></h3>
-<p>markdown</p>
-<pre><code class="language-markdown"># 一级标题
-## 二级标题
-### 三级标题
-#### 四级标题
-##### 五级标题
-###### 六级标题
-</code></pre>
-<h3 id="2-段落与换行"><a class="header" href="#2-段落与换行">2. 段落与换行</a></h3>
-<pre><code class="language-markdown">这是一个普通段落。
-
-这是第二行，注意前面没有空格。
-</code></pre>
-<h3 id="3-强调与删除线"><a class="header" href="#3-强调与删除线">3. 强调与删除线</a></h3>
-<pre><code class="language-markdown">**加粗文本**
-*斜体文本*
-***加粗斜体文本***
-~~删除线文本~~
-</code></pre>
-<p><strong>加粗文本</strong>
-<em>斜体文本</em>
-<em><strong>加粗斜体文本</strong></em>
-<del>删除线文本</del></p>
-<h3 id="4-列表"><a class="header" href="#4-列表">4. 列表</a></h3>
-<h4 id="无序列表"><a class="header" href="#无序列表">无序列表</a></h4>
-<pre><code class="language-markdown">- 项目1
-- 项目2
-  - 子项目1
-  - 子项目2
-</code></pre>
-<ul>
-<li>项目1</li>
-<li>项目2
-<ul>
-<li>子项目1</li>
-<li>子项目2</li>
-</ul>
-</li>
-</ul>
-<h4 id="有序列表"><a class="header" href="#有序列表">有序列表</a></h4>
-<pre><code class="language-markdown">1. 第一项
-2. 第二项
-3. 第三项
-</code></pre>
-<ol>
-<li>第一项</li>
-<li>第二项</li>
-<li>第三项</li>
-</ol>
-<h3 id="5-链接与图片"><a class="header" href="#5-链接与图片">5. 链接与图片</a></h3>
-<pre><code class="language-markdown">[链接文本](https://example.com)
-![替代文本](https://example.com/image.jpg)
-![示例](../example.jpg) #../表示回到上一级目录
-</code></pre>
-<p><a href="https://example.com">链接文本</a>
-<label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://example.com/image.jpg" alt="替代文本"><span class="img-wrapper"><img src="https://example.com/image.jpg" alt="替代文本"></span></label></p>
-<h3 id="6-分隔符"><a class="header" href="#6-分隔符">6. 分隔符</a></h3>
-<pre><code class="language-markdown">---
-</code></pre>
-<hr>
-<pre><code class="language-markdown">## 📌 二、代码与数学公式
-
-### 1. 代码块
-
-
-
-</code></pre>
-<pre><code class="language-python">def hello():
-    print("Hello, Markdown!")
-</code></pre>
-<h3 id="2-内联代码"><a class="header" href="#2-内联代码">2. 内联代码</a></h3>
-<pre><code class="language-markdown">这是内联代码：`print("Hello")`
-</code></pre>
-<pre><code>
-### 2. 内联代码
-```markdown
-这是内联代码：`print("Hello")`
-</code></pre>
-<h3 id="3-数学公式latex"><a class="header" href="#3-数学公式latex">3. 数学公式（LaTeX）</a></h3>
-<pre><code class="language-markdown">$$
-E = mc^2
-$$
-</code></pre>
-<hr>
-<h2 id="-三表格"><a class="header" href="#-三表格">📁 三、表格</a></h2>
-<pre><code class="language-markdown">| 列1 | 列2 | 列3 |
-|-----|-----|-----|
-| 数据1 | 数据2 | 数据3 |
-| 数据4 | 数据5 | 数据6 |
-</code></pre>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>列1</th><th>列2</th><th>列3</th></tr>
-</thead>
-<tbody>
-<tr><td>数据1</td><td>数据2</td><td>数据3</td></tr>
-</tbody>
-</table>
-</div>
-<hr>
-<h2 id="-四引用与块引用"><a class="header" href="#-四引用与块引用">📄 四、引用与块引用</a></h2>
-<pre><code class="language-markdown">&gt; 这是一个块引用。
-&gt; 它可以跨越多行。
-
-这是普通段落。
-</code></pre>
-<blockquote>
-<p>这是一个块引用。
-它可以跨越多行。</p>
-</blockquote>
-<p>这是普通段落。</p>
-<hr>
-<h2 id="-五其他功能"><a class="header" href="#-五其他功能">📈 五、其他功能</a></h2>
-<h3 id="1-转义字符"><a class="header" href="#1-转义字符">1. 转义字符</a></h3>
-<pre><code class="language-markdown">\*星号\* 会被转义为 *星号*
-</code></pre>
-<p>*星号* 会被转义为 <em>星号</em></p>
-<h3 id="2-自定义标题id"><a class="header" href="#2-自定义标题id">2. 自定义标题ID</a></h3>
-<pre><code class="language-markdown">## 标题 {#custom-id}
-</code></pre>
-<h2 id="custom-id"><a class="header" href="#custom-id">标题</a></h2>
-<h3 id="3-任务列表"><a class="header" href="#3-任务列表">3. 任务列表</a></h3>
-<pre><code class="language-markdown">- [ ] 未完成的任务
-- [x] 已完成的任务
-</code></pre>
-<ul>
-<li><input disabled="" type="checkbox"> 未完成的任务</li>
-<li><input disabled="" type="checkbox" checked=""> 已完成的任务</li>
-</ul>
-<hr>
-<h2 id="-六高级技巧"><a class="header" href="#-六高级技巧">🧠 六、高级技巧</a></h2>
-<h3 id="1-语法高亮需配合代码块"><a class="header" href="#1-语法高亮需配合代码块">1. 语法高亮（需配合代码块）</a></h3>
-<pre><code class="language-markdown">```python
-for i in range(10):
-    print(i)
-</code></pre>
-<pre><code class="language-python">for i in range(10):
-    print(i)
-</code></pre>
-<h3 id="2-多语言支持"><a class="header" href="#2-多语言支持">2. 多语言支持</a></h3>
-<pre><code class="language-markdown">```javascript
-console.log("Hello, Markdown!");
-</code></pre>
-<pre><code class="language-javascript">console.log("Hello, Markdown!");
-</code></pre>
-<h3 id="3-自动链接"><a class="header" href="#3-自动链接">3. 自动链接</a></h3>
-<pre><code class="language-markdown">```
-[https://example.com](https://example.com)
-```
-
-
-```markdown
-[https://example.com](https://example.com)
-</code></pre>
-<hr>
-<h2 id="-常见问题"><a class="header" href="#-常见问题">📌 常见问题</a></h2>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>问题</th><th>解决方案</th></tr>
-</thead>
-<tbody>
-<tr><td>为什么代码块没有高亮？</td><td>确保使用支持语法高亮的编辑器（如 VS Code、Typora）</td></tr>
-<tr><td>如何添加图片？</td><td>使用 <code>![替代文本](图片链接)</code> 格式</td></tr>
-<tr><td>如何让列表项缩进？</td><td>在列表项前添加空格（如 <code>- 子项</code>）</td></tr>
-</tbody>
-</table>
-</div>
-<hr>
-<h2 id="-参考文档"><a class="header" href="#-参考文档">📚 参考文档</a></h2>
-<ul>
-<li><a href="https://commonmark.org/">Markdown 官方语法指南</a></li>
-<li><a href="https://github.com/adam-p/markdown-here/wiki/Markdown-Here-API-Specification">GitHub Flavoured Markdown</a></li>
-</ul>
+                        <h1 id="abstract"><a class="header" href="#abstract">Abstract</a></h1>
+<p>可以在这里看到一些记录，一些想法，一些日常——包括音乐上的分享，guitar上的进展</p>
 <hr><div style="break-before: page; page-break-before: always;"></div>
-<h1 id="mac本地大模型ollama命令"><a class="header" href="#mac本地大模型ollama命令">mac本地大模型ollama命令</a></h1>
-<p>一、基础完整流程（日常标准操作）</p>
-<ol>
-<li>确认后台服务开启（只需开机执行一次）</li>
-</ol>
-<pre><code class="language-zsh">brew services start ollama
-</code></pre>
-<p>关闭服务：</p>
-<pre><code class="language-zsh">brew services stop ollama
-</code></pre>
-<ol start="2">
-<li>进入交互式对话（最常用）</li>
-</ol>
-<pre><code class="language-zsh">ollama run qwen3:8b
-</code></pre>
-<p>出现 &gt;&gt;&gt; 就可以持续聊天</p>
-<p>• /bye 退出对话，释放模型内存</p>
-<p>• /help 查看终端内置指令</p>
-<ol start="3">
-<li>单次提问（不进入持续对话，用完立刻释放）</li>
-</ol>
-<pre><code class="language-zsh">ollama run qwen3:8b "大一医学生如何联系导师进课题组"
-</code></pre>
-<hr>
-<p>二、高频日常终端命令整理</p>
-<p>📦 模型管理
-查看本地所有已下载模型</p>
-<pre><code class="language-zsh">ollama list
-</code></pre>
-<p>下载模型</p>
-<pre><code class="language-zsh">ollama pull qwen3:8b
-</code></pre>
-<p>删除模型（释放硬盘）</p>
-<pre><code class="language-zsh">ollama rm qwen3:8b
-</code></pre>
-<p>查看模型参数信息</p>
-<pre><code class="language-zsh">ollama show qwen3:8b
-</code></pre>
-<p>⚙️ 运行监控
-查看当前正在加载运行的模型</p>
-<pre><code class="language-zsh">ollama ps
-</code></pre>
-<p>停止正在运行的模型，立刻回收内存</p>
-<pre><code class="language-zsh">ollama stop qwen3:8b
-</code></pre>
-<hr>
-<p>三、两种启动模式区别（重点区分，避免混乱）</p>
-<ol>
-<li>
-<p>brew services start ollama
-✅ 后台常驻服务，关闭终端服务依然运行，推荐日常使用</p>
-</li>
-<li>
-<p>ollama serve
-前台运行服务，关掉终端窗口服务直接终止，仅用于调试，不要日常用</p>
-</li>
-</ol>
-<p>四、适合你16G Mac：带内存优化临时启动</p>
-<p>如果你不想用brew常驻，前台启动带上优化参数：
-OLLAMA_FLASH_ATTENTION=“1” OLLAMA_KV_CACHE_TYPE=“q8_0” ollama serve
-五、实用小技巧</p>
-<ol>
-<li>不要长期挂着模型占用内存
-不用AI时执行：
-ollama stop qwen3:8b</li>
-<li>想直接把回答保存成文本
-ollama run qwen3:8b “总结噬菌体癌症治疗进展” &gt; answer.txt
-六、最简日常工作流（直接照抄使用）
-开机首次执行</li>
-</ol>
-<pre><code class="language-zsh">brew services start ollama
-</code></pre>
-<p>开启对话</p>
-<pre><code class="language-zsh">ollama run qwen3:8b
-</code></pre>
-<p>使用完毕退出对话</p>
+<h1 id="博客"><a class="header" href="#博客">博客</a></h1>
+<h2 id="2026-09-02"><a class="header" href="#2026-09-02">2026-09-02</a></h2>
+<p><strong>#人生收获#</strong></p>
+<p>人真的应该多出去走走，一个地方有一个地方的风土人情和生活态度。与此同时，创造力与生活的无限可能，就更容易带来幸福。</p>
+<p>重塑了认知，更自信了。在异国他乡向前台提出需求，向服务员礼貌问好并点餐，那么已经没有什么交际场景会退缩了。</p>
+<p>人要学会保养、锻炼和打扮自己。不仅为自己，也为他人，为信仰，要过得精致些，“美”一些。</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="me-sound"><a class="header" href="#me-sound">Me Sound</a></h1>
+<h2 id="音乐嗜好"><a class="header" href="#音乐嗜好">音乐嗜好</a></h2>
+<p>摇滚乐迷，最爱RHCP和Pink Floyd——26.12.18</p>
+<h2 id="吉他练习"><a class="header" href="#吉他练习">吉他练习</a></h2>
 <blockquote>
-<p>/bye</p>
+<p>梦开始的地方</p>
 </blockquote>
-<h1 id="长时间不用释放模型内存"><a class="header" href="#长时间不用释放模型内存">长时间不用，释放模型内存</a></h1>
-<pre><code class="language-zsh">ollama stop qwen3:8b
-</code></pre>
-<ol>
-<li>
-<p>所有模型文件默认存放路径（Mac Apple Silicon）
-~/.ollama/models</p>
-</li>
-<li>
-<p>如果局域网平板/手机访问本机AI，我可以给你局域网开放配置指令；</p>
-</li>
-<li>
-<p>OpenWebUI下载模型 ≡ ollama pull，图形界面操作不需要敲命令。</p>
-</li>
-</ol>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="终端和homebrew"><a href="#终端和homebrew" class="header">终端和homebrew</a></h1>
-<p><strong>简单查看：按option+space进入Raycast控制台，找到brew，选择show installed再回车。即可看见已安装的插件与软件!</strong></p>
-<p>终端中直接输入</p>
-<pre><code class="language-zsh">==mole==
-</code></pre>
-<p>再选择<strong>clean</strong>，<strong>可清理磁盘，卸载软件，优化系统。</strong></p>
-<p>终端输入</p>
-<pre><code class="language-zsh">==mole status==
-</code></pre>
-<p>获得电脑基本信息与一只小猫。</p>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="使用conda部署nanobit"><a class="header" href="#使用conda部署nanobit">使用Conda部署NanoBiT</a></h1>
-<pre><code class="language-bash">https://github.com/SantiagoMille/germinal/blob/main/environment_setup.md
-</code></pre>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="r语言笔记集合"><a class="header" href="#r语言笔记集合">R语言笔记集合</a></h1>
-<h2 id="什么是r语言"><a class="header" href="#什么是r语言">什么是R语言？</a></h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PwHWmu7v7FY" frameborder="0" allowfullscreen=""></iframe>
 <blockquote>
-<p>R语言是一种专为统计计算、数据可视化和数据分析而设计的编程语言，自1993年诞生以来，已广泛应用于多个领域。以下是R语言的主要功能和应用场景，分门别类说明：</p>
+<p>第一段完整solo</p>
 </blockquote>
-<hr>
-<h3 id="1-统计分析与建模"><a class="header" href="#1-统计分析与建模"><strong>1. 统计分析与建模</strong></a></h3>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Fgp9NcMNRrs" frameborder="0" allowfullscreen=""></iframe>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="实验室"><a class="header" href="#实验室">实验室</a></h1>
+<p>AI+肿瘤免疫治疗，人工智能在肿瘤反应性T细胞鉴定、TCR-T细胞治疗及肿瘤精准医学中的创新应用。</p>
+<p>看情况上传学习过程中的实验步骤与心得。</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="必不可少的软件技能"><a class="header" href="#必不可少的软件技能">必不可少的软件技能</a></h1>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="pymol"><a class="header" href="#pymol">Pymol</a></h1>
+<h2 id="pymol作图入门"><a class="header" href="#pymol作图入门">Pymol作图入门</a></h2>
+<h3 id="基本界面"><a class="header" href="#基本界面"><strong>基本界面</strong></a></h3>
 <ul>
-<li><strong>基础统计方法</strong>：
+<li>点击 Wizard-&gt;Demo有一些示例</li>
+</ul>
+<h3 id="鼠标点击方法"><a class="header" href="#鼠标点击方法"><strong>鼠标点击方法</strong></a></h3>
+<ol>
+<li>按住鼠标左键任意移动可更改三维结构视图的角度；（如果转出了视野之外，右上角的Orient功能可以帮我们找回视野。）</li>
+<li>按住鼠标右键向上移动缩小视图，向下移动放大视图；</li>
+<li>按住鼠标滚轮移动可对三维结构进行上下左右移动；</li>
+<li>转动鼠标滚轮可更改视野的明暗程度</li>
+<li>一般的视图都是围绕整个结构的中心点进行旋转，如果想要视野中围绕某个分子进行旋转，只需要鼠标移动到该分子处，点击一下鼠标滚轮，此时该分子会自动移动到视野中心，然后就可以围绕该分子进行转动了。</li>
+<li>有些展现方式还有特殊的快捷方式展示，如下面的Sculpting视图，屏幕中也给出了快捷键的提示，通过<code>Ctrl</code> + <code>鼠标左键</code>点击某个原子可以进行拖动，或者<code>Ctrl</code> + <code>鼠标右键</code>点击某个化学键可以将结构围绕该化学键进行旋转</li>
+</ol>
+<h3 id="get-pdb功能"><a class="header" href="#get-pdb功能"><strong>Get PDB功能</strong></a></h3>
+<ol>
+<li>如果我们知道感兴趣的蛋白质的 PDB ID，可以直接点击 File -&gt; Get PDB… -&gt; 输入PDB ID，然后点击 Download，PyMOL会直接从PDB数据库中下载该蛋白并展示在软件中。</li>
+<li>另外我们也可以通过在下面的框中输入代码的方式获取，结果与鼠标点击是一样的。获取某个蛋白的命令是fetch，比如想要下载PDB ID为1P65的蛋白，直接输入<code>fetch 1P65</code>即可得到该蛋白的三维结构。</li>
+</ol>
+<h3 id="display"><a class="header" href="#display"><strong>Display</strong></a></h3>
 <ul>
-<li>假设检验（t检验、卡方检验等）</li>
-<li>回归分析（线性回归、逻辑回归、多元回归）</li>
-<li>方差分析（ANOVA）</li>
-<li>时间序列分析（ARIMA、季节性分解）</li>
+<li><strong>sequence</strong>可以展示氨基酸序列</li>
+<li><strong>sequence Mode</strong>可以改变序列的展示方式，如把氨基酸单字母改为三字母展示</li>
+<li><strong>background</strong> 更改背景颜色</li>
+<li><strong>stereo</strong> 展示立体效果</li>
 </ul>
-</li>
-<li><strong>高级统计方法</strong>：
+<h3 id="可视化"><a class="header" href="#可视化"><strong>可视化</strong></a></h3>
+<p>右侧是内部用户界面(Internal GUI)，其中上面部分叫对象面板，即显示在左侧视图中的对象。可以是多个PDB文件，也可以是1个PDB文件拆分成多个独立单元，比如加载了1个蛋白质复合物的PDB文件，可以把其中的小分子分离出来，分别展示蛋白与小分子然后对它们进行不同的操作。其中最后1个对象是一个标记对象，即展示出的图形的名字</p>
 <ul>
-<li>非参数方法（如Kruskal-Wallis检验）</li>
-<li>贝叶斯统计（使用<code>rstan</code>、<code>brms</code>等包）</li>
-<li>机器学习（如随机森林、支持向量机）</li>
+<li>我们可以通过鼠标点击各个对象来选择是否在窗口中展示该对象。需要注意的是每个对象名字必须不同，否则会被替换掉。</li>
+<li>蓝色框最下方一行为控制结构是否动态旋转的按钮， S 代表显示氨基酸序列，F代表全屏显示窗口。另外，空格键也可以控制结构是否运动。</li>
 </ul>
-</li>
-<li><strong>工具包</strong>：
+<h4 id="1对象面板"><a class="header" href="#1对象面板"><strong>（1）对象面板</strong></a></h4>
 <ul>
-<li><code>stats</code>（基础统计）</li>
-<li><code>lme4</code>（混合效应模型）</li>
-<li><code>survival</code>（生存分析）</li>
+<li>对象面板中有5个字母：A,S,H,L,C，分别代表了不同的可视化操作功能（Action，Show，Hide，Label，Color），鼠标左键点击相应的字母即出现下拉菜单，然后选择相应的功能即可进行不同的可视化操作。</li>
+<li>S功能中，这些参数的设置可以更改目标分子的展现效果，且每个功能的展示出来后是效果是叠加的，如果不想叠加只想更改至另一种展现方式，可以选择 S -&gt; as 中的相应功能。</li>
 </ul>
-</li>
-</ul>
-<hr>
-<h3 id="2-数据可视化"><a class="header" href="#2-数据可视化"><strong>2. 数据可视化</strong></a></h3>
+<h4 id="2标记氨基酸残基"><a class="header" href="#2标记氨基酸残基"><strong>（2）标记氨基酸残基</strong></a></h4>
 <ul>
-<li><strong>核心功能</strong>：
+<li>L功能可以给蛋白分子标记氨基酸残基的名称。如果想选定特定的残基，可展示出序列后，通过鼠标点击具体的某个氨基酸以选定，此时红色框中会出现一个新的名称为（sele）的对象，此时只要旋转该对象L功能中的一些参数即可实现氨基酸标记。</li>
+<li>如果想对标记的氨基酸字体、大小等进行更改，可以通过Setting-&gt;Label功能进行设置。其中，Label -&gt; Size 中 Point 单位代表字体的绝对大小，Angstrom 单位代表埃。当选择 Point 单位时，设置的字体大小不会随着我们图片放大或缩小。选择埃单位时，设置的字体大小会随着我们图片放大或缩小而变化。</li>
+<li>当我们显示氨基酸残基后，有时候残基会出现在结构上，此时我们也可以更改标签的位置。首先将鼠标位置移动到右侧面板的 3-Button Veiwing 上，鼠标左键点击可以在 3-Button Veiwing与3-Button Editing之间切换，我们使其显示为3-Button Editing模式。然后在左侧分子结构的窗口中，按住<code>Ctrl</code> + 鼠标左键点击并移动想要移动的残基对应的标签即可实现移动。（此时如果我们点击了化学键，会改变化学基团的结构，所以要小心操作，在移动完之后，记得切换回3-Button Veiwing模式，以避免对某些基团产生更改，因为有些更改即使<code>Ctrl</code> + <code>Z</code>也无法撤销，往往需要重新绘图。）</li>
+</ul>
+<h4 id="3实时保存"><a class="header" href="#3实时保存"><strong>（3）实时保存</strong></a></h4>
 <ul>
-<li>生成高质量图表（折线图、散点图、直方图、箱线图等）</li>
-<li>动态交互式可视化（使用<code>plotly</code>、<code>shiny</code>）</li>
+<li>通过点击Scene -&gt; Append 可以保存当前编辑好的视图，左下角会出现一个 001 的图标，当我们对当前视图进行了后续更改，点击该 001 图标，可以将编辑结果切换回 保存 001 时的编辑状态。</li>
 </ul>
-</li>
-<li><strong>流行工具</strong>：
+<h4 id="4颜色更换"><a class="header" href="#4颜色更换"><strong>（4）颜色更换</strong></a></h4>
+<p>对象面板中的C功能可以进行颜色更换。选定某个颜色后会有进一步更多的具体颜色可以选择。</p>
+<p>也可以按照某种模式来分布颜色：</p>
 <ul>
-<li><code>ggplot2</code>（语法灵活，支持分面、主题定制）</li>
-<li><code>lattice</code>（多变量数据可视化）</li>
-<li><code>gganimate</code>（动态图表）</li>
+<li>选择 by chain 中第一个选项可以设置蛋白中不同的肽链显示不同的颜色，可以更好地区分每个肽链的首尾。</li>
+<li>选择 by ss 代表按照氨基酸的二级结构进行颜色分布，可以选择螺旋(Helix)、片(sheet)、环(Loop)的不同颜色展示效果。</li>
+<li>选择 spectrum -&gt; b-factors可以设置按照 b-factor进行颜色分布。（b-factors，B因子也叫温度因子, B因子体现了晶体中原子电子密度的”模糊度”(diffusion)，B因子越高, “模糊度”越大, 相应部位的构象就越不稳定）</li>
 </ul>
-</li>
-<li><strong>应用场景</strong>：
+<h4 id="5突出显示残基"><a class="header" href="#5突出显示残基"><strong>（5）突出显示残基</strong></a></h4>
+<p>如果我们想要突出展示某个残基怎么办呢？</p>
 <ul>
-<li>探索性数据分析（EDA）</li>
-<li>报告中的图表生成（R Markdown）</li>
+<li>首先在图中点击该残基（或者按照前面说的显示序列后选择某个特定的残基），然后右侧面板中会出现一个新的对象(sele)，我们首先通过S功能将这个对象展示形式设置为另一种形式，比如棒状结构(Sticks)，</li>
+<li>接着在整个蛋白对应的对象点击C-&gt;by rep，可以分别对蛋白视图展示的分子与棒状视图展示的氨基酸赋予不同颜色。比如把棒状结构的残基设置为绿色，蛋白分子的卡通结构(Cartoon)设置为白色，就可以突出显示氨基酸残基了。</li>
+<li>我们还可以进一步给突出显示的氨基酸残基上的不同原子分布不同的颜色。首先选择整个蛋白元素对应的C功能，在 by rep中棒状结构的的颜色选择为unset，然后再在该氨基酸元素对应的C功能中选择 by element 设置一种颜色分布即可。（在 by element 的颜色选项中，CHNOS分别代表碳氢氮氧硫，各字母上显示的颜色即各原子会被分布的颜色，其中第一个选项没有C代表不改变C原子的颜色）</li>
 </ul>
-</li>
-</ul>
-<hr>
-<h3 id="3-数据处理与清洗"><a class="header" href="#3-数据处理与清洗"><strong>3. 数据处理与清洗</strong></a></h3>
+<h4 id="6静电力学视图"><a class="header" href="#6静电力学视图"><strong>（6）静电力学视图</strong></a></h4>
+<p>如下图通过点击对应蛋白对象的A-&gt;generate-&gt;vacuum electrostatics-&gt;protein contact potential(local)可以展示蛋白静电力学的视图。</p>
+<h4 id="7a功能"><a class="header" href="#7a功能"><strong>（7）A功能</strong></a></h4>
 <ul>
-<li><strong>数据操作</strong>：
+<li>A-&gt;rename object对每个对象进行改名；</li>
+<li>A-&gt;delete object可以删除某个对象</li>
+<li>A-&gt;copy to object，可以组合不同的对象到同一个元素中</li>
+</ul>
+<h4 id="8使用预设的绘图风格"><a class="header" href="#8使用预设的绘图风格"><strong>（8）使用预设的绘图风格</strong></a></h4>
+<p>A功能的preset中还有一些预设的绘图风格</p>
 <ul>
-<li>使用<code>dplyr</code>、<code>tidyverse</code>进行数据筛选、排序、分组、聚合</li>
-<li>用<code>tidyr</code>处理缺失值、重塑数据（如长格式转宽格式）</li>
+<li>点击模板中的 Scripted Animation模板，这是一个蛋白和小分子的复合物结构，现在想要展示蛋白和小分子的相互作用，首先通过A功能的 copy to object 将3个单独的对象组合到一起，接着选择组合后的元素的 A-&gt;preset-&gt;ligand sites-&gt;transparent surface。</li>
+<li>在这个的视图中，蛋白质与小分子结合位点的氨基酸都以棒状结构展示，结合位点的表面结构被展示出来且是透明的，黄色的虚线代表配体和蛋白之间的氢键作用力，此外还可以看到结合口袋的形状（有点像两边开口的通道结构）。</li>
+<li>点击S-&gt;surface，就可以看到这个蛋白复合物中间确实是开口的通道</li>
 </ul>
-</li>
-<li><strong>数据导入/导出</strong>：
+<h4 id="9画出氨基酸之间的作用力"><a class="header" href="#9画出氨基酸之间的作用力"><strong>（9）画出氨基酸之间的作用力</strong></a></h4>
+<p>如何自己画出氨基酸之间的氢键作用力呢？点击模板中的 Roving Detail模板，可以看到氨基酸（棒状结构），氨基酸之间的氢键作用力（黄色虚线）。接着我们取消展示右侧的rov_pc对象，自己画出这些氨基酸之间的氢键。</p>
 <ul>
-<li>读取CSV、Excel、数据库（<code>readr</code>、<code>sqldf</code>、<code>RMySQL</code>）</li>
-<li>导出为PDF、PNG、Excel等格式</li>
+<li>首先点击图中想要找出氢键作用力的氨基酸，然后在右侧出现的(sele)对象中依次选择A-&gt;find-&gt;polar contacts-&gt;with selection即可，其中polar contacts代表极性作用力，within selection表示展示选择的氨基酸互相之间的作用力。这样我们就自己画出了一些氢键。</li>
+<li>新画出的氢键会在右侧形成一个新的对象，我们接着就可以进一步对这个对象进行进一步操作。比如想展示氢键的长度，只需要针对该对象选择S-&gt;labels，就可以展示出键长，长度的单位为埃</li>
+<li>刚才点击图中某个位置选择的是整个氨基酸，如果我们只想选择某个原子，展示与它作用的其它原子之间的键，只需要在右侧下方的Selection功能右侧不断点击，当出现Atoms代表可以选择1个原子，然后再在出现的(sele)对象中选择A-&gt;find-&gt;polar contacts-&gt;to other atoms in object即可展示出来。（需要注意(sele)对象如果不改名的话当我们下次选择新的对象时会被覆盖；而且如果选中该对象时，再选择别的原子，会默认表示把该原子加入到这个对象中，因此如果我们想要创建1个新的对象，需要先点击黑色空白区或者取消选择当前对象）</li>
 </ul>
-</li>
-<li><strong>大数据处理</strong>：
+<h4 id="10画出键角角度"><a class="header" href="#10画出键角角度"><strong>（10）画出键角角度</strong></a></h4>
 <ul>
-<li><code>data.table</code>（高效处理大型数据集）</li>
-<li><code>arrow</code>（支持Parquet、Feather等格式）</li>
+<li>如果两个原子之间原本没有作用力，但我们想单纯展示出它的距离，只需要点击菜单中的Wizard-&gt;Measurement，然后选择想要画出距离的两个原子即可，画出后右侧面板中也会出现一个新的对象measure01</li>
+<li>如果我们想要测量某个键角的角度，还是在右侧出现的Measurement菜单中点击Distance，然后选择Angles，再选择图中某个键角对应的3个原子即可展示键角角度大小。</li>
+<li>类似的，如果选择的是Dihedrals而不是Angles，代表展示二面角，这时只需要点击某个二面角对应的4个原子即可。</li>
+<li>另外，Distance下方的New Measurements功能代表可以选择新绘制的测量是重新构建一个对象，还是与前一次画的对象组合成一个对象，还是覆盖前一个对象。</li>
+<li>需要注意所有键长角度等测量完成后需要点击下方的Done退出测量模式。</li>
 </ul>
-</li>
-</ul>
-<hr>
-<h3 id="4-机器学习与数据挖掘"><a class="header" href="#4-机器学习与数据挖掘"><strong>4. 机器学习与数据挖掘</strong></a></h3>
+<h4 id="11渲染"><a class="header" href="#11渲染"><strong>（11）渲染</strong></a></h4>
+<p>如果想要对绘制好的结果进行渲染导出，只需要点击右上角的Draw/Ray，设置图片的高度、宽度、DPI、背景是否透明，然后选择Ray(slow)即可渲染，渲染后如果可以的话可以直接导出图片。</p>
 <ul>
-<li><strong>监督学习</strong>：
-<ul>
-<li>分类（逻辑回归、随机森林、XGBoost）</li>
-<li>回归（线性回归、岭回归、Lasso）</li>
+<li>渲染前化学结构边缘有锯齿状，渲染后可以使图片更平滑。</li>
+<li>渲染后有些部位还会有阴影，如果想取消阴影的显示，只需要点击Setting-&gt;Rending-&gt;Shadows-&gt;None即可，然后重新渲染保存图片。</li>
 </ul>
-</li>
-<li><strong>无监督学习</strong>：
-<ul>
-<li>聚类（K-means、DBSCAN）</li>
-<li>降维（PCA、t-SNE）</li>
-</ul>
-</li>
-<li><strong>工具包</strong>：
-<ul>
-<li><code>caret</code>（统一机器学习流程）</li>
-<li><code>randomForest</code>、<code>xgboost</code>、<code>kernlab</code></li>
-<li><code>mlr</code>（机器学习框架）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="5-数据科学与商业分析"><a class="header" href="#5-数据科学与商业分析"><strong>5. 数据科学与商业分析</strong></a></h3>
-<ul>
-<li><strong>业务场景</strong>：
-<ul>
-<li>客户细分（聚类分析）</li>
-<li>市场篮子分析（关联规则挖掘）</li>
-<li>预测建模（如销售预测、客户流失预测）</li>
-</ul>
-</li>
-<li><strong>工具集成</strong>：
-<ul>
-<li>与数据库（如PostgreSQL、MySQL）连接</li>
-<li>与Python（通过<code>reticulate</code>包）混合编程</li>
-<li>生成可交互的仪表盘（<code>shiny</code>）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="6-生物信息学与基因组学"><a class="header" href="#6-生物信息学与基因组学"><strong>6. 生物信息学与基因组学</strong></a></h3>
-<ul>
-<li><strong>核心应用</strong>：
-<ul>
-<li>基因表达数据分析（如微阵列、RNA-seq）</li>
-<li>基因组数据可视化（如基因注释、变异分析）</li>
-<li>差异表达分析（使用<code>limma</code>、<code>edgeR</code>）</li>
-</ul>
-</li>
-<li><strong>资源</strong>：
-<ul>
-<li>Bioconductor（R的生物信息学专用包）</li>
-<li>与NGS数据处理工具（如<code>Bioconductor</code>、<code>DESeq2</code>）集成</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="7-金融分析"><a class="header" href="#7-金融分析"><strong>7. 金融分析</strong></a></h3>
-<ul>
-<li><strong>应用场景</strong>：
-<ul>
-<li>风险管理（VaR、压力测试）</li>
-<li>投资组合优化（均值-方差模型）</li>
-<li>金融时间序列分析（如<code>quantmod</code>、<code>PerformanceAnalytics</code>）</li>
-</ul>
-</li>
-<li><strong>工具包</strong>：
-<ul>
-<li><code>rugarch</code>（GARCH模型）</li>
-<li><code>fGarch</code>（金融时间序列分析）</li>
-<li><code>PortfolioAnalytics</code>（投资组合优化）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="8-教育与科研"><a class="header" href="#8-教育与科研"><strong>8. 教育与科研</strong></a></h3>
-<ul>
-<li><strong>学术研究</strong>：
-<ul>
-<li>社会科学（如心理学、经济学）</li>
-<li>医学研究（临床试验数据分析）</li>
-<li>人文数据分析（如文本挖掘）</li>
-</ul>
-</li>
-<li><strong>教学工具</strong>：
-<ul>
-<li>用于统计课程教学（如R Markdown生成报告）</li>
-<li>生成教学案例（如模拟实验）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="9-报告生成与自动化"><a class="header" href="#9-报告生成与自动化"><strong>9. 报告生成与自动化</strong></a></h3>
-<ul>
-<li><strong>R Markdown</strong>：
-<ul>
-<li>将代码、文本、图表整合为PDF、HTML、Word文档</li>
-<li>支持LaTeX和Markdown语法</li>
-</ul>
-</li>
-<li><strong>自动化报告</strong>：
-<ul>
-<li>定期生成分析报告（如每日销售数据汇总）</li>
-<li>与邮件系统集成（如通过<code>gmailr</code>发送报告）</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="10-其他领域"><a class="header" href="#10-其他领域"><strong>10. 其他领域</strong></a></h3>
-<ul>
-<li><strong>自然语言处理（NLP）</strong>：
-<ul>
-<li>文本情感分析（使用<code>tm</code>、<code>quanteda</code>）</li>
-<li>关键词提取（如<code>tm</code>包）</li>
-</ul>
-</li>
-<li><strong>网络分析</strong>：
-<ul>
-<li>社交网络分析（使用<code>igraph</code>）</li>
-<li>节点度、中心性等指标计算</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3 id="r语言的优势"><a class="header" href="#r语言的优势"><strong>R语言的优势</strong></a></h3>
-<ul>
-<li><strong>统计功能强大</strong>：专为统计分析设计，内置大量统计方法。</li>
-<li><strong>社区资源丰富</strong>：CRAN（Comprehensive R Archive Network）拥有超过10,000个包。</li>
-<li><strong>可视化能力卓越</strong>：<code>ggplot2</code>等工具能生成高质量图表。</li>
-<li><strong>学术与科研支持</strong>：广泛应用于学术研究和论文发表。</li>
-</ul>
-<hr>
-<h3 id="适用场景总结"><a class="header" href="#适用场景总结"><strong>适用场景总结</strong></a></h3>
+<h4 id="12调整透明度与选择obj之间界面互作的氨基酸残基"><a class="header" href="#12调整透明度与选择obj之间界面互作的氨基酸残基"><strong>(12)调整透明度与选择obj之间界面互作的氨基酸残基</strong></a></h4>
+<p>默认值都是 0.0（完全不透明）
+surface 表面</p>
+<pre><code>set transparency, 0.45, your_obj
+</code></pre>
+<p>cartoon 卡通</p>
+<pre><code>set cartoon_transparency, 0.2, your_obj
+</code></pre>
+<p>sphere 球</p>
+<pre><code>set sphere_transparency, 0.15, your_obj
+</code></pre>
+<p>stick 棍</p>
+<pre><code>set stick_transparency, 0.15, your_obj
+</code></pre>
+<p>例如：objA、objB 是两个 object 名字；常用截断 4 Å（重原子接触）；氢键常用 3.2～3.6 Å
+原理：选「距离另一对象小于 cutoff 的残基」</p>
+<pre><code>#### 选出 obj01 里和 obj02 在 3 Å 内的残基，命名 ifaceA
+select ifaceA, byres (obj01 within 3.0 of obj02)
+#### 反过来选 objB
+select ifaceB, byres (obj02 within 3.0 of obj01)
+#### 合并全部界面残基
+select iface_all, ifaceA or ifaceB
+• byres：只要残基任意一个原子落在距离内，就选中整个残基（就是你要的「互作氨基酸」）
+
+• within 4.0：常用接触阈值；氢键检测单独用 distance：
+distance hb, objA, objB, 3.6, mode=2
+	mode=2 专门识别极性接触 / 氢键
+</code></pre>
+<h4 id="图形界面点选"><a class="header" href="#图形界面点选">图形界面点选</a></h4>
+<p>右侧对象列表 A（操作按钮）→ Find → Polar Contacts → 选择「到另一个 object」，自动画出接触连线，再用右下角选择器切到 Residues，点连线附近残基手动选中、另存 selection。</p>
+<h4 id="常用配套绘图命令"><a class="header" href="#常用配套绘图命令">常用配套绘图命令</a></h4>
+<h5 id="界面残基显示棍模型上色"><a class="header" href="#界面残基显示棍模型上色">界面残基显示棍模型、上色</a></h5>
+<p>show sticks, iface_all
+color red, ifaceA
+color blue, ifaceB</p>
+<p>不显示surface</p>
+<pre><code class="language-pymol">hide surface, obj
+</code></pre>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="alpha-fold-3实操"><a class="header" href="#alpha-fold-3实操">Alpha Fold 3实操</a></h1>
+<h2 id="一个-entity-就相当于一条链或多条完全相同的链点--add-entity-就行"><a class="header" href="#一个-entity-就相当于一条链或多条完全相同的链点--add-entity-就行">一个 Entity 就相当于一条链（或多条完全相同的链），点 <strong>“+ Add entity”</strong> 就行</a></h2>
+<p>对于由 A、B、C 三条<strong>不同序列</strong>组成的复合物，就是建 3 个 entity：</p>
+<p><strong>操作步骤</strong></p>
+<ol>
+<li>第 1 行：<code>Entity type = Protein</code>，<code>Copies = 1</code>，在右边框里贴 <strong>chain A</strong> 的序列。</li>
+<li>点左下 <strong><code>+ Add entity</code></strong> → 出现第 2 行，同样选 Protein、Copies 1，贴 <strong>chain B</strong> 序列。</li>
+<li>再点一次 <strong><code>+ Add entity</code></strong> → 第 3 行贴 <strong>chain C</strong> 序列。</li>
+<li>顺序决定链字母：<strong>第 1 个 entity = 链 A，第 2 个 = 链 B，第 3 个 = 链 C</strong>。如果顺序填错，拖每行左侧的 ⠿⠿ 六点手柄上下移动即可调整，输出 mmCIF 会跟随这个顺序。</li>
+<li>点 <strong><code>Continue and preview job</code></strong> → 预览页会列出 3 条 entity 及其链分配，<strong>在这里核对一遍链和序列的对应关系</strong>，再点 <code>Confirm and submit job</code>。</li>
+</ol>
+<p><strong>更快的做法（推荐）</strong>：把 3 条 FASTA 按顺序拼在一起，一次性粘到第一个输入框里；Server 会自动识别 FASTA 格式、拆成多个 entity，还会自动判断该条序列是 protein、DNA 还是 RNA（<a href="https://www.ebi.ac.uk/training/online/courses/alphafold/alphafold-3-and-alphafold-server/alphafold-server-your-gateway-to-alphafold-3/a-step-by-step-guide-to-generating-predictions-with-alphafold-server/">EBI 官方教程</a>）。粘贴后，你要检查行数和顺序是否正确。</p>
+<pre><code>&gt;A
+MSTN...（A 序列）
+&gt;B
+MGSS...（B 序列）
+&gt;C
+MKTA...（C 序列）
+</code></pre>
+<p><strong>两个最容易搞错、也最重要的一点</strong></p>
 <div class="table-wrapper">
 <table>
 <thead>
-<tr><th>领域</th><th>R语言适用性</th></tr>
+<tr><th>情况</th><th>正确填法</th></tr>
 </thead>
 <tbody>
-<tr><td>统计分析</td><td>✅ 高度适用（核心领域）</td></tr>
-<tr><td>数据可视化</td><td>✅ 强大（<code>ggplot2</code>等工具）</td></tr>
-<tr><td>机器学习</td><td>✅ 支持（需依赖第三方包）</td></tr>
-<tr><td>生物信息学</td><td>✅ 领先（Bioconductor项目）</td></tr>
-<tr><td>金融分析</td><td>✅ 支持（时间序列、风险模型）</td></tr>
-<tr><td>教育/科研</td><td>✅ 广泛使用（统计课程、学术研究）</td></tr>
-<tr><td>数据清洗/处理</td><td>✅ 高效（<code>dplyr</code>、<code>tidyverse</code>）</td></tr>
+<tr><td>三条链序列<strong>各不相同</strong>（异源三聚体 A/B/C）</td><td>3 个 entity，每个 <code>Copies = 1</code></td></tr>
+<tr><td>三条链序列<strong>完全相同</strong>（同源三聚体 A/A/A）</td><td>1 个 entity，<code>Copies = 3</code></td></tr>
+<tr><td>混合，如 A₂B₂</td><td>2 个 entity：A 的 <code>Copies=2</code>、B 的 <code>Copies=2</code></td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="常见问题提醒"><a class="header" href="#常见问题提醒">常见问题提醒</a></h2>
+<ul>
+<li><strong>别把三条序列直接首尾相连，塞进同一个框</strong>。界面会把它当成一条连续的链，A 链和 B 链之间会被硬接上，跑出来的结构没有意义。</li>
+<li><strong>只能使用 20 种标准单字母氨基酸</strong>。序列里出现 <code>B/J/O/U/X/Z</code> 会被拒绝。DNA 用 ACGT，RNA 用 ACGU；DNA 和 RNA 的 entity 是<strong>单链</strong>概念，如果要建双链，先用 DNA entity，再在右侧 ⋮ 菜单里选 <code>+ Reverse complement</code> 自动加互补链。</li>
+<li><strong>总量 ≤ 5,000 tokens</strong>（截图里那条说明），每条链的拷贝数量也会计入总长，超了无法提交。</li>
+<li><strong>网页版不能把链名自定义成 H/L</strong>。链 ID 由输入顺序自动分配为 A、B、C…… 如果一定要自定义链 ID（例如抗体 H/L 链）或批量提交，可以用右上角的 <strong><code>Upload JSON</code></strong>（JSON 里每条序列带 <code>id</code> 字段指定链名），格式见 Server 的 FAQ。</li>
+<li>每条 entity 的 ⋮ 菜单还能加 <strong>PTM（磷酸化、糖基化等）</strong>、改化学修饰。注意：一旦保存了 PTM，这条链的序列就不能再编辑了。</li>
+</ul>
+<h2 id="提交后怎么判断组合对不对"><a class="header" href="#提交后怎么判断组合对不对">提交后怎么判断“组合对不对”</a></h2>
+<p>预测结果里 <strong>chain A/B/C 与输入顺序一一对应</strong>。重点看两个指标：</p>
+<ul>
+<li><strong>ipTM</strong>（复合物才有）：低于 ~0.6 基本说明三条链之间没有可信的相互作用界面；</li>
+<li><strong>PAE 图</strong>：看 A-B、A-C、B-C 三个跨链区块是否发绿（置信度高）。</li>
+</ul>
+<p>AF3 对任何输入都会“强行”输出一个复合物，所以链间是不是真的结合，只能靠 ipTM 和 PAE 判断。如果你本来就知道这三条链没有互作，只是想把三段序列各自建模，那更合理的做法是分 3 个 job 分别提交。</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="rfd4-proteina"><a class="header" href="#rfd4-proteina">RFD4-Proteina</a></h1>
+<blockquote>
+<p>论文在四类计算设计任务上进行了系统评估，分别是蛋白质 binder、小分子 binder、酶活性位点支架和 DNA binder</p>
+</blockquote>
+<h2 id="0-基本路径"><a class="header" href="#0-基本路径">0. 基本路径</a></h2>
+<p><strong>0.硬件/系统自检</strong>
+检验：<code>x86_64</code> Linux、Python 3.12、<code>nvidia-smi</code> 正常、驱动支持 CUDA 12 或 13
+<strong>1.<code>git clone</code> + <code>make setup</code></strong>
+检验：生成 <code>.venv</code>、<code>.env.local</code>、<code>DATA_PATH</code>，权重进 HF 缓存
+<strong>2.冒烟：<code>inference_experiment=quickstart</code></strong>
+检验：<code>runs/&lt;name&gt;/inference_samples/&lt;id&gt;/&lt;id&gt;_generated.cif</code> 出现
+<strong>3.写 <code>binder.yaml</code>（load → contig → conditions 三段式）</strong>
+检验：<code>scripts/write_condition_spec_cifs.py</code> 能生成 CIF 且无报错
+<strong>4.正式生成（<code>num_replicates</code> / <code>batch_size</code> / <code>recycle_strategy</code>）</strong>
+检验：每个输入产生 N 个设计
+<strong>5.打开 <code>metrics_tags</code>（需 AF2/OF3 oracle）</strong>
+<code>inference_metrics/per_example_metrics.csv</code> 生成
+<strong>6.归档：seed、<code>hf_ckpt_revision</code>、<code>hydra_outputs/</code> 配置快照、CSV</strong>
+检验：可重新依据相同参数跑</p>
+<hr>
+<h2 id="1-前置条件与硬件"><a class="header" href="#1-前置条件与硬件">1. 前置条件与硬件</a></h2>
+<hr>
+<h2 id="2-安装与权重落地"><a class="header" href="#2-安装与权重落地">2. 安装与权重落地</a></h2>
+<hr>
+<h2 id="3-关键文件与组件清单"><a class="header" href="#3-关键文件与组件清单">3. 关键文件与组件清单</a></h2>
+<h3 id="31-仓库目录骨架"><a class="header" href="#31-仓库目录骨架">3.1 仓库目录骨架</a></h3>
+<pre><code class="language-text">RFD4-Proteina/
+├── .env.local                 # 机器相关配置（git 忽略，setup 生成）
+├── .env.local.example         # 模板
+├── Makefile / setup.sh        # 安装入口
+├── Dockerfile
+├── pyproject.toml             # 依赖、extras、Torch 约束
+├── configs/
+│   ├── inference.yaml         # ★ 运行时"哪个模型是 SOTA"的唯一真源
+│   ├── inference_experiment/  # quickstart / TEMPLATE / beam 等实验预设
+│   ├── metrics/               # 指标、oracle、pass criteria、pre-oracle filter
+│   ├── experiment/            # 训练实验配方
+│   └── releases/              # 发布 checkpoint 的训练配方（仅存档）
+├── data/benchmarks/           # monomer / mcsa / small_molecule_binder / ...
+├── docs/examples/inputs/      # 含 5o45_cropped.cif.zst（PD-L1 示例）
+├── examples/antibody_design/  # VHH 示例配置与结构
+├── scripts/                   # 下载、启动、写 CIF、装打分环境
+├── src/rfproteina/            # 源码：generate / evaluate / conditions / metrics / af2 / af3
+├── hydra_outputs/             # Hydra 配置快照（不在 out_dir 内）
+└── runs/&lt;run_name&gt;/           # 生成结果与指标
+</code></pre>
+<h3 id="32-必读文件表"><a class="header" href="#32-必读文件表">3.2 必读文件表</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>路径</th><th>作用</th><th>什么时候动它</th></tr>
+</thead>
+<tbody>
+<tr><td><code>.env.local</code></td><td><code>DATA_PATH</code>、<code>AF3_IMAGE</code>、<code>AF3_MODEL_DIR</code>、<code>AF3_JAX_CACHE_DIR</code>、<code>FOLDSEEK_EXEC</code>、镜像/缓存设置</td><td>换盘、换 oracle、换 foldseek 时</td></tr>
+<tr><td><code>configs/inference.yaml</code></td><td>默认 <code>hf_ckpt_path=nvidia/RFD4-Proteina</code>、<code>hf_ckpt_revision</code>、<code>ckpt_name</code>、<code>autoencoder_ckpt_path</code></td><td>换权重/复现实验时（优先用命令行覆盖，不改文件）</td></tr>
+<tr><td><code>configs/inference_experiment/TEMPLATE.yaml</code></td><td>三种跑法的模板：实验配置 / CLI 覆盖 / 外部配置文件</td><td>想固定一套参数时复制它</td></tr>
+<tr><td><code>configs/inference_experiment/quickstart.yaml</code></td><td>首次冒烟预设：关指标、关 compile 预热、只出 1 个设计</td><td>不改</td></tr>
+<tr><td><code>configs/metrics/all_metrics.yaml</code></td><td>默认注册 53 个指标/oracle/判据/过滤器</td><td>加自定义指标时叠加</td></tr>
+<tr><td><code>configs/metrics/refolding_oracles/{af3,of3,af2}.yaml</code></td><td>选择 refold oracle</td><td>换 oracle 时用 <code>metrics/refolding_oracles=of3</code></td></tr>
+<tr><td><code>data/benchmarks/*</code></td><td>现成的 annotated CIF 输入（monomer/MCSA/SM binder…）</td><td>只读</td></tr>
+<tr><td><code>docs/examples/inputs/5o45_cropped.cif.zst</code></td><td>PD-L1 binder 示例输入</td><td>只读</td></tr>
+<tr><td><code>scripts/download_assets.sh</code></td><td>手动下载权重/benchmark/OF3</td><td>离线或 pip 安装后</td></tr>
+<tr><td><code>scripts/setup_search_envs.sh</code></td><td>补装 AF2/AF3 打分环境</td><td>setup 时跳过了就用它</td></tr>
+<tr><td><code>scripts/write_condition_spec_cifs.py</code></td><td>把 YAML/JSON spec 物化成 annotated CIF</td><td>上 GPU 前检查输入</td></tr>
+<tr><td><code>scripts/launch_generate.sh</code></td><td>SLURM 数组作业入口</td><td>多卡/排队时</td></tr>
+<tr><td><code>src/rfproteina/generate.py</code></td><td><code>rfd4-generate</code> 入口</td><td>读源码定位行为</td></tr>
+<tr><td><code>src/rfproteina/inference_utils/condition_spec.py</code></td><td>YAML spec → CIF 的核心解析</td><td>排查 contig/conditions 报错</td></tr>
+<tr><td><code>examples/antibody_design/</code></td><td>VHH 战役配置（含 hotspot 采样、high/front_loaded）</td><td>做抗体/纳米抗体时</td></tr>
+<tr><td><code>$HF_HOME</code>（默认 <code>~/.cache/huggingface</code>）</td><td>权重缓存</td><td>空间不足时迁移</td></tr>
+<tr><td><code>$DATA_PATH/flow_checkpoints</code>、<code>ae_checkpoints</code>、<code>openfold3/</code></td><td>原生 checkpoint / oracle 资产</td><td>用本地 ckpt 时</td></tr>
+<tr><td><code>hydra_outputs/</code></td><td>完整解析后的配置快照</td><td>复现时归档</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="33-模型权重-成对使用"><a class="header" href="#33-模型权重-成对使用">3.3 模型权重-成对使用</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>文件</th><th>角色</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td><code>rfd4-proteina-flow-release-2026-10-19.ckpt</code></td><td>去噪器（flow-matching）</td><td>生成/搜索/评估的主力；支持无条件、motif、酶、各类 binder、folding、inverse folding</td></tr>
+<tr><td><code>rfd4-proteina-ae-release-2026-10-19.ckpt</code></td><td>自编码器（32 维 latent/残基）</td><td>固定 latent 空间，必须与去噪器配对</td></tr>
+<tr><td>HF bundle <code>nvidia/RFD4-Proteina</code></td><td><code>config.json</code> + <code>model.safetensors</code></td><td><code>hf_ckpt_path</code> 默认指向它；<code>hf_ckpt_revision</code> 固定 commit</td></tr>
+<tr><td><code>adapter_path</code>（可选）</td><td>PEFT/LoRA 适配器</td><td>只能叠加在微调时的同一对基座权重上</td></tr>
+<tr><td>OpenFold3 运行时/权重（可选）</td><td>refold oracle</td><td>不是生成权重，只服务打分与 search</td></tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p><strong>search checkpoint</strong> 指采样轨迹上的分支点（步数），与模型权重 checkpoint 无关。</p>
+</blockquote>
+<hr>
+<h2 id="4-输入体系三种路线与-yaml-三段式"><a class="header" href="#4-输入体系三种路线与-yaml-三段式">4. 输入体系：三种路线与 YAML 三段式</a></h2>
+<blockquote>
+<p>annotated CIF 概念、YAML 三段式、<code>contig</code> 语法、selection 语法、条件注解表、4 个模板、14 条输入要点</p>
+</blockquote>
+<h3 id="41-唯一真正被模型读取的格式annotated-cif"><a class="header" href="#41-唯一真正被模型读取的格式annotated-cif">4.1 唯一真正被模型读取的格式：annotated CIF</a></h3>
+<p>annotated CIF = 普通 mmCIF + 额外列（条件注解）。三条制作路线最终都落到它：</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>路线</th><th>适用</th><th>产物</th></tr>
+</thead>
+<tbody>
+<tr><td>YAML/JSON condition spec</td><td>问题本身是“数据“，要模板化/进版本库</td><td>内存中直接生成 annotated CIF</td></tr>
+<tr><td>Python API</td><td>批量变体、两体条件（如碱基配对）、纯 de novo</td><td>写盘 annotated CIF</td></tr>
+<tr><td>Agent skill（<code>rfd4-proteina-annotated-cif</code>）</td><td>从自然语言/已有结构起草与改 CIF</td><td>annotated CIF</td></tr>
+</tbody>
+</table>
+</div>
+<p>要点：</p>
+<ul>
+<li>PyMOL 能打开 annotated CIF（拓扑正常），但<strong>看不到</strong>条件列；要看条件得用 <code>ANNOTATED_CIF</code> 预设解析。</li>
+<li>配体 / PTM / 非天然残基必须核对 <strong>键级、芳香性、形式电荷、共价/金属配位键</strong>——模型把它们当特征读。</li>
+<li><code>.pdb</code> 会被拒绝（键与电荷不可靠），先 <code>parse</code> + <code>to_cif_file</code> 转 CIF。</li>
+</ul>
+<h3 id="42-yaml-三段式顺序load--contig--conditions"><a class="header" href="#42-yaml-三段式顺序load--contig--conditions">4.2 YAML 三段式（顺序：load → contig → conditions）</a></h3>
+<pre><code class="language-yaml">pdl1_binder:                                   # ① 你起的名字（非保留字）
+  input: docs/examples/inputs/5o45_cropped.cif.zst
+  input_as_annotated_cif: false                # ② 是否复用已有标注
+  contig: "50-120, /0, A17-131"                # ③ 裁剪 + 插入可变段
+  conditions:                                   # ④ 在 contig 结果上设条件
+    C_CRDGRP: {1: [{select: "sel('A/*/*/[N,CA,C,O]')"}]}
+    C_SEQ:    {true: [{select: "sel('A')"}]}
+</code></pre>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>字段</th><th>类型</th><th>默认</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td><code>input</code></td><td>路径 / 路径列表</td><td><strong>必填</strong></td><td><code>.cif</code> / <code>.cif.gz</code> / <code>.bcif</code>；列表会合并，链 ID 不得冲突；<strong>相对路径以 spec 文件所在目录为基准</strong></td></tr>
+<tr><td><code>input_as_annotated_cif</code></td><td>bool</td><td><code>false</code></td><td><code>false</code>：当原始结构清洗（补重原子、MSE→MET、忽略旧条件）；<code>true</code>：保留旧条件继续编辑</td></tr>
+<tr><td><code>contig</code></td><td>string</td><td>保留全部</td><td>一次完成“裁剪 + 插入“；<strong>必须至少保留一个 preserved segment</strong></td></tr>
+<tr><td><code>conditions</code></td><td>mapping</td><td>无</td><td>作用于 contig 之后的结构</td></tr>
+<tr><td><code>global_args</code></td><td>保留顶层键</td><td>—</td><td>其中的顶层字段成为文件内所有设计的默认值</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="43-contig-令牌表"><a class="header" href="#43-contig-令牌表">4.3 <code>contig</code> 令牌表</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>令牌</th><th>含义</th></tr>
+</thead>
+<tbody>
+<tr><td><code>/0</code></td><td>链断裂：结束当前输出链，自动分配新链 ID</td></tr>
+<tr><td><code>A42-48</code>、<code>AA52</code></td><td><strong>保留段</strong>：按原始 <code>chain_id</code> + <code>res_id</code> 保留；范围只能从小到大；输出链 ID 不变</td></tr>
+<tr><td><code>E1:2-20</code></td><td><strong>命名可扩展段</strong>：长度可变的占位符，名字成为 <code>res_name</code>（唯一、不能叫 <code>MASKED</code>），供 <code>conditions:</code> 选择；尾缀 <code>P</code>/<code>R</code>/<code>D</code> 指定链类型</td></tr>
+<tr><td><code>20-30</code>、<code>10R</code></td><td>未命名可扩展段（同样支持长度范围与类型后缀）</td></tr>
+</tbody>
+</table>
+</div>
+<p>规则：</p>
+<ol>
+<li><strong>链归属按“run“整体决定</strong>：两个 <code>/0</code> 之间是一个输出链；若该 run 含保留段，整段（包括它前面的可扩展段）都归该保留段所在的链。<br>例：<code>A1-10, /0, E1:1-20, B1-10</code> → <code>E1</code> 落在链 B。</li>
+<li>无保留段的 run 获得新链 ID，类型默认 <code>P</code>。</li>
+<li><strong><code>res_id</code> 用原始 mmCIF <code>label_seq_id</code></strong>（不是 <code>auth_seq_id</code>）。PyMOL 里请先 <code>set cif_use_auth, off</code>，否则编号对不上。</li>
+<li>输出 <code>res_id</code> 会从 1 重新连续编号；<strong>条件里的 <code>res_id</code> 仍按原始编号解析</strong>。</li>
+</ol>
+<h3 id="44-select-选择语法atomworks-查询串"><a class="header" href="#44-select-选择语法atomworks-查询串">4.4 <code>select:</code> 选择语法（AtomWorks 查询串）</a></h3>
+<pre><code class="language-yaml"># 路径写法：chain/res_name/res_id/atom_name，尾部字段缺省为 *
+select: "sel('A/*/[45, 46, 82]')"
+select: "sel('A/*/56/[CG,OH]')"
+
+# 查询写法：对任意注解的 Python 布尔表达式
+select: "is_ligand and not is_protein_backbone"
+select: "chain_id == 'A' and res_name != 'LINK'"
+</code></pre>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>写法</th><th>示例</th><th>注意</th></tr>
+</thead>
+<tbody>
+<tr><td>残基列表/区间</td><td><code>[10-20]</code>、<code>[10,20,130]</code>、<code>[1-30,120-150]</code></td><td>括号内可混合</td></tr>
+<tr><td>骨架</td><td><code>sel('B') and is_protein_backbone</code></td><td>只固定骨架，避免序列泄漏</td></tr>
+<tr><td>原子名</td><td><code>sel('B/*/*/N')</code></td><td><strong>必须写满前三个字段</strong></td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="45-条件注解表常用"><a class="header" href="#45-条件注解表常用">4.5 条件注解表（常用）</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>注解</th><th>全名</th><th>取值</th><th>覆盖粒度</th><th>备注</th></tr>
+</thead>
+<tbody>
+<tr><td><code>C_CRD</code></td><td>coordinate</td><td><code>true</code> / <code>false</code></td><td>原子</td><td>布尔；存真实坐标。<strong>全原子固定会泄漏序列</strong></td></tr>
+<tr><td><code>C_SEQ</code></td><td>sequence</td><td><code>true</code> / <code>false</code></td><td>残基</td><td>布尔；存真实 <code>res_name</code></td></tr>
+<tr><td><code>C_HOT</code></td><td>hotspot</td><td><code>true</code> / <code>false</code></td><td>原子</td><td>结合热点</td></tr>
+<tr><td><code>C_CRDGRP</code></td><td>CoordinateGroup</td><td>正整数 ID 或 <code>null</code></td><td>原子</td><td><strong>PPI 推荐</strong>：保留目标内部相对几何；<code>0</code>/<code>-1</code> 保留不可用</td></tr>
+<tr><td><code>C_IDX</code></td><td>index</td><td><code>false</code></td><td>原子 + <code>group:</code> 标签</td><td>关闭“索引“→ 未索引 motif；同 label 共享偏移</td></tr>
+<tr><td><code>C_RAS</code></td><td>rasa-binned</td><td><code>BURIED</code>/<code>INTERMEDIATE</code>/<code>EXPOSED</code>/<code>UNSPECIFIED</code></td><td>原子</td><td>埋藏度</td></tr>
+<tr><td><code>C_HB</code></td><td>hbond</td><td><code>DONOR</code>/<code>ACCEPTOR</code>/<code>BOTH</code></td><td>原子</td><td><code>BOTH</code> 需要不同键上同时供/受</td></tr>
+<tr><td><code>C_PISTACK</code></td><td>pistack</td><td><code>true</code>/<code>false</code></td><td>原子</td><td>选完整芳环</td></tr>
+<tr><td><code>C_PICATION</code></td><td>pication</td><td><code>AROMATIC</code>/<code>CATION</code>/<code>BOTH</code></td><td>原子</td><td>阳离子-π</td></tr>
+<tr><td><code>C_CATH</code></td><td>cath-label</td><td><code>"2.60.40"</code>，<code>x</code> 表示未知层</td><td>整残基</td><td>折叠类型</td></tr>
+<tr><td><code>C_CENTROID</code></td><td>ChainCentroid</td><td>字面量 <code>"x,y,z"</code></td><td>整链</td><td><strong>每链全有或全无</strong>，部分覆盖报错</td></tr>
+<tr><td><code>C_SEQ_PROB_&lt;TOKEN&gt;</code></td><td>sequence-probability</td><td><code>[0,1]</code> 浮点</td><td>残基</td><td>28 个 token（20 AA + 4 RNA + 4 DNA）；同一残基概率和 ≤ 1</td></tr>
+</tbody>
+</table>
+</div>
+<p>补充规则：</p>
+<ul>
+<li>重叠条目 <strong>last write wins</strong>（按声明顺序）。</li>
+<li><code>C_CRD</code> / <code>C_SEQ</code> 直接吃布尔；其余都是枚举/字符串/浮点。</li>
+<li><code>C_IDX: false</code> 每条必须另带 <code>group:</code>；<code>C_CRDGRP</code> 只用 <code>select:</code>，映射键就是组 ID。</li>
+<li>有绝对坐标条件的原子要先 <code>C_CRD: false</code> 清除，才能进 <code>C_CRDGRP</code>。</li>
+<li>两体条件（碱基配对等）spec 表达不了 → 用 Python API。</li>
+</ul>
+<h3 id="46-可直接跑的四个模板"><a class="header" href="#46-可直接跑的四个模板">4.6 可直接跑的四个模板</a></h3>
+<p><strong>① 无条件 monomer（单链从头设计）</strong></p>
+<pre><code class="language-yaml">monomer:
+  input: data/benchmarks/monomer/monomer-short.cif.zst
+  input_as_annotated_cif: true
+</code></pre>
+<pre><code class="language-bash">rfd4-generate inputs=monomer.yaml num_replicates=16 batch_size=8 out_dir=./runs/monomer \
+  metrics_tags='[unconditional_refolding]'
+</code></pre>
+<p><strong>② 蛋白 binder（PD-L1，目标骨架内部坐标 + 目标序列 + 热点）</strong></p>
+<pre><code class="language-yaml">pdl1_binder:
+  input: docs/examples/inputs/5o45_cropped.cif.zst
+  contig: "50-120, /0, A17-131"
+  conditions:
+    C_CRDGRP: {1: [{select: "sel('A/*/*/[N,CA,C,O]')"}]}
+    C_SEQ:    {true: [{select: "sel('A')"}]}
+    C_HOT:    {true: [{select: "sel('A/*/56/[CG,OH]')"},
+                      {select: "sel('A/*/115/[CG,SD]')"},
+                      {select: "sel('A/*/123/[CD2,OH]')"}]}
+</code></pre>
+<pre><code class="language-bash">rfd4-generate inputs=binder.yaml recycle_strategy=medium/front_loaded \
+  num_replicates=8 batch_size=8 out_dir=./runs/binder \
+  metrics_tags='[ppi_refolding,hotspot_conditioning]' \
+  save_chain_of_interest=true
+</code></pre>
+<p><strong>③ 酶 / motif scaffolding（复用已有标注）</strong></p>
+<pre><code class="language-yaml">rubisco_site:
+  input: data/benchmarks/mcsa/mcsa_37/M0907_1rbl.cif.zst
+  input_as_annotated_cif: true
+</code></pre>
+<pre><code class="language-bash">rfd4-generate inputs=enzyme.yaml recycle_strategy=medium/midpeak \
+  num_replicates=8 batch_size=8 out_dir=./runs/enzyme \
+  metrics_tags='[ame_refolding,motif_scaffold_refolding]'
+</code></pre>
+<p><strong>④ motif + 可变 linker + 新 binder 链</strong></p>
+<pre><code class="language-yaml">motif_scaffold:
+  input: motif.cif
+  contig: "A1-50, LINK:10-30, /0, BINDER:60-90"
+  conditions:
+    C_CRD: {true: [{select: "sel('A/*/[1, 50]')"}]}
+    C_SEQ: {true: [{select: "chain_id == 'A' and res_name != 'LINK'"}]}
+</code></pre>
+<h3 id="47-输入注意"><a class="header" href="#47-输入注意">4.7 输入注意</a></h3>
+<ol>
+<li><strong>所有参数是 <code>key=value</code></strong>，不是 <code>--key value</code>；唯一例外是 Hydra 自带的 <code>--config-path</code> / <code>--config-name</code> / <code>--cfg job</code> / <code>--help</code>。</li>
+<li>zsh 下 <code>~metrics</code> 会被当作家目录，必须写 <code>'~metrics'</code>。</li>
+<li><code>inputs</code> 的相对路径以 <strong>spec 文件目录</strong> 为基准，不是当前工作目录。</li>
+<li><code>contig</code> 必须至少有一个保留段；纯 de novo 用 <code>data/benchmarks/monomer/*.cif.zst</code> 或 Python API，spec 表达不了“从零开始“。</li>
+<li><code>res_id</code> 一律指 <code>label_seq_id</code>；PyMOL 建议 <code>set cif_use_auth, off</code>。</li>
+<li>可扩展段没有原始 <code>res_id</code>；要选它用 <code>res_name</code>（如 <code>res_name == 'E1'</code>）。</li>
+<li>只写 <code>chain_id</code> 或 <code>res_name</code> 的选择会<strong>连占位符一起选中</strong>；给 <code>C_SEQ</code> / <code>C_CRD</code> 用时加 <code>and res_name != 'E1'</code>。</li>
+<li><code>C_CRD</code> 用全原子会顺带固定序列（atom37 泄漏身份）；要“固定骨架、重设计序列“就用 <code>is_protein_backbone</code>。</li>
+<li>PPI 默认组合：目标 backbone-only <code>C_CRDGRP</code>（同一正整数组）+ 目标 <code>C_SEQ</code> + 界面 <code>C_HOT</code>；<strong>不要</strong>给目标加 <code>C_CRD</code>。</li>
+<li>条件重叠是 last write wins；顺序错了结果就错。</li>
+<li><code>C_IDX: false</code> 必须带 <code>group:</code>；<code>C_CRDGRP</code> 的组 ID 是映射键，不写 <code>group:</code>。</li>
+<li>配体/PTM/非天然残基先审 bonds / charges / component 身份，再跑。</li>
+<li><code>.pdb</code> 不接受；<code>.cif</code> / <code>.cif.gz</code> / <code>.bcif</code> / <code>.bcif.zst</code> 直接读，无需解压。</li>
+<li>批量前先 <code>prevalidate_inputs=true</code>，或用 <code>scripts/write_condition_spec_cifs.py</code> 物化检查（<strong>上 GPU 前最便宜的排错手段</strong>）。</li>
+</ol>
+<pre><code class="language-bash"># 物化检查（不花 GPU 时间）
+python scripts/write_condition_spec_cifs.py my_designs.yaml --out-dir ./cifs
+</code></pre>
+<hr>
+<h2 id="5-运行命令与任务配方"><a class="header" href="#5-运行命令与任务配方">5. 运行命令与任务配方</a></h2>
+<blockquote>
+<p>运行：命令骨架、初步验证、7 类任务矩阵、思考预算、TSR 温度、部分扩散、逆折叠、搜索与 SLURM</p>
+</blockquote>
+<h3 id="51-命令骨架"><a class="header" href="#51-命令骨架">5.1 命令骨架</a></h3>
+<pre><code class="language-bash">rfd4-generate inputs=&lt;file|dir|spec&gt; num_replicates=&lt;N&gt; out_dir=&lt;dir&gt; [overrides...]
+</code></pre>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>常用覆盖</th><th>含义</th><th>默认</th></tr>
+</thead>
+<tbody>
+<tr><td><code>num_replicates=N</code></td><td>每个输入生成几个设计</td><td>1</td></tr>
+<tr><td><code>batch_size=N</code></td><td>并行批大小</td><td>1（建议 8，长输入先回 1 验证）</td></tr>
+<tr><td><code>out_dir=...</code></td><td>输出目录</td><td><code>./runs/&lt;run_name_&gt;</code></td></tr>
+<tr><td><code>seed=N</code></td><td>随机种子</td><td>随机</td></tr>
+<tr><td><code>skip_existing=true</code></td><td>跳过已有输出（断点续跑）</td><td>true</td></tr>
+<tr><td><code>prevalidate_inputs=true</code></td><td>一次性构建并校验全部输入</td><td>false</td></tr>
+<tr><td><code>generation.args.nsteps=N</code></td><td>采样步数</td><td>60</td></tr>
+<tr><td><code>recycle_strategy=&lt;预算&gt;/&lt;形态&gt;</code></td><td>主干复用预算</td><td><code>thinking_medium</code></td></tr>
+<tr><td><code>metrics_tags='[...]'</code></td><td>内联指标</td><td><code>[]</code></td></tr>
+<tr><td><code>'~metrics'</code></td><td>关闭全部打分</td><td>—</td></tr>
+<tr><td><code>compile_lengths=null</code></td><td>跳过 <code>torch.compile</code> 预热（冒烟用）</td><td>15 个桶（128–1024）</td></tr>
+<tr><td><code>precision=bf16-mixed</code></td><td>数值精度</td><td>bf16-mixed</td></tr>
+<tr><td><code>num_workers=N</code></td><td>dataloader 进程</td><td>4</td></tr>
+<tr><td><code>save_chain_of_interest=true</code></td><td>导出目标链（FoldSeek 聚类需要）</td><td>false</td></tr>
+<tr><td><code>compress_outputs=true</code></td><td>输出用 zstd 压缩</td><td>false</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="52-冒烟"><a class="header" href="#52-冒烟">5.2 冒烟</a></h3>
+<pre><code class="language-bash">source .venv/bin/activate
+
+# 最快路径：quickstart 预设 = 关指标 + 关 compile 预热 + 只出 1 个
+rfd4-generate inference_experiment=quickstart inputs=binder.yaml out_dir=./runs/first
+
+# 等价的手工写法
+rfd4-generate inputs=data/benchmarks/monomer subset_to_examples=monomer-short \
+  num_replicates=1 out_dir=./runs/smoke '~metrics' compile_lengths=null
+</code></pre>
+<p>验收：<code>runs/smoke/inference_samples/monomer-short/monomer-short_generated.cif</code> 存在且能被 PyMOL 打开。</p>
+<h3 id="53-任务矩阵cookbook-摘要"><a class="header" href="#53-任务矩阵cookbook-摘要">5.3 任务矩阵（Cookbook 摘要）</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>任务</th><th>输入</th><th>关键覆盖</th></tr>
+</thead>
+<tbody>
+<tr><td>Monomer</td><td><code>data/benchmarks/monomer</code></td><td><code>num_replicates</code>、<code>tsr_k</code> 调多样性</td></tr>
+<tr><td>蛋白 binder</td><td>自写 <code>binder.yaml</code></td><td><code>recycle_strategy=medium/front_loaded</code>、<code>metrics_tags='[ppi_refolding,hotspot_conditioning]'</code></td></tr>
+<tr><td>酶 / motif</td><td>MCSA benchmark CIF 或自制 motif</td><td><code>recycle_strategy=medium/midpeak</code>、<code>metrics_tags='[ame_refolding,motif_scaffold_refolding]'</code></td></tr>
+<tr><td>抗体 / 纳米抗体</td><td><code>examples/antibody_design/structures/vhh/*.cif.zst</code></td><td>必须走示例配置（见下）</td></tr>
+<tr><td>小分子 binder</td><td><code>data/benchmarks/small_molecule_binder/sm_binder/SAM.cif.zst</code></td><td><code>medium/midpeak</code>、<code>sm_binder_refolding</code></td></tr>
+<tr><td>部分扩散</td><td>自己生成的 <code>*_generated.cif</code></td><td><code>generation.args.partial_trajectory_fraction_steps=0.3</code></td></tr>
+<tr><td>逆折叠</td><td>自己的骨架 CIF</td><td><code>generation=inverse_folding recycle_strategy=medium/flat</code></td></tr>
+<tr><td>奖励引导搜索</td><td>任意输入 + search 预设</td><td><code>inference_experiment=inference_beam_example</code>（AF3）或 <code>sm_binder_hbond_search</code>（纯结构打分）</td></tr>
+</tbody>
+</table>
+</div>
+<p>抗体是个例外——VHH 输入自带 framework/target/CDR 条件，且会做 hotspot 采样，用 spec 会被残基编号保护拦住：</p>
+<pre><code class="language-bash">rfd4-generate --config-path "$PWD/examples/antibody_design" --config-name vhh \
+  num_replicates=8 batch_size=8 seed=42 out_dir=./runs/vhh '~metrics'
+</code></pre>
+<h3 id="54-思考预算recycle_strategy"><a class="header" href="#54-思考预算recycle_strategy">5.4 思考预算（recycle_strategy）</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>任务</th><th>Low</th><th>Medium</th><th>High</th></tr>
+</thead>
+<tbody>
+<tr><td>PPI</td><td><code>low/front_loaded</code>（120 次主干）</td><td><code>medium/front_loaded</code>（180）</td><td><code>high/front_loaded</code>（300）</td></tr>
+<tr><td>固定/非固定 DNA</td><td><code>low/front_loaded</code>（120）</td><td><code>medium/front_loaded</code>（180）</td><td><code>high/flat</code>（300）</td></tr>
+<tr><td>MCSA / 小分子 binder（含 DISCO）</td><td><code>low/midpeak</code>（120）</td><td><code>medium/midpeak</code>（150）</td><td><code>high/midpeak</code>（180）</td></tr>
+<tr><td>逆折叠</td><td><code>low/flat</code>（120）</td><td><code>medium/flat</code>（180）</td><td><code>high/flat</code>（300）</td></tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p><code>thinking_low/medium/high</code> 只是 front-loaded 的别名，不随任务自适应；默认 <code>thinking_medium</code>，60 步采样。</p>
+</blockquote>
+<h3 id="55-采样温度tsr"><a class="header" href="#55-采样温度tsr">5.5 采样温度（TSR）</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>参数</th><th>配置键</th><th>默认</th></tr>
+</thead>
+<tbody>
+<tr><td>骨架温度</td><td><code>generation.model.bb_ca.simulation_step_params.tsr_k</code></td><td>16</td></tr>
+<tr><td>Latent 温度</td><td><code>generation.model.local_latents.simulation_step_params.tsr_k</code></td><td>4</td></tr>
+<tr><td>骨架锐化节奏</td><td><code>...bb_ca...tsr_sigma</code></td><td>3</td></tr>
+<tr><td>Latent 锐化节奏</td><td><code>...local_latents...tsr_sigma</code></td><td>12</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li><code>tsr_k</code> 越大 → 分布越尖（温度越低）；<code>k=1</code> 关闭锐化。</li>
+<li>默认 <code>vf_tsr</code> 采样是<strong>随机</strong>的（<code>sc_scale_noise</code> 等噪声注入参数默认非零）。</li>
+<li>要确定性 ODE：<code>generation.model.bb_ca.gt.mode=ode generation.model.local_latents.gt.mode=ode</code>。</li>
+</ul>
+<pre><code class="language-bash"># 提高多样性（更热）
+rfd4-generate inputs=data/benchmarks/monomer out_dir=./runs/hot \
+  generation.model.bb_ca.simulation_step_params.tsr_k=8 \
+  generation.model.local_latents.simulation_step_params.tsr_k=2
+</code></pre>
+<h3 id="56-部分扩散--逆折叠"><a class="header" href="#56-部分扩散--逆折叠">5.6 部分扩散 / 逆折叠</a></h3>
+<pre><code class="language-bash"># 部分扩散：跑最后 30% 轨迹（越接近输入）；0.8 漂移更大
+rfd4-generate inputs=refine.yaml \
+  generation.args.partial_trajectory_fraction_steps=0.3 \
+  num_replicates=8 out_dir=./runs/refine
+
+# 高级：骨架与序列分开控制（0&lt;t&lt;1，近 1 更接近输入）
+rfd4-generate inputs=my_structure.cif \
+  generation.args.partial_t_backbone=0.8 generation.args.partial_t_latent=0.8 \
+  num_replicates=8 out_dir=./runs/partial
+
+# 逆折叠：骨架不动，只重采样序列+侧链
+rfd4-generate inputs=my_backbone.cif generation=inverse_folding \
+  recycle_strategy=medium/flat \
+  generation.model.local_latents.simulation_step_params.tsr_k=2 \
+  num_replicates=8 out_dir=./runs/inverse_folding
+</code></pre>
+<p>注意：部分扩散的输入要用<strong>生成的</strong> <code>*_generated.cif</code>，不要用 oracle refold 的结构。</p>
+<h3 id="57-奖励引导搜索简述"><a class="header" href="#57-奖励引导搜索简述">5.7 奖励引导搜索（简述）</a></h3>
+<pre><code class="language-bash">rfd4-generate inference_experiment=sm_binder_hbond_search \
+  seed=7 num_workers=0 batch_size=1 num_replicates=1 out_dir=runs/search
+</code></pre>
+<ul>
+<li><code>search.beam_width</code>（默认 4）、<code>search.n_branch</code>（默认 4）、<code>search.checkpoints</code> 用“步数 → {metrics, rewards, n_branch, use_clean_prediction, continuation_criteria}“描述。</li>
+<li>checkpoint 键是正整数积分步，按升序执行；不能超过调度长度。</li>
+<li>只有配了 refold reward/criterion 才需要 oracle；纯结构搜索不需要 refolding 运行时。</li>
+<li>可 <code>search.save_states=true</code> 保存中间 beam，用 <code>search.resume_from=</code> 续跑（同输入、同 batch、同 seed）。</li>
+</ul>
+<h3 id="58-slurm"><a class="header" href="#58-slurm">5.8 SLURM</a></h3>
+<pre><code class="language-bash">cp scripts/user_info.example scripts/.user_info_local   # 设 PARTITION/ACCOUNT/GRES/RUNTIME/MEM...
+${EDITOR:-vi} scripts/.user_info_local
+
+./scripts/launch_generate.sh --njobs 4 --gpus-per-job 1 --no-foldseek \
+  inputs=data/benchmarks/monomer subset_to_examples=monomer-short \
+  num_replicates=32 batch_size=1 metrics_tags='[design]' \
+  run_name_=first_campaign out_dir="$PWD/runs/first_campaign"
+squeue -u "$USER"
+</code></pre>
+<ul>
+<li><code>num_replicates</code> 是<strong>每个输入的总设计数</strong>，不乘以 <code>--njobs</code>。</li>
+<li>失败先看 <code>slurm_run_outputs/</code>；多作业指标用 <code>aggregate_metrics</code> 合并。</li>
+<li>未配分区/账号时会交给 SLURM 默认值；需要 QoS/预约时用 <code>SLURM_EXTRA_OPTIONS</code>。</li>
+</ul>
+<hr>
+<h2 id="6-评分refolding-与筛选"><a class="header" href="#6-评分refolding-与筛选">6. 评分、refolding 与筛选</a></h2>
+<blockquote>
+<p>评分（metrics_tags、AF2/OF3 oracle）与输出的目录、命名、标准注解</p>
+</blockquote>
+<h3 id="61-两套入口"><a class="header" href="#61-两套入口">6.1 两套入口</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>入口</th><th>场景</th></tr>
+</thead>
+<tbody>
+<tr><td><code>rfd4-generate ... metrics_tags='[...]'</code></td><td>生成即打分（内联）</td></tr>
+<tr><td><code>rfd4-evaluate inputs=&lt;目录&gt; metrics_tags='[...]' out_dir=&lt;目录&gt;</code></td><td>对已有结构离线打分</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="62-常用-metrics_tags"><a class="header" href="#62-常用-metrics_tags">6.2 常用 metrics_tags</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Tag</th><th>激活内容</th></tr>
+</thead>
+<tbody>
+<tr><td><code>unconditional_refolding</code></td><td>AF3 refold + pLDDT + scRMSD（无条件生成）</td></tr>
+<tr><td><code>ppi_refolding</code></td><td>AF3 refold + 目标模板化 + 界面指标（蛋白 binder）</td></tr>
+<tr><td><code>motif_scaffold_refolding</code></td><td>AF3 refold + motif RMSD（motif / 酶）</td></tr>
+<tr><td><code>ame_refolding</code></td><td>酶活性位点 benchmark 的 AF3 refold</td></tr>
+<tr><td><code>sm_binder_refolding</code></td><td>小分子 binder 的结合指标</td></tr>
+<tr><td><code>antibody</code></td><td>抗体接触、模板化 refold、抗体判据（CDR torsion 需另开配置）</td></tr>
+<tr><td><code>hotspot_conditioning</code></td><td>热点遵从度（需 hotspot 输入）</td></tr>
+<tr><td><code>3d_coordinate_conditioning</code></td><td>motif 坐标 RMSD</td></tr>
+<tr><td><code>rasa_conditioning</code></td><td>RASA 遵从度</td></tr>
+<tr><td><code>interchain_interactions</code></td><td>链间相互作用计数/遵从（氢键、π、盐桥、疏水、金属配位）</td></tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p>指标缺 tag 会<strong>静默跳过</strong>；refolding 类还需要 oracle。</p>
+</blockquote>
+<h3 id="63-oracle-选择与前置"><a class="header" href="#63-oracle-选择与前置">6.3 Oracle 选择与前置</a></h3>
+<pre><code class="language-bash"># 默认 AF3；可换 OpenFold3 / AlphaFold 2
+rfd4-generate ... metrics/refolding_oracles=of3
+rfd4-generate ... metrics/refolding_oracles=af2
+</code></pre>
+<ul>
+<li>AF2：只折蛋白；需下载 DeepMind 参数（约 5.3 GB，CC BY 4.0）。</li>
+<li>AF3/OpenFold3：可带配体/核酸/修饰残基；运行时约 4 GB + OF3 权重约 1.4 GB；AF3 官方权重需自备。</li>
+<li>相关变量：<code>AF3_IMAGE</code>、<code>AF3_MODEL_DIR</code>、<code>AF3_JAX_CACHE_DIR</code>（写在 <code>.env.local</code>）。</li>
+<li>默认指标配置注册 <strong>53</strong> 项：22 内联设计/成药性、1 抗体接触、1 结构预测、8 refold、4 AF3 oracle、11 判据、6 pre-oracle filter。</li>
+</ul>
+<h3 id="64-多作业合并与结构聚类"><a class="header" href="#64-多作业合并与结构聚类">6.4 多作业合并与结构聚类</a></h3>
+<pre><code class="language-bash">python -m rfproteina.inference_utils.aggregate_metrics ./runs/my_run/inference_metrics/
+# 生成 aggregated_metrics.csv 与 per_task_metrics.csv；原文件移到 individual_job_results/
+
+# 需要 save_chain_of_interest=true
+python -m rfproteina.inference_utils.aggregate_metrics ./runs/my_run/inference_metrics/ \
+  --cluster_with_foldseek
+</code></pre>
+<hr>
+<h2 id="7-输出结构与判读"><a class="header" href="#7-输出结构与判读">7. 输出结构与判读</a></h2>
+<h3 id="71-目录布局"><a class="header" href="#71-目录布局">7.1 目录布局</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>子目录</th><th>由谁写</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><td><code>inference_samples/</code></td><td><code>rfd4-generate</code></td><td>每个输入一个子目录，内含设计 CIF</td></tr>
+<tr><td><code>inference_metrics/</code></td><td><code>rfd4-generate</code>（有 tag 时）</td><td><code>per_example_metrics.csv</code> 等</td></tr>
+<tr><td><code>evaluation_samples/</code></td><td><code>rfd4-evaluate</code></td><td>同上布局，输入结构以软链引入</td></tr>
+<tr><td><code>evaluation_metrics/</code></td><td><code>rfd4-evaluate</code></td><td><code>per_example_metrics.csv</code></td></tr>
+<tr><td><code>hydra_outputs/</code></td><td>Hydra</td><td>完整配置快照（<strong>不在 out_dir 内</strong>）</td></tr>
+</tbody>
+</table>
+</div>
+<p>每个样例目录可能还有：输入副本 <code>_input.cif</code>、目标链 <code>_chain.cif</code>、<code>trajectories/</code>（当 <code>save_trajectory_every≠0</code>）、每个 oracle 的 refold CIF 与 confidence JSON。</p>
+<h3 id="72-文件命名"><a class="header" href="#72-文件命名">7.2 文件命名</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>文件</th><th>模式</th></tr>
+</thead>
+<tbody>
+<tr><td>设计结构</td><td><code>{example_id}_generated.cif</code></td></tr>
+<tr><td>输入副本</td><td><code>{example_id}_input.cif</code></td></tr>
+<tr><td>目标链</td><td><code>{example_id}_chain.cif</code></td></tr>
+<tr><td>轨迹（全原子）</td><td><code>{example_id}_{traj_key}.cif</code></td></tr>
+<tr><td>轨迹（默认仅 CA）</td><td><code>{example_id}_{traj_key}_bb_ca.xtc</code></td></tr>
+<tr><td>Refold</td><td><code>{example_id}[_{save_id}]_{oracle_name}_refolded.cif</code></td></tr>
+<tr><td>Refold 置信度</td><td><code>{example_id}[_{save_id}]_{oracle_name}_confidences.json</code></td></tr>
+<tr><td>分作业指标</td><td><code>per_example_metrics_job{N}.csv</code></td></tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p>同目录重跑会<strong>复用</strong>同名 refold（按 <code>save_id</code> 缓存）。换了 pre-oracle transform 一定要换输出目录，否则旧 refold 会被当成新结果。</p>
+</blockquote>
+<h3 id="73-标准注解输出-cif-自带替代旧版-output-json"><a class="header" href="#73-标准注解输出-cif-自带替代旧版-output-json">7.3 标准注解（输出 CIF 自带，替代旧版 output JSON）</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>注解</th><th>CIF 列</th><th>含义</th></tr>
+</thead>
+<tbody>
+<tr><td><code>SA_SRC</code></td><td><code>annotation_src-component_1_atom</code></td><td>每个原子来自哪个输入区域（如 <code>A3-10</code>）</td></tr>
+<tr><td><code>SA_CRDSRC</code></td><td><code>annotation_src-coordinate-conditioned-region_1_atom</code></td><td>坐标条件区域来源（<code>.</code> 表示未条件化）</td></tr>
+<tr><td><code>SA_IDXGRPSRC</code></td><td><code>annotation_src-index-group_1_atom</code></td><td>原未索引 <code>IndexGroup</code>（<code>-1</code> 表示非未索引插入）</td></tr>
+<tr><td><code>SA_CWI</code></td><td>独立 loop <code>_annotation_coords-with-insertion_1_atom</code></td><td>坐标条件原子的真值坐标（供 motif RMSD）</td></tr>
+<tr><td><code>SA_UII</code></td><td><code>is_unindexed_insertion</code></td><td>是否未索引插入目标</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>设计链会从头重新编号</strong>，所以不要用输入编号去找 motif，用 <code>SA_CRDSRC</code> 掩码：</p>
+<pre><code class="language-python">from atomworks.io import parse
+from rfproteina.utils.parse_presets import ANNOTATED_CIF
+
+aa = parse("design.cif", config=ANNOTATED_CIF)["assemblies"]["1"][0]
+motif  = aa[aa.mask("sa_mask('SA_CRDSRC') &amp; ~hetero")]
+ligand = aa[aa.mask("hetero")]
+ca     = aa[aa.mask("(chain_id == 'A') &amp; (atom_name == 'CA')")]
+</code></pre>
+<p>批量遍历（别用 <code>*.cif</code> 通配，兼容压缩）：</p>
+<pre><code class="language-python">from rfproteina.utils.structure_files import iter_structure_files, structure_file_stem
+for path in iter_structure_files("runs/my_run/inference_samples", stem_suffix="_generated"):
+    design_id = structure_file_stem(path)
+</code></pre>
+<hr>
+<h2 id="8-复现与实验记录"><a class="header" href="#8-复现与实验记录">8. 复现与实验记录</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>项目</th><th>做法</th></tr>
+</thead>
+<tbody>
+<tr><td>随机性</td><td>显式 <code>seed=N</code>；需要严格可复现再加 <code>torch_deterministic=true</code>（明显降吞吐）</td></tr>
+<tr><td>权重版本</td><td>记录 <code>hf_ckpt_revision=&lt;commit&gt;</code>；本地权重记录 <code>ckpt_name</code> + <code>autoencoder_ckpt_path</code></td></tr>
+<tr><td>配置快照</td><td>归档 <code>hydra_outputs/</code>；或先 <code>--cfg job</code> 打印解析后配置</td></tr>
+<tr><td>每设计元数据</td><td><code>per_example_metrics.csv</code> 每行内嵌 <code>generation.*</code> 全部列 + <code>ckpt_path</code>/<code>ckpt_name</code>/<code>seed</code></td></tr>
+<tr><td>断点续跑</td><td>同 <code>out_dir</code> + <code>skip_existing=true</code></td></tr>
+<tr><td>编码一致性</td><td>一个输出目录只用一种编码（plain 或 zstd），混用会让发现逻辑报重复</td></tr>
+<tr><td>输入可追溯</td><td>spec 与 CIF 一起进 git；<code>input</code> 用相对 spec 的路径，便于迁移</td></tr>
+<tr><td>命名</td><td><code>out_dir=./runs/&lt;日期&gt;_&lt;任务&gt;_&lt;目标&gt;_&lt;预算&gt;</code>，例：<code>runs/20261205_pdl1_ppi_med</code></td></tr>
+</tbody>
+</table>
+</div>
+<pre><code class="language-bash"># 只打印最终解析配置，不跑模型
+rfd4-generate inputs=binder.yaml num_replicates=8 generation.args.nsteps=80 --cfg job
+</code></pre>
+<hr>
+<h2 id="9-排错速查"><a class="header" href="#9-排错速查">9. 排错速查</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>现象</th><th>原因 / 处理</th></tr>
+</thead>
+<tbody>
+<tr><td><code>DATA_PATH</code> 或 checkpoint 找不到</td><td><code>export DATA_PATH=...</code> 后 <code>./scripts/download_assets.sh "$DATA_PATH"</code></td></tr>
+<tr><td><code>atomworks not found</code></td><td>激活环境后 <code>python -m pip install -e .</code></td></tr>
+<tr><td><code>hydra not found</code> / import 错</td><td>没激活 venv：<code>source .venv/bin/activate</code></td></tr>
+<tr><td>Hydra 配置报错</td><td>用了 <code>--key value</code>；改成 <code>key=value</code></td></tr>
+<tr><td>显存不足（OOM）</td><td>降 <code>batch_size</code>；最长输入先在 <code>batch_size=1</code> 验证</td></tr>
+<tr><td>rdkit/posebusters 段错误</td><td>uv 的 Python 需要 <code>LD_PRELOAD</code> 指向自带 <code>libstdc++.so.6</code>（<code>make test</code> 已处理）</td></tr>
+<tr><td>AF3 / refold 报错</td><td>检查 oracle 运行时与权重、<code>AF3_IMAGE</code>/<code>AF3_MODEL_DIR</code></td></tr>
+<tr><td>所有设计静默被 pre-oracle filter 删掉</td><td>filter 的 tag gate 比它读的指标更宽松 → 读到缺键当失败；让 gate 至少同样严格</td></tr>
+<tr><td>条件匹配 0 个原子</td><td><code>res_id</code> 用了删除后的编号，或把 <code>res_name</code> 当 <code>res_id</code>；看打印 summary</td></tr>
+<tr><td>选择命中了可扩展占位符</td><td>用 <code>res_id</code> 排除；或加 <code>and res_name != '&lt;段名&gt;'</code></td></tr>
+<tr><td><code>.pdb</code> 被拒</td><td>转 CIF 并核对键/电荷</td></tr>
+<tr><td><code>.env</code> 不生效</td><td>只读 <code>.env.local</code>；两者不要同时存在</td></tr>
+<tr><td><code>~metrics</code> 被展开</td><td>zsh 加单引号 <code>'~metrics'</code></td></tr>
+<tr><td>装了 <code>all-cuda12</code> 又想用 BioIR</td><td>BioIR 仅 CUDA 13 的 <code>all-cuda13</code></td></tr>
+<tr><td>GPU 是 macOS/Windows</td><td>不支持，换 Linux 主机</td></tr>
 </tbody>
 </table>
 </div>
 <hr>
-<h3 id="与其他语言的对比"><a class="header" href="#与其他语言的对比"><strong>与其他语言的对比</strong></a></h3>
+<h2 id="11-验收清单照着打勾"><a class="header" href="#11-验收清单照着打勾">11. 验收清单（照着打勾）</a></h2>
 <ul>
-<li><strong>Python</strong>：R在统计和可视化上更专精，而Python在通用编程、大数据处理（如Spark）上更强大。</li>
-<li><strong>SQL</strong>：R更适合复杂分析，而SQL更适合数据查询和数据库操作。</li>
+<li><input disabled="" type="checkbox"> <code>uname -m</code> = x86_64；<code>nvidia-smi</code> 正常；驱动支持 CUDA 12 或 13</li>
+<li><input disabled="" type="checkbox"> Python 3.12 独立环境；只装了一个 CUDA extra</li>
+<li><input disabled="" type="checkbox"> <code>make setup</code> 完成，<code>.env.local</code> 有 <code>DATA_PATH</code>，<code>pip check</code> 通过</li>
+<li><input disabled="" type="checkbox"> 权重缓存命中（<code>HF_HOME</code> 或 <code>$DATA_PATH</code>），记录 revision</li>
+<li><input disabled="" type="checkbox"> 冒烟跑通：<code>inference_samples/*/*_generated.cif</code> 可打开</li>
+<li><input disabled="" type="checkbox"> <code>binder.yaml</code> 经 <code>write_condition_spec_cifs.py</code> 物化无报错</li>
+<li><input disabled="" type="checkbox"> <code>prevalidate_inputs=true</code> 通过（批量前）</li>
+<li><input disabled="" type="checkbox"> 正式跑：<code>num_replicates</code> / <code>batch_size</code> / <code>recycle_strategy</code> 均已显式设定</li>
+<li><input disabled="" type="checkbox"> <code>metrics_tags</code> 与 oracle 环境匹配（否则用 <code>'~metrics'</code>）</li>
+<li><input disabled="" type="checkbox"> <code>per_example_metrics.csv</code> 生成；关键列（pLDDT、RMSD、pass）可读</li>
+<li><input disabled="" type="checkbox"> <code>hydra_outputs/</code> + seed + revision 已归档</li>
+<li><input disabled="" type="checkbox"> 输出目录单一编码；refold 缓存与 transform 变更不冲突</li>
 </ul>
 <hr>
-<h3 id="学习资源推荐"><a class="header" href="#学习资源推荐"><strong>学习资源推荐</strong></a></h3>
-<ul>
-<li><strong>书籍</strong>：
-<ul>
-<li>《R for Data Science》（Hadley Wickham）</li>
-<li>《The Art of R Programming》（Norman Matloff）</li>
-</ul>
-</li>
-<li><strong>在线课程</strong>：
-<ul>
-<li>Coursera（R课程）</li>
-<li>DataCamp（交互式R学习）</li>
-</ul>
-</li>
-<li><strong>社区</strong>：
-<ul>
-<li>R-bloggers（博客聚合）</li>
-<li>Stack Overflow（R问题解答）</li>
-</ul>
-</li>
-</ul>
-<p>R语言的灵活性和统计功能使其成为数据科学领域的核心工具之一，尤其适合需要深度统计分析和可视化的工作场景</p>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="基本操作"><a href="#基本操作" class="header">基本操作</a></h1>
-<p><strong>R for Rstudio</strong></p>
-<blockquote>
-<p>基础指令</p>
-</blockquote>
-<h2 id="1基本数据处理"><a class="header" href="#1基本数据处理">1.基本数据处理</a></h2>
-<p>1.加载数据</p>
-<pre><code class="language-R">library(datasets)  # Load/unload built in base packages manually
-</code></pre>
-<p>2.总结数据(以内置鸢尾数据为例)</p>
-<pre><code class="language-R">head(iris)         # Show the first six lines of iris data
-summary(iris)      # Summary statistics for iris data
-plot(iris)         # Scatterplot matrix for iris data
-</code></pre>
-<p>3.清理缓存</p>
-<pre><code class="language-R"># Clear packages
-detach("package:datasets", unload = TRUE)  # For base
-
-# Clear plots
-dev.off()  # But only if there IS a plot
-
-# Clear console
-cat("\014")  # ctrl+L
-
-# Clear mind :)
-</code></pre>
-<h2 id="2使用r包"><a class="header" href="#2使用r包">2.使用R包</a></h2>
-<h3 id="21几种常用包"><a class="header" href="#21几种常用包">2.1几种常用包</a></h3>
-<h4 id="1dplyr筛选新增列分组统计"><a class="header" href="#1dplyr筛选新增列分组统计">1.dplyr(筛选，新增列，分组统计)</a></h4>
-<blockquote>
-<p>dplyr 是 tidyverse 核心包，专门做数据框(data.frame/tibble)清洗、筛选、变换，管道符 %&gt;% 是标志性写法。</p>
-</blockquote>
-<pre><code class="language-R">函数	作用	
-select()	选择列（挑选变量）	
-filter()	筛选行（按条件筛选样本）	
-mutate()	新增/修改列	
-group_by() + summarise()	分组统计汇总	
-arrange()	排序	
-</code></pre>
-<h4 id="2tidyr表格长宽重塑缺失值处理拆并列"><a class="header" href="#2tidyr表格长宽重塑缺失值处理拆并列">2.tidyr(表格长宽重塑，缺失值处理，拆并列)</a></h4>
-<blockquote>
-<p>也属于tidyverse，专门做数据规整（长宽表转换、缺失值处理）。</p>
-</blockquote>
-<pre><code class="language-R">tidy data（整洁数据）规则：
-1.每一列 = 1个变量
-2.每一行 = 1条观测
-3.每个单元格 = 单个值
-
-函数	功能说明	最简示例	
-pivot_longer()	宽表 → 长表，把多列收拢为「变量‑数值」两列	df %&gt;% pivot_longer(cols=c(t0,t1,t2), names_to="time", values_to="val")	
-pivot_wider()	长表 → 宽表，把分类变量展开为多列	df %&gt;% pivot_wider(names_from=time, values_from=val)	
-drop_na()	删除包含NA的行	df %&gt;% drop_na()
-df %&gt;% drop_na(val)	
-replace_na()	替换NA为指定值	df %&gt;% replace_na(list(val = 0))	
-separate()	一列按分隔符拆分为多列	df %&gt;% separate(col, into=c("a","b"), sep="_")	
-unite()	多列合并为一列	df %&gt;% unite(newcol, c(a,b), sep="_")	
-fill()	向上/向下填充缺失值（时序补数据）	df %&gt;% fill(val, .direction = "down")	
-complete()	补全缺失组合，生成显式NA	df %&gt;% complete(id, time)	
-nest()	把多行数据嵌套进list列（分组嵌套数据框）	df %&gt;% nest(data = -group)	
-unnest()	把嵌套list列展开还原普通行	df %&gt;% unnest(data)	
-</code></pre>
-<h4 id="3stringr文本字符串处理"><a class="header" href="#3stringr文本字符串处理">3.stringr(文本字符串处理)</a></h4>
-<blockquote>
-<p>tidyverse 字符串处理包，library(tidyverse) 加载；函数全部以 str_ 开头，输入优先接收向量，非常适合配合 dplyr 处理表格文本。</p>
-</blockquote>
-<pre><code class="language-R">函数	功能说明	最简示例	
-str_detect()	检测是否匹配模式，返回 TRUE/FALSE（用于filter筛选）	str_detect(x, "abc")	
-str_subset()	直接返回匹配成功的文本	str_subset(x, "abc")	
-str_extract()	提取第一个匹配到的内容	str_extract(x, "\\d+")	
-str_extract_all()	提取全部匹配，返回列表	str_extract_all(x, "\\d+", simplify = TRUE)	
-str_replace()	替换第一个匹配内容	str_replace(x, "a", "A")	
-str_replace_all()	全部替换	str_replace_all(x, "a", "A")	
-str_remove()	删除第一个匹配，等价替换成空	str_remove(x, "\\s")	
-str_remove_all()	全部删除匹配字符	str_remove_all(x, "\\s")	
-str_split()	按分隔符拆分字符串，输出list	str_split(x, "_")	
-str_split_fixed()	拆分，输出固定列数矩阵	str_split_fixed(x, "_", n=2)	
-str_c()	字符串拼接（替代 paste）	str_c(a,"_",b)	
-str_glue()	格式化拼接字符串，支持大括号插值	str_glue("ID:{id}")	
-str_length()	获取字符数量	str_length(x)	
-str_trunc()	字符串截断	str_trunc(x, width=10)	
-str_trim()	去除首尾空白空格换行	str_trim(x)	
-str_squish()	去除首尾+中间多余空格，压缩空白	str_squish(x)	
-str_to_lower()	全部转小写	str_to_lower(x)	
-str_to_upper()	全部转大写	str_to_upper(x)	
-str_to_title()	每个单词首字母大写	str_to_title(x)	
-</code></pre>
-<h4 id="4lubridate解析日期"><a class="header" href="#4lubridate解析日期">4.lubridate(解析日期)</a></h4>
-<blockquote>
-<p>tidyverse时间日期包，专门处理日期‑时间，解决R原生日期繁琐解析；library(tidyverse)可加载，也可单独library(lubridate)
-<strong>核心：快速解析各式各样文本日期、提取年月日时分秒、时间运算、处理时区。</strong></p>
-</blockquote>
-<pre><code class="language-R">函数	功能说明	最简示例	
-解析日期（字符→日期）			
-ymd()	年‑月‑日，自动识别分隔符 - / .	ymd("2026‑08‑05")	
-myd()	月‑日‑年	myd("08‑05‑2026")	
-dmy()	日‑月‑年（欧洲格式）	dmy("05‑08‑2026")	
-ymd_hms()	解析 年‑月‑日 时:分:秒 完整时间	ymd_hms("2026‑08‑05 14:30:20")	
-提取时间组件			
-year()	提取年份	year(dt)	
-month()	提取月份数字；month(dt,label=TRUE)返回月份名称	month(dt)	
-day()	提取当月几号	day(dt)	
-wday()	星期几，1=周日；label=TRUE输出星期名称	wday(dt,label=TRUE)	
-hour()	小时	hour(dt)	
-minute()	分钟	minute(dt)	
-second()	秒数	second(dt)	
-时间运算			
-days(x)	天时间增量	dt + days(7)	
-months(x)	月份增量	dt + months(1)	
-years(x)	年份增量	dt - years(2)	
-weeks(x)	周	dt + weeks(2)	
-interval(start,end)	生成时间区间	interval(d1,d2)	
-%within%	判断时间是否落在区间内	dt %within% interval(d1,d2)	
-舍入对齐			
-floor_date()	向下取整（按月/按周对齐）	floor_date(dt, unit = "month")	
-ceiling_date()	向上取整	ceiling_date(dt, unit = "day")	
-round_date()	就近舍入	round_date(dt, unit="week")	
-时区			
-with_tz()	转换显示时区，时刻不变	with_tz(dt,tz="Asia/Shanghai")	
-force_tz()	强制修改时区，改变实际时刻	force_tz(dt,tz="Asia/Shanghai")	
-</code></pre>
-<h4 id="5httr爬取网页调用api接口传参"><a class="header" href="#5httr爬取网页调用api接口传参">5.httr（爬取网页、调用API、接口传参）</a></h4>
-<blockquote>
-<p>用于R发送HTTP请求,常搭配jsonlite解析返回JSON，也是科研抓取公开数据、调取接口的标配工具。</p>
-</blockquote>
-<pre><code class="language-R">函数	功能说明	最简示例	
-GET()	发送GET请求（查询数据、读取网页，最常用）	GET(url = "https://xxx.com/api")	
-POST()	发送POST请求（提交表单、上传数据、接口写入）	POST(url, body = list(name="test"))	
-PUT()	更新资源接口专用	PUT(url, body = list(data=123))	
-DELETE()	删除接口资源	DELETE(url)	
-add_headers()	自定义请求头（UA、Token、授权、Cookie）	add_headers(Authorization = "Bearer 你的令牌")	
-set_cookies()	携带Cookie发送请求	set_cookies(session="abc123")	
-content()	解析接口返回结果（文本/JSON/网页源码）	content(res, type = "text")	
-fromJSON()	将JSON文本转为R数据框（配合content使用）	fromJSON(content(res, "text"))	
-status_code()	查看HTTP状态码（200成功/404找不到/401权限不足）	status_code(res)	
-url_modify()	快速拼接GET请求参数	url_modify(base_url, query = list(page=1, size=10))	
-</code></pre>
-<h4 id="6ggvis交互式绘图包"><a class="header" href="#6ggvis交互式绘图包">6.ggvis(交互式绘图包)</a></h4>
-<blockquote>
-<p>语法借鉴ggplot2，可以生成网页交互式图表（鼠标悬浮显示数值、筛选、缩放），输出html小部件；现在已经停止维护，项目停滞，新项目优先用plotly替代。</p>
-</blockquote>
-<pre><code class="language-R">函数	功能说明	最简示例	
-ggvis(data, ~x, ~y)	初始化绘图对象，指定数据集、x/y映射	mtcars %&gt;% ggvis(~mpg, ~wt)	
-layer_points()	散点图层	layer_points()	
-layer_lines()	折线图层	layer_lines()	
-layer_bars()	柱状图	layer_bars()	
-layer_histograms()	直方图	layer_histograms()	
-layer_boxplots()	箱线图	layer_boxplots()	
-fill:=	固定填充颜色（:=常量赋值）	fill:="red"	
-fill=~var	映射变量做颜色分组	fill=~cyl	
-add_tooltip()	悬浮提示框，鼠标放上去显示信息	add_tooltip(function(df) df$model)	
-save_html()	保存为独立HTML文件，可以浏览器打开分享	p %&gt;% save_html("plot.html")	
-</code></pre>
-<h4 id="7ggplot2tidyverse核心绘图包"><a class="header" href="#7ggplot2tidyverse核心绘图包">7.ggplot2(tidyverse核心绘图包)</a></h4>
-<blockquote>
-<p>图层式绘图语法（Grammar of Graphics 图形语法）。逻辑：数据 + 映射(aes) + 几何图层 + 坐标轴/主题/标注。加载：library(ggplot2) 或者 library(tidyverse)</p>
-</blockquote>
-<pre><code class="language-R">#模版
-ggplot(数据框, aes(x = x列名, y = y列名, color = 分组变量, fill = 填充分组)) +
-  geom_xxx() +       # 几何图层（画什么图形）
-  labs() +           # 标题坐标轴名字
-  scale_xxx() +      # 坐标轴、颜色刻度
-  theme_xxx()        # 主题样式
-
-  函数	功能说明	最简示例	
-ggplot(df, aes())	初始化画布，设置映射aes	ggplot(iris, aes(x=Sepal.Length,y=Petal.Length))	
-几何图层 geom_			
-geom_point()	散点图	geom_point(size=2,alpha=0.7)	
-geom_line()	折线图（时间序列）	geom_line(linewidth=1)	
-geom_bar()	柱状图/条形图	geom_bar(stat="identity")	
-geom_col()	柱状图，直接使用y数值，不用stat	geom_col()	
-geom_histogram()	直方图，连续变量分布	geom_histogram(bins=20)	
-geom_boxplot()	箱线图，组间分布	geom_boxplot()	
-geom_violin()	小提琴图	geom_violin()	
-geom_density()	密度曲线	geom_density()	
-geom_smooth()	拟合曲线、回归拟合	geom_smooth(method="lm")	
-geom_text()	图上加文字标签	geom_text(aes(label=Species))	
-geom_hline() / geom_vline()	水平/垂直参考线	geom_hline(yintercept=5,lty=2)	
-标签与坐标轴 labs			
-labs()	标题、x轴、y轴、图例名	labs(title="图标题",x="X轴",y="Y轴",color="物种")	
-xlim() ylim()	设置坐标轴范围	xlim(4,8)	
-scale_x_continuous()	连续X轴精细设置	scale_x_continuous(breaks = seq(4,8,1))	
-scale_color_manual()	手动设置分组颜色	scale_color_manual(values=c("red","#3366cc"))	
-分面（子图）			
-facet_wrap(~group)	按变量分多张子图，自动换行	facet_wrap(~Species,ncol=2)	
-facet_grid(A~B)	二维交叉分面	facet_grid(Species ~ .)	
-主题 theme			
-theme_bw()	白底科研常用主题（论文首选）	theme_bw()	
-theme_minimal()	极简无背景	theme_minimal()	
-theme_classic()	经典黑白，只有xy轴框线	theme_classic()	
-theme()	精细调整字体、图例位置	theme(legend.position="bottom")	
-</code></pre>
-<h4 id="8shinyr语言交互式网页应用框架"><a class="header" href="#8shinyr语言交互式网页应用框架">8.Shiny(R语言交互式网页应用框架)</a></h4>
-<blockquote>
-<p>不需要懂HTML/CSS/JS，只用R代码就做网页APP；可本地运行、部署服务器/shinyapps.io。
-<strong>结构固定分为两大块：UI界面(前端) + Server逻辑(后端)</strong></p>
-</blockquote>
-<pre><code class="language-R">函数	功能说明	最简示例	
-UI布局与容器			
-fluidPage()	流体页面，基础页面容器	fluidPage(...)	
-titlePanel()	网页大标题	titlePanel("演示APP")	
-sidebarLayout()	侧边栏布局（最经典）	侧边栏+主面板	
-sidebarPanel()	侧边栏，放控件	sidebarPanel(...)	
-mainPanel()	主面板，放图、表格结果	mainPanel(...)	
-输入控件 input（用户交互）			
-sliderInput()	数值滑块	sliderInput("num","数字",min=1,max=100,value=50)	
-selectInput()	下拉选择框	selectInput("sp","物种",choices=unique(iris$Species))	
-radioButtons()	单选按钮	radioButtons("opt","选择",c("A","B"))	
-checkboxInput()	单个复选框	checkboxInput("show","显示线条")	
-textInput()	文本输入框	textInput("txt","输入文字")	
-actionButton()	执行按钮，点击触发计算	actionButton("go","运行")	
-输出 output（展示结果）			
-plotOutput("p1")	绘图输出位置	UI里放置绘图区域	
-tableOutput("tbl")	表格输出位置	展示数据框表格	
-textOutput("txtout")	文本输出位置	输出文字	
-Server渲染函数			
-renderPlot({})	渲染ggplot/base图	output$p1 &lt;- renderPlot({ ggplot(...) })	
-renderTable({})	渲染表格	output$tbl &lt;- renderTable({ df })	
-renderText({})	渲染文本	output$txtout &lt;- renderText({...})	
-reactive({})	响应式变量，封装计算，多次复用	data_react &lt;- reactive({ input$num })	
-isolate()	屏蔽响应，不随输入自动更新	isolate({ ... })	
-observeEvent()	监听按钮点击事件	observeEvent(input$go,{ ... })	
-运行&amp;部署			
-shinyApp(ui, server)	组装app，返回应用对象	app &lt;- shinyApp(ui,server)	
-runApp(app)	本地启动运行	runApp(app)	
-</code></pre>
-<h4 id="9rior一站式读写各种格式文件的包"><a class="header" href="#9rior一站式读写各种格式文件的包">9.Rio:(R一站式读写各种格式文件的包)</a></h4>
-<blockquote>
-<p>最大特点：统一函数 import() / export()，不用记各个包的readxxx/writexxx，自动识别文件后缀。
-<strong>底层内部调用 readr、data.table、haven、readxl 等，支持csv、xlsx、sav、dta、rds、json、excel等几十种格式。</strong></p>
-</blockquote>
-<pre><code class="language-R">函数	功能说明	最简示例	
-import()	导入数据，自动识别后缀	df &lt;- import("data.xlsx")	
-export()	导出保存数据框	export(df, "out.csv")	
-convert()	文件格式转换，不用进R环境	convert("input.sav","output.csv")	
-import_list()	读取Excel多个sheet，返回列表	lst &lt;- import_list("file.xlsx")	
-export_list()	把列表每个元素存为Excel不同sheet	export_list(lst, "multi_sheet.xlsx")	
-</code></pre>
-<h4 id="10r-markdown报告撰写工具"><a class="header" href="#10r-markdown报告撰写工具">10.R Markdown(报告撰写工具)</a></h4>
-<blockquote>
-<p>把 R代码、文字、公式、图片混写，一键渲染输出 PDF / Word / HTML，科研报告、课程报告、毕业论文、分析笔记主力工具。
-<strong>文件后缀：.Rmd；三部分：YAML头部、Markdown文本、R代码块。</strong></p>
-</blockquote>
-<pre><code class="language-R">功能/函数	说明	示例	
-YAML头	文档全局配置，放在文件最顶端	--- title:标题 output: html_document ---	
-```{r}	R代码块，运行R代码	```{r setup,include=FALSE}	
-include=FALSE	运行代码，但不显示代码、不显示输出	```{r setup,include=FALSE}	
-echo=FALSE	运行代码，隐藏代码，只展示图/结果	```{r fig.width=6,fig.height=4,echo=FALSE}	
-eval=FALSE	只显示代码，不执行代码	```{r eval=FALSE}	
-message=FALSE	屏蔽包加载message信息	message=FALSE	
-warning=FALSE	屏蔽警告warning	warning=FALSE	
-fig.width,fig.height	设置图片宽高英寸	fig.width=7,fig.height=5	
-fig.cap="图注"	设置图片图注	fig.cap="iris散点图"	
-render("xxx.Rmd")	代码渲染生成文档	render("report.Rmd",output_format="pdf_document")	
-</code></pre>
-<h3 id="22-pacman1个包加载所有的r包"><a class="header" href="#22-pacman1个包加载所有的r包">2.2 Pacman(1个包加载所有的R包)</a></h3>
-<blockquote>
-<p>全名为package manager，即包管理器。</p>
-</blockquote>
-<p><strong>LOAD PACKAGES 加载包</strong></p>
-<pre><code class="language-R"># I recommend "pacman" for managing add-on packages. 
-#It will install packages, if needed, and then load the packages.
-install.packages("pacman")
-# 任选其一 Then load the package by using either of the following:
-require(pacman)  # Gives a confirmation message.
-library(pacman)  # No message.
-</code></pre>
-<pre><code class="language-R">#选择要通过pacman加载的R包。
-# Or, by using "pacman::p_load" you can use the p_load
-# function from pacman without actually loading pacman.
-# These are packages I load every time.
-pacman::p_load(pacman, dplyr, GGally, ggplot2, ggthemes, 
-  ggvis, httr, lubridate, plotly, rio, rmarkdown, shiny, 
-  stringr, tidyr) 
-</code></pre>
-<p><strong>全部“插件包”加载完毕后加载数据，开展工作</strong></p>
-<pre><code class="language-R">library(datasets)  # Load/unload base packages manually
-</code></pre>
-<p><strong>CLEAN UP 清理包缓存。</strong></p>
-<pre><code class="language-R"># Clear packages
-p_unload(dplyr, tidyr, stringr) # Clear specific packages
-p_unload(all)  # Easier: clears all add-ons
-detach("package:datasets", unload = TRUE)  # For base
-
-# Clear console
-cat("\014")  # ctrl+L
-
-# Clear mind :)
-</code></pre>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="r语言在科研场景中的实际应用"><a class="header" href="#r语言在科研场景中的实际应用">R语言在科研场景中的实际应用</a></h1>
-<h2 id="1plot"><a class="header" href="#1plot">1.Plot()</a></h2>
-<blockquote>
-<p>绘图指令(plot)，即Basic X-Y Plotting，画出柱形图，散点图，箱形图等。</p>
-</blockquote>
-<hr>
-<h3 id="1基本的可视化"><a class="header" href="#1基本的可视化">1.基本的可视化</a></h3>
-<h4 id="画数据"><a class="header" href="#画数据">画数据</a></h4>
-<p><strong>仍旧以鸢尾数据为例说明各代码</strong></p>
-<pre><code class="language-R"># 加载数据集（包）###################################
-library(datasets)  # Load/unload base packages manually
-</code></pre>
-<pre><code class="language-R"># LOAD DATA ################################################
-head(iris)
-</code></pre>
-<pre><code class="language-R"># PLOT DATA WITH PLOT() 用plot命令画出数据
-
-?plot  # Help for plot()在studio中得到所有plot命令
-
-plot(iris$Species)  # Categorical variable 分类变量
-plot(iris$Petal.Length)  # Quantitative variable 定量变量
-plot(iris$Species, iris$Petal.Width)  # Cat x quant x轴上的分类量化（按species分，出箱形图）
-plot(iris$Petal.Length, iris$Petal.Width)  # Quant pair 变量对量化（横纵坐标都有数据，出散点图）
-plot(iris)  # Entire data frame 整个数据集的变量对比表
-</code></pre>
-<pre><code class="language-R"># Plot with options 图形可调参数
-plot(iris$Petal.Length, iris$Petal.Width,
-  col = "#cc0000",  # Hex code for datalab.cc red 调颜色
-  pch = 19,         # Use solid circles for points 把空心点变成实心
-  main = "Iris: Petal Length vs. Petal Width", #设置标题
-  xlab = "Petal Length", #设置x轴名称
-  ylab = "Petal Width") #设置y轴名称
-</code></pre>
-<h4 id="画函数"><a class="header" href="#画函数">画函数</a></h4>
-<pre><code class="language-R"># PLOT FORMULAS WITH PLOT() 用plot命令画函数################
-plot(cos, 0, 2*pi) #余弦（0～2pi）
-plot(exp, 1, 5)#e的指数（1～5次）
-plot(dnorm, -3, +3)#正态分布（-3～3）
-</code></pre>
-<pre><code class="language-R"># Formula plot with options
-plot(dnorm, -3, +3,
-  col = "#cc0000",
-  lwd = 5,
-  main = "Standard Normal Distribution",
-  xlab = "z-scores",
-  ylab = "Density")
-</code></pre>
-<p><strong>清理</strong></p>
-<pre><code class="language-R"># CLEAN UP #################################################
-
-# Clear packages
-detach("package:datasets", unload = TRUE)
-
-# Clear plots
-dev.off()  # But only if there IS a plot
-
-# Clear console
-cat("\014")  # ctrl+L
-
-# Clear mind :)
-</code></pre>
-<h3 id="2变量间的可视化-散点图"><a class="header" href="#2变量间的可视化-散点图">2.变量间的可视化-散点图</a></h3>
-<p><strong>散点图（Scatterplots）</strong></p>
-<blockquote>
-<p>作用：1.寻找两变量相关性（线性等）；2.发展、延伸趋势（扇形等）；3.异常值</p>
-</blockquote>
-<hr>
-<p>准备</p>
-<pre><code class="language-R"># LOAD DATASETS PACKAGES 
-library(datasets)  # Load/unload base packages manually
-
-# LOAD DATA (1974年汽车道路测试数据)
-?mtcars
-head(mtcars) #列出所有数据
-</code></pre>
-<p>画图</p>
-<pre><code class="language-R"># PLOTS 
-# Good to first check univariate distributions
-#画图前，先看目标对象/变量的频数分布直方图以概览。
-hist(mtcars$wt) #hist(数据集$变量)
-hist(mtcars$mpg)
-</code></pre>
-<pre><code class="language-R"># Basic X-Y plot for two quantitative variables
-plot(mtcars$wt, mtcars$mpg) #R自动识别两个变量，并选择以最合适的散点图输出。
-
-# Add some options 设置外观细节。
-plot(mtcars$wt, mtcars$mpg,
-  pch = 19,         # Solid circle
-  cex = 1.5,        # Make 150% size
-  col = "#cc0000",  # Red
-  main = "MPG as a Function of Weight of Cars",
-  xlab = "Weight (in 1000 pounds)",
-  ylab = "MPG")
-</code></pre>
-<p><strong>清理</strong></p>
-<pre><code class="language-R"># CLEAN UP #################################################
-
-# Clear packages
-detach("package:datasets", unload = TRUE)
-
-# Clear plots
-dev.off()  # But only if there IS a plot
-
-# Clear console
-cat("\014")  # ctrl+L
-
-# Clear mind :)
-</code></pre>
-<h3 id="3图像的立体化-叠加图"><a class="header" href="#3图像的立体化-叠加图">3.图像的立体化-叠加图</a></h3>
-<p><strong>叠加图（OverlayingPlots）</strong></p>
-<blockquote>
-<p>多角度，多层次且直观的数据解析-像毕加索的画。</p>
-</blockquote>
-<p>准备</p>
-<pre><code class="language-R"># INSTALL AND LOAD PACKAGES ################################
-library(datasets)  # Load/unload base packages manually
-# LOAD DATA ################################################
-# Annual Canadian Lynx trappings 1821-1934(加拿大猞猁数据集)
-?lynx
-head(lynx)
-</code></pre>
-<p>画图</p>
-<pre><code class="language-R"># HISTOGRAM ################################################
-
-# Default #默认的频数分布直方图
-hist(lynx)
-</code></pre>
-<p>设置图像细节</p>
-<pre><code class="language-R"># Add some options
-hist(lynx,
-     breaks = 14,          # "Suggests" 14 bins 建议分14组
-     freq   = FALSE,       # Axis shows density, not freq.（设置成密度而非频率，即让输出是总分布的比例）
-     col    = "thistle1",  # Color for histogram 淡紫色/粉红色
-     main   = paste("Histogram of Annual Canadian Lynx",
-                    "Trappings, 1821-1934"),
-     xlab   = "Number of Lynx Trapped")
-</code></pre>
-<p><strong>curve()</strong>:添加正态分布曲线</p>
-<pre><code class="language-R"># Add a normal distribution 用curve命令增加一个正态分布，在原图基础上对比差异。
-curve(dnorm(x, mean = mean(lynx), sd = sd(lynx)), #使用链接数据的平均值和方差
-      col = "thistle4",  # Color of curve 颜色略有不同
-      lwd = 2,           # Line width of 2 pixels 线条设置为两个像素宽
-      add = TRUE)        # Superimpose on previous graph 用add来画在上一个图上
-</code></pre>
-<p><strong>lines()</strong>:添加核密度估计器（跟随数据分布走向的类钟形曲线）</p>
-<pre><code class="language-R"># Add two kernel density estimators 
-lines(density(lynx), col = "blue", lwd = 2) #（标准核密度估计器，颜色，线宽）
-lines(density(lynx, adjust = 3), col = "purple", lwd = 2)#（调横越的平均值/移动平均线（增加3个单位））
-</code></pre>
-<p><strong>rug()</strong>:在每个单独数据点下加一条垂直线</p>
-<pre><code class="language-R"># Add a rug plot
-rug(lynx, lwd = 2, col = "gray")
-</code></pre>
-<p>如常清理</p>
-<pre><code class="language-R"># CLEAN UP #################################################
-
-# Clear packages
-detach("package:datasets", unload = TRUE)  # For base
-
-# Clear plots
-dev.off()  # But only if there IS a plot
-
-# Clear console
-cat("\014")  # ctrl+L
-
-# Clear mind :)
-</code></pre>
-<h2 id="2hist"><a class="header" href="#2hist">2.hist()</a></h2>
-<blockquote>
-<p>Histograms,频数分布直方图。帮助寻找：1.分布的形状（单峰、双峰、倾斜）；2.缺口；3.异常值；4.对称性。</p>
-</blockquote>
-<hr>
-<h3 id="基本的频数分布直方图"><a class="header" href="#基本的频数分布直方图">基本的频数分布直方图</a></h3>
-<pre><code class="language-R"># BASIC HISTOGRAMS 
-hist(iris$Sepal.Length)     #hist(数据集$对象.变量)，即定向变量。
-hist(iris$Sepal.Width)
-hist(iris$Petal.Length)
-hist(iris$Petal.Width)
-</code></pre>
-<hr>
-<h3 id="分组的频数分布直方图"><a class="header" href="#分组的频数分布直方图">分组的频数分布直方图</a></h3>
-<pre><code class="language-R"># HISTOGRAM BY GROUP
-# Put graphs in 3 rows and 1 column 三行一列
-par(mfrow = c(3, 1)) #先为目标输出格式分组
-
-# Histograms for each species using options
-hist(iris$Petal.Width [iris$Species == "setosa"],  #变量和行选择
-  xlim = c(0, 3), #对x轴的limit，手动确保三个平行的直方图有相同的x轴刻度
-  breaks = 9, #建议步长
-  main = "Petal Width for Setosa", #标题
-  xlab = "", #设置成无x标签（更简洁）
-  col = "red") #柱形为红色
-
-hist(iris$Petal.Width [iris$Species == "versicolor"],
-  xlim = c(0, 3),
-  breaks = 9,
-  main = "Petal Width for Versicolor",
-  xlab = "",
-  col = "purple")
-
-hist(iris$Petal.Width [iris$Species == "virginica"],
-  xlim = c(0, 3),
-  breaks = 9,
-  main = "Petal Width for Virginica",
-  xlab = "",
-  col = "blue")
-</code></pre>
-<p><strong>以下为示例</strong>
-<label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="images/r-hist.png" alt="示例"><span class="img-wrapper"><img src="images/r-hist.png" alt="示例"></span></label>
-<strong>最后别忘了恢复到默认输出模式！！！</strong></p>
-<pre><code class="language-R"># Restore graphic parameter 回到标准输出模式。
-par(mfrow=c(1, 1))
-</code></pre>
-<h2 id="3summary"><a class="header" href="#3summary">3.summary()</a></h2>
-<blockquote>
-<p>Basic Summary Function in R.
-1.The idea here is something could be done after the Pictures.
-2.Get some precision(精度)</p>
-</blockquote>
-<hr>
-<p>代码仍以鸢尾为例：</p>
-<p>准备</p>
-<pre><code class="language-R"># INSTALL AND LOAD PACKAGES ################################
-library(datasets)  # Load/unload base packages manually
-# LOAD DATA ################################################
-head(iris)
-</code></pre>
-<p>三种Summary：</p>
-<pre><code class="language-R"># SUMMARY()
-summary(iris$Species)       # Categorical variable 每一类别计数
-summary(iris$Sepal.Length)  # Quantitative variable 获得精确的分数分布（上下四分位数，中位数，平均数等）
-summary(iris)               # Entire data frame 综合前二者对整个数据表的最详细总结
-</code></pre>
-<p>如常清理</p>
-<pre><code class="language-R"># CLEAN UP #################################################
-
-# Clear packages
-detach("package:datasets", unload = TRUE)  # For base
-
-# Clear plots
-dev.off()  # But only if there IS a plot
-
-# Clear console
-cat("\014")  # ctrl+L
-
-# Clear mind :)
-</code></pre>
-<h2 id="4describe"><a class="header" href="#4describe">4.Describe()</a></h2>
-<blockquote>
-<p>For more details-From psych package-来自心理学研究开发的R包。</p>
-</blockquote>
-<p><strong>可获得的细节：n-样本量；mean-平均值；SD-Standard Deviation-标准差；median-中位数；10% trimmed mean-10%截尾均值；MAD-绝对偏差中位数；min/max；range；skewness-偏度；kurtosis-峰度；SE-标准误差</strong></p>
-<blockquote>
-<p>在已经生成图片的基础上再想获得详细的数据。</p>
-</blockquote>
-<p>第一步：由pacman载入</p>
-<pre><code class="language-R"># Use pacman to load add-on packages as desired
-pacman::p_load(pacman, psych) 
-</code></pre>
-<p>控制台输出如下即完成</p>
-<pre><code class="language-bash">&gt; # Use pacman to load add-on packages as desired
-&gt; pacman::p_load(pacman, psych) 
-also installing the dependencies ‘mnormt’, ‘GPArotation’
-trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/mnormt_2.1.2.tgz'
-trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/GPArotation_2026.8-2.tgz'
-trying URL 'https://cran.rstudio.com/bin/macosx/sonoma-arm64/contrib/4.6/psych_2.6.5.tgz'
-
-The downloaded binary packages are in
- /var/folders/j6/2yxzb2wn2yz9dwy69fkqtg8h0000gn/T//RtmpVzzrfr/downloaded_packages
-
-psych installed
-</code></pre>
-<p><strong>开始Describe()</strong></p>
-<pre><code class="language-R"># For quantitative variables only.
-describe(iris$Sepal.Length)  # One quantitative variable-一个定量变量
-describe(iris)               # Entire data frame-整个数据集
-</code></pre>
-<p>得到如下结果:</p>
+<h2 id="附录-a参考链接"><a class="header" href="#附录-a参考链接">附录 A：参考链接</a></h2>
 <div class="table-wrapper">
 <table>
 <thead>
-<tr><th>vars</th><th>n</th><th>mean</th><th>sd</th><th>median</th><th>trimmed</th><th>mad</th><th>min</th><th>max</th><th>range</th><th>skew</th><th>kurtosis</th><th>se</th></tr>
+<tr><th>内容</th><th>链接</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>150</td><td>5.84</td><td>0.83</td><td>5.8</td><td>5.81</td><td>1.04</td><td>4.3</td><td>7.9</td><td>3.6</td><td>0.31</td><td>-0.61</td><td>0.07</td></tr>
+<tr><td>代码仓库</td><td><a href="https://github.com/RosettaCommons/RFD4-Proteina">https://github.com/RosettaCommons/RFD4-Proteina</a></td></tr>
+<tr><td>权重 / 模型卡</td><td><a href="https://huggingface.co/nvidia/RFD4-Proteina">https://huggingface.co/nvidia/RFD4-Proteina</a></td></tr>
+<tr><td>项目页</td><td><a href="https://rfd4-proteina.org/">https://rfd4-proteina.org/</a></td></tr>
+<tr><td>Quickstart</td><td><a href="https://rfd4-proteina.org/latest/quickstart.html">https://rfd4-proteina.org/latest/quickstart.html</a></td></tr>
+<tr><td>安装（硬件/容器/SLURM）</td><td><a href="https://rfd4-proteina.org/latest/installation.html">https://rfd4-proteina.org/latest/installation.html</a></td></tr>
+<tr><td>输入总览</td><td><a href="https://rfd4-proteina.org/latest/how-to/input_prep/index.html">https://rfd4-proteina.org/latest/how-to/input_prep/index.html</a></td></tr>
+<tr><td>YAML/JSON spec 指南</td><td><a href="https://rfd4-proteina.org/latest/how-to/input_prep/yaml-json.html">https://rfd4-proteina.org/latest/how-to/input_prep/yaml-json.html</a></td></tr>
+<tr><td>spec 字段参考</td><td><a href="https://rfd4-proteina.org/latest/reference/yaml-json.html">https://rfd4-proteina.org/latest/reference/yaml-json.html</a></td></tr>
+<tr><td>运行模型 / 采样参数 / 排错</td><td><a href="https://rfd4-proteina.org/latest/how-to/run-the-model.html">https://rfd4-proteina.org/latest/how-to/run-the-model.html</a></td></tr>
+<tr><td>Cookbook（任务配方）</td><td><a href="https://rfd4-proteina.org/latest/how-to/cookbook.html">https://rfd4-proteina.org/latest/how-to/cookbook.html</a></td></tr>
+<tr><td>部分扩散 / 逆折叠</td><td><a href="https://rfd4-proteina.org/latest/how-to/partial-diffusion.html">https://rfd4-proteina.org/latest/how-to/partial-diffusion.html</a></td></tr>
+<tr><td>奖励引导搜索</td><td><a href="https://rfd4-proteina.org/latest/how-to/search.html">https://rfd4-proteina.org/latest/how-to/search.html</a></td></tr>
+<tr><td>打分与 refolding</td><td><a href="https://rfd4-proteina.org/latest/how-to/evaluate-with-metrics.html">https://rfd4-proteina.org/latest/how-to/evaluate-with-metrics.html</a></td></tr>
+<tr><td>输出格式</td><td><a href="https://rfd4-proteina.org/latest/reference/output-format.html">https://rfd4-proteina.org/latest/reference/output-format.html</a></td></tr>
+<tr><td>checkpoint 参考</td><td><a href="https://rfd4-proteina.org/latest/reference/checkpoints.html">https://rfd4-proteina.org/latest/reference/checkpoints.html</a></td></tr>
+<tr><td>CLI 参数全集</td><td><a href="https://rfd4-proteina.org/latest/reference/cli-options.html">https://rfd4-proteina.org/latest/reference/cli-options.html</a></td></tr>
 </tbody>
 </table>
 </div>
-<p>clean</p>
-<pre><code class="language-R"># CLEAN UP #################################################
+<h2 id="附录-b命令"><a class="header" href="#附录-b命令">附录 B：命令</a></h2>
+<pre><code class="language-bash"># 安装
+git clone --depth 1 https://github.com/RosettaCommons/RFD4-Proteina.git &amp;&amp; cd RFD4-Proteina
+make setup &amp;&amp; source .venv/bin/activate
 
-# Clear environment
-rm(list = ls()) 
+# 自检
+python -m pip check &amp;&amp; rfd4-generate --help &gt;/dev/null &amp;&amp; echo READY
 
-# Clear packages
-p_unload(all)  # Remove all add-ons
-detach("package:datasets", unload = TRUE)   # For base
+# 冒烟
+rfd4-generate inference_experiment=quickstart inputs=binder.yaml out_dir=./runs/first
 
-# Clear console
-cat("\014")  # ctrl+L
+# 输入物化检查
+python scripts/write_condition_spec_cifs.py binder.yaml --out-dir ./cifs
 
-# Clear mind :)
+# 正式（binder）
+rfd4-generate inputs=binder.yaml recycle_strategy=medium/front_loaded \
+  num_replicates=100 batch_size=8 seed=42 out_dir=./runs/pdl1_med \
+  metrics_tags='[ppi_refolding,hotspot_conditioning]' save_chain_of_interest=true
+
+# 离线打分
+rfd4-evaluate inputs=./runs/pdl1_med/inference_samples \
+  metrics_tags='[ppi_refolding]' out_dir=./runs/pdl1_med_eval
+
+# 合并多作业
+python -m rfproteina.inference_utils.aggregate_metrics ./runs/pdl1_med/inference_metrics/
+
+# 配置快照
+rfd4-generate inputs=binder.yaml --cfg job &gt; resolved_config.yaml
 </code></pre>
 <div style="break-before: page; page-break-before: always;"></div>
-<h1 id="医学笔记"><a class="header" href="#医学笔记">医学笔记</a></h1>
-<h2 id="医学物理学"><a class="header" href="#医学物理学">医学物理学</a></h2>
+<h1 id="读到的论文中可能有助于课题的方法论总结"><a class="header" href="#读到的论文中可能有助于课题的方法论总结">读到的论文中，可能有助于课题的方法论总结</a></h1>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="methods-cas13核酸酶抑制剂的de-novo设计"><a class="header" href="#methods-cas13核酸酶抑制剂的de-novo设计">Methods Cas13核酸酶抑制剂的<em>De novo</em>设计</a></h1>
+<p>摘要：利用 <em>De novo</em> 蛋白质设计，来开发用于控制CRISPR-Cas活性的新自然蛋白质。证明使用人工智能（AIcrs）设计的Acrs能够对CRISPR-Cas13a核酸酶活性进行高效和特异性的抑制，包括全面的设计验证工作流程。将AIcrs作为CRISPR-Cas的抑制剂的生成是发现自然编码Acrs的一种高度成本效益、可行和高效的替代方案。</p>
+<ol>
+<li>
+<p>确定标靶（target）：瞄准了已经“well-studied and structurally characterized” 的LbuCas13a，且其中不存在已知的天然Acrs。LbuCas13a还已经被用作可编程mRNA靶向和高效噬菌体基因组编辑的工具。LbuCas13a的有效抑制剂将能够在RNA敲除应用中暂时调节核酸酶功能或减少细胞毒性。</p>
+</li>
+<li>
+<p>细化：确定结构域（domain），“higher eukaryotes and prokaryotes nucleotide-binding (HEPN) endoribonuclease domain”。重要的作用：该结构域在VI型CRISPR-Cas13系统中严格保守。HEPN核酸酶切割底物RNA，以响应crRNA杂交到互补激活RNA（aRNA）。</p>
+</li>
+<li>
+<p>RoseTTAFold-Diffusion：使用RFdiffusion，生成蛋白质支架来创建AIcrs。设计依据：通过与残基H473和近端表面可访问的疏水残基（V411、V421和F995）的保守HEPN核酸酶活性位点口袋相互作用，直接阻止底物RNA识别。</p>
+</li>
+<li>
+<p>多结构对齐（MSTA）分析过滤：“The final set of 96 AIcr designs were then analyzed by multiple-structure alignment (MSTA)”。96个过滤AIcr设计的MSTA树植根于GFP（黑色）并按结构类着色。显示具有代表性的结构多样化的AIcrs。</p>
+<h3 id="aicrs的计算设计与分析"><a class="header" href="#aicrs的计算设计与分析">AIcrs的计算设计与分析</a></h3>
+<p>Lbu HEPN核酸酶抑制剂设计使用了RFdiffusion（版本1.1）<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR29" title="Watson, J. L.等. 使用RFdiffusion从头设计蛋白质结构和功能. Nature 620, 1089–1100 (2023).">29</a>。针对热点位点V411、V421、H473和F995，共生成了10,000个70–130个氨基酸的α和混合αꞵ拓扑结构设计。使用ProteinMPNN<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR30" title="Dauparas, J.等. 使用ProteinMPNN进行稳健的深度学习蛋白质序列设计. Science 378, 49–56 (2022).">30</a>进行逆折叠，随后使用FastRelax进行能量最小化。预测质量通过ProteinMPNN中实现的AlphaFold2初始猜测进行评估。设计被过滤掉预测对齐误差（PAE）相互作用得分&lt;10（参考文献<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR59" title="Bennett, N. R.等. 使用深度学习改进从头设计蛋白质结合剂. Nat. Commun. 14, 2625 (2023).">59</a>）的设计。这80个设计经过进一步的ProteinMPNN（迭代或顺序）处理以最小化PAE相互作用得分。最终选定的96个候选物基于手动AlphaFold2模型评估、总体预测局部距离差异测试和目标r.m.s.d.进行选择。设计多样性通过FoldMason<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR60" title="Gilchrist, C. L. M., Mirdita, M. &amp; Steinegger, M. 使用FoldMason进行大规模蛋白质结构比对. 生物Rxiv预印本
+https://doi.org/10.1101/2024.08.01.606130
+(2024).">60</a>（默认参数，GFP为根）进行评估，可视化和注释使用iTol<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR61" title="Letunic, I. &amp; Bork, P. 交互式生命之树（iTOL）v5：用于系统发育树显示和注释的在线工具. Nucleic Acids Res. 49, W293–W296 (2021).">61</a>,<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR62" title="Letunic, I. &amp; Bork, P. 交互式生命之树（iTOL）v6：系统发育树显示和注释工具的最新更新. Nucleic Acids Res. 52, W78–W82 (2024).">62</a>。使用JalView<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR63" title="Waterhouse, A. M., Procter, J. B., Martin, D. M., Clamp, M. &amp; Barton, G. J. Jalview版本2：多重序列比对编辑器和分析平台. Bioinformatics 25, 1189–1191 (2009).">63</a>可视化多重序列比对。用于描述设计与靶标相互作用的参数（界面面积（Å2）、Δ<em>G</em>、<em>D</em>max、非球形度和水合半径）使用Python包MDAnalysis<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR64" title="Michaud-Agrawal, N., Denning, E. J., Woolf, T. B. &amp; Beckstein, O. MDAnalysis：用于分子动力学模拟分析的工具包. J. Comput. Chem. 32, 2319–2327 (2011).">64</a>和PISA<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR65" title="Krissinel, E. &amp; Henrick, K. 从晶体状态推断大分子复合物结构. J. Mol. Biol. 372, 774–797 (2007).">65</a>计算。对选定的96个结合剂的主序列和折叠结构的组合使用Foldseek<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR38" title="van Kempen, M.等. 使用Foldseek进行快速和准确的蛋白质结构搜索. Nat. Biotechnol. 42, 243–246 (2024).">38</a>在线进行评估，模式为3Di/AA，对比六个不同的数据库：AlphaFold/UniProt50版本4、AlphaFold/Swiss-Prot数据库版本4、CATH50版本4.3.0、MGnify-ESM30版本1、PDB100版本20240101和GMGCL版本2204。对于每个比对，我们记录了<em>E</em>值，并可视化检查了结构相似度高的匹配PDB结构以评估重叠程度。如果比对仅对应于较大蛋白质中的一个小局部结构，并且不匹配独立的蛋白质折叠或结构域，则认为AIcr不存在显著的结构匹配。每个AIcr都使用<em>E</em>. <em>coli</em>密码子优化，并克隆到pET-29(+)中，带有框内C端六组氨酸标签（Twist Bioscience）。所有用于体外实验的crRNA、aRNA和报告序列均列在补充数据<a href="https://www.nature.com/articles/s41589-025-02136-3#MOESM3">1</a>中。</p>
+</li>
+</ol>
+<h3 id="cas13蛋白的表达与纯化"><a class="header" href="#cas13蛋白的表达与纯化">Cas13蛋白的表达与纯化</a></h3>
+<p>Cas13同源物及其序列详见补充表<a href="https://www.nature.com/articles/s41589-025-02136-3#MOESM1">2</a>。重组Cas13的表达方法如之前所述<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR66" title="Knott, G. J. et al. Guide-bound structures of an RNA-targeting A-cleaving CRISPR–Cas13a enzyme. Nat. Struct. Mol. Biol. 24, 825–833 (2017).">66</a>。简要来说，Cas13在Terrific broth (TB)培养基中（加入适当抗生素）表达，接种0.5% (v/v)的过夜培养物，37 °C，180 rpm培养直至OD600达到0.5–0.6，然后进行20分钟冷休克，接着加入0.5 mM IPTG，继续在16 °C，180 rpm条件下培养16小时。通过离心（4,000<em>g</em>，20分钟）收集细胞，并在液氮中快速冷冻后存放在−80 °C。用于纯化Cas13同源物的所有缓冲液都相同，除了TccCas13a的pH值为7.5。细胞在裂解缓冲液（50 mM Tris pH 7.0, 500 mM NaCl, 10 mM Imidazole, 5% (v/v)甘油, 1 mM TCEP, 0.5 mM PMSF，以及不含EDTA的蛋白酶抑制剂混合液(Roche)）中重悬并超声破碎。破碎液经离心（35,000<em>g</em>, 4 °C，45分钟）澄清，上清液在4 °C条件下与Ni-NTA树脂（Qiagen）孵育1小时。树脂用10个柱体积的缓冲液1（20 mM Tris pH 7.0, 500 mM KCl, 10 mM imidazole, 5% (v/v)甘油和1 mM TCEP）洗涤，接着用含20 mM imidazole的缓冲液1洗涤10个柱体积，最后用含300 mM imidazole的缓冲液1洗脱5个柱体积。Cas13的分馏合并后，在4 °C下过夜透析（14-kDa分子量截留值(MWCO)），透析液与50 mM HEPES, 150 mM NaCl, 5% (v/v)甘油和1 mM TCEP缓冲液进行透析，并在烟草蚀纹病毒蛋白酶（1:50重量比）存在的情况下进行。过滤后的透析液加载到5毫升HiTrap SP（Cytiva）柱上，用10-CV KCl梯度（0.15–1 M）洗脱。收集主要峰分馏，经Amicon（30-kDa MWCO）浓缩后，进行SEC（S200 16/600，Cytiva），在20 mM HEPES pH 7.0, 200 mM KCl, 10% (v/v)甘油和1 mM TCEP中展开。蛋白纯度通过SDS–PAGE检测，主要峰分馏浓缩至60 µM（30-kDa MWCO；Amicon）。纯化后的蛋白分装后迅速用液氮冷冻，并保存在−80 °C。</p>
+<h3 id="无细胞aicr生产筛选和数据分析"><a class="header" href="#无细胞aicr生产筛选和数据分析">无细胞AIcr生产、筛选和数据分析</a></h3>
+<p>使用T7正向和反向引物（补充数据<a href="https://www.nature.com/articles/s41589-025-02136-3#MOESM3">1</a>）并采用2× Q5聚合酶主混合液（New England Biolabs）对Cas13a AIcr开放阅读框进行扩增，并使用QiaQuick PCR清洁试剂盒（Qiagen）进行纯化。每个AIcr均从2 nM的纯化PCR产物中表达，使用PUREFrex 2.0（GeneFrontier）无细胞表达系统，按照制造商的说明书进行制备。反应混合液在37 °C下孵育4小时，并在4 °C下保存直至检测。LbuCas13a–crRNA核糖核蛋白（RNP）复合物（400 nM LbuCas13a和400 nM crRNA（Integrated DNA Technologies））在1× Cas13切割缓冲液（20 mM HEPES–K pH 6.8，50 mM KC，5 mM MgCl2和5%（v/v）甘油）中，在室温下至少孵育15分钟，最长不超过1小时。AIcr和底物报告混合液在加入20 µl体外翻译AIcr溶液前，制备为10 µl，其中包含0.67 µM荧光报告RNA和13.33 pM aRNA，使用3× Cas13切割缓冲液。在黑色384孔板（Corning，3820）中，通过将5 µl RNP溶液与15 µl AIcr–aRNA报告溶液混合，检测Cas13a HEPN核酸酶活性。在37 °C下每分钟监测荧光值2小时（ClarioSTAR plus，BMG），提取60分钟时的荧光值，并对无AIcrVIA对照进行归一化处理，以表示激活LbuCas13a活性的比例（热图）。</p>
+<h3 id="aicr-小规模蛋白表达与纯化"><a class="header" href="#aicr-小规模蛋白表达与纯化">AIcr 小规模蛋白表达与纯化</a></h3>
+<p>AIcr 质粒转化到 BL21 (DE3) <em>E</em>. <em>coli</em> 中，用单菌落接种于过夜表达的 TB 培养基（Novagen）中，该培养基含有 50 µg ml−1 链霉素（Merck）。培养在 37 °C 下进行 8 h，随后在 16 °C 下培养 16 h，离心；细胞沉淀被冷冻在 −80 °C。解冻后的细胞沉淀在室温下用化学裂解液（BPer，Thermo Fisher Scientific）裂解 20 min，然后在 4 °C 下以 17,000<em>g</em> 离心 10 min 以澄清。含有可溶性 AIcr 的上清液在 4 °C 下与 Ni-NTA superflow 凝胶（Qiagen）孵育 1 h，分别用含 10 mM 和 20 mM 咪唑的缓冲液 A（50 mM Tris pH 7.0, 500 mM NaCl, 5% (v/v) 甘油和 1 mM TCEP）洗涤两次；蛋白质用含 300 mM 咪唑的缓冲液 A 进行洗脱。批次纯化后，使用考马斯亮蓝染色的 SDS–PAGE 分析和 QuickStart Bradford（Bio-Rad）试剂盒确认洗脱 AIcrs 的浓度和纯度。</p>
+<h3 id="cas13aaicr结合实验"><a class="header" href="#cas13aaicr结合实验">Cas13a–AIcr结合实验</a></h3>
+<p>初始结合评估使用GatorPrime BLI仪器（Solve Scientific）进行双层干涉测量，固定AIcrs以评估其与重组LbuCas13在30 °C及整个实验过程中以1,000 rpm振荡下的结合情况。LbuCas13a复合物在20 mM Tris-HCl pH 7.5、150 mM KCl、5%（v/v）甘油和1 mM TCEP的缓冲液中配制为5 µM，其中crRNA单独使用（1:1.2摩尔比例）或与aRNA结合（1:1.2:1.4摩尔比例），然后在室温下孵育10分钟，之后稀释至200 nM的Gator缓冲液Q（PBS pH 7.4，0.2%（w/v）BSA和0.02%（v/v）Tween 20）。批量纯化的AIcrs在缓冲液Q中稀释1:20，并固定在抗His探针上3分钟，用缓冲液Q洗涤2分钟，随后与制备好的200 nM Cas13 RNP复合物结合3分钟，并在缓冲液Q中解离3分钟。所有结合曲线均以“无AIcr加载”运行作为基线。结合响应的最大高度归一化到AIcr加载高度响应（单位为nm）用于生成热图。</p>
+<h3 id="cas13aaicrvia竞争实验和数据分析"><a class="header" href="#cas13aaicrvia竞争实验和数据分析">Cas13a–AIcrVIA竞争实验和数据分析</a></h3>
+<p>在批量反应中，LbuCas13–crRNA RNP复合物通过在室温下将133 nM LbuCas13a和crRNA（1:1比例）与1× Cas13a切割缓冲液混合15分钟制备而成。反应开始时，将15 μl的RNP复合物加入黑色384孔板中，并加入5 μl的aRNA报告结合混合物（如上所述，但使用纯化的AIcr），最终浓度为1 μM AIcr，100 nM RNP复合物，0.2 μM荧光报告探针，10 pM aRNA和1× Cas13a切割缓冲液。在37 °C下，使用荧光计（ClarioSTAR plus，BMG）每分钟测量荧光输出2小时。</p>
+<p>对于Cas13 AIcrVIA竞争实验，将Cas13a RNP复合物以2:1的Cas13:crRNA比例在室温下混合15分钟，使用1× Cas13a切割缓冲液制备。在黑色384孔板中，将15 μl的RNP复合物加入5 μl的aRNA报告结合混合物，最终浓度为50 nM RNP复合物，1 μM–0.2 pM AIcr Cas13a候选物，500 nM荧光报告探针以及不同Cas13同源物（LbuCas13a，20 pM；LbaCas13a，0.5 nM；TccCas13a，1 nM；RfxCas13d，50 nM；LbuCas13aΔ409–421，50 pM）的各种aRNA浓度。在37 °C下，使用荧光计每30秒或每分钟测量荧光输出30分钟。使用GraphPad Prism版本10.1，通过测量LbuCas13a、TccCas13a和RfxCas13d反应从0到30分钟的线性斜率来计算IC50值，并通过“抑制剂与响应（三参数）”分析斜率，设置底部约束为0以生成IC50值。</p>
+<h3 id="大规模表达和纯化aicrvias"><a class="header" href="#大规模表达和纯化aicrvias">大规模表达和纯化AIcrVIAs</a></h3>
+<p>AIcrVIA1–AIcrVIA3序列列于附加表格<a href="https://www.nature.com/articles/s41589-025-02136-3#MOESM1">2</a> (Addgene, 234054, 234053和234052)。将<em>E</em>. <em>coli</em> BL21 (DE3)细胞转化并在补充了庆大霉素（50 µg ml−1）的TB培养基中培养，温度为37 °C，转速为200 rpm。当OD600约为0.6时，进行冷休克处理，并用IPTG诱导蛋白表达，最终浓度为0.5 mM，然后在18 °C下过夜培养。细胞在4 °C下以4,000<em>g</em>离心25分钟收集，用裂解缓冲液（20 mM Tris pH 7.5，500 mM NaCl，10% (v/v)甘油和10 mM咪唑）洗涤，迅速冷冻并在−80 °C储存。将细胞沉淀重悬于含1 mM TCEP和EDTA-free蛋白酶抑制剂的裂解缓冲液中，比例为每1 g湿细胞沉淀使用10 ml缓冲液。细胞用超声波裂解，裂解液在4 °C下以40,000<em>g</em>离心30分钟澄清。澄清的裂解液在4 °C下与Ni-NTA树脂孵育1小时，轻轻摇晃。树脂随后用10个柱体积的含20 mM咪唑和1 mM TCEP的裂解缓冲液洗涤，然后用5个柱体积的含200 mM咪唑和1 mM TCEP的裂解缓冲液洗脱。含有目标蛋白的组分被合并，并使用浓缩器（3-kDa MWCO; Amicon）进行浓缩，然后装载至S75 10/300柱（Cytiva）上，柱运行条件为20 mM Tris pH 7.5，150 mM KCl，5% (v/v)甘油和1 mM TCEP。洗脱的蛋白组分要么迅速冷冻在液氮中，要么进一步浓缩后储存于−80 °C直至进一步纯化。所有三个AIcrVIAs序列均通过液相色谱联用电喷雾电离串联质谱法确认。</p>
+<h3 id="荧光偏振"><a class="header" href="#荧光偏振">荧光偏振</a></h3>
+<p>LbuCas13a–crRNA RNP复合物在1× Cas13a切割缓冲液中于室温下组装15分钟。RNP复合物进行两倍系列稀释，并与40 nM 5′6-FAM标记的aRNA和2 μM AIcrVIAs（最终浓度）在37 °C下孵育2小时。每5分钟测量一次荧光偏振和各向异性值，以确定系统是否达到平衡（ClarioStar plus，BMG LabTech）。荧光各向异性及偏振值使用MARS数据采集软件（BMG LabTech）进行计算，曲线拟合使用单位点特异性结合（GraphPad Prism version 10.4）。</p>
+<h3 id="圆二色光谱"><a class="header" href="#圆二色光谱">圆二色光谱</a></h3>
+<p>使用J-810圆二色光谱仪（JASCO）记录CD光谱。蛋白样品浓度为0.3 mg ml−1，通过稀释于水中制备，最终缓冲液成分为0.3 mM Tris pH 7.5、2.5 mM KCl和0.08%（v/v）甘油。在30 °C下，从260 nm到190 nm进行三重复的波长扫描。对于热变性实验，蛋白样品（0.3 mg ml−1）从30 °C加热至70 °C后再冷却至30 °C。每升温至目标温度后进行5分钟的孵育，然后在260 nm到190 nm范围内每间隔10 °C记录一次波长扫描。记录的数据使用JASCO光谱管理器版本2进行平均、基线校正和平滑处理。进一步使用GraphPad Prism version 10.4分析记录的195 nm到260 nm之间的数据。</p>
+<h3 id="aicrvia1的结晶与结构测定"><a class="header" href="#aicrvia1的结晶与结构测定">AIcrVIA1的结晶与结构测定</a></h3>
+<p>AIcrVIA1使用悬挂滴法在室温下以10 mg ml−1的浓度在0.1 M Bis–Tris propane (pH 7.2)和2.6 M硫酸铵溶液中进行结晶。结晶在10天后被分离出来，并直接在液氮中快速冷冻，而不使用冷冻保护剂。X射线衍射数据在澳大利亚同步辐射中心MX2束线上的Dectris Eiger 16M探测器上记录。数据处理使用XDS<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR67" title="Kabsch, W. XDS. Acta Crystallogr. D Biol. Crystallogr. 66, 125–132 (2010).">67</a>。初始原子模型通过PHENIX (版本1.20.1)<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR68" title="Liebschner, D. et al. Macromolecular structure determination using X-rays, neutrons and electrons: recent developments in PHENIX. Acta Crystallogr. D Struct. Biol. 75, 861–877 (2019).">68</a>中的分子置换法获得，使用AlphaFold2预测的AIcrVIA1结构作为模板。该模型在WinCoot (版本0.9.8.93)<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR70" title="Emsley, P., Lohkamp, B., Scott, W. G. &amp; Cowtan, K. Features and development of Coot. Acta Crystallogr. D Biol. Crystallogr. 66, 486–501 (2010).">70</a>中手动调整以适应电子密度图，并通过phenix.refine进行迭代精修。模型和数据已提交至PDB，访问号为<a href="https://doi.org/10.2210/pdb9MVR/pdb">9MVR</a>。所有图表和可视化均使用ChimeraX生成。</p>
+<h3 id="热位移实验"><a class="header" href="#热位移实验">热位移实验</a></h3>
+<p>所有热位移实验均使用QuantStudio 6和7 Flex实时聚合酶链反应系统（Thermo Fisher Scientific）和SYPRO蛋白染料（Invitrogen）进行。在每个MicroAmp fast optical 96孔反应板（Applied Biosystems）的孔中，770 nM LbuCas13a与crRNA以1:2的摩尔比例混合，并在室温下孵育15分钟以形成复合物。随后，添加aRNA以1:4的摩尔比例，接着加入AIcrsVIAs以1:1的摩尔比例，混合物孵育15分钟，然后向每个孔中加入2.5 μl的40× SYPRO orange。荧光变化在25 °C至95 °C之间以0.1 °C/s的速度进行监测，并将归一化的相对荧光单位（RFU）与温度作图（n = 3技术重复）。</p>
+<h3 id="cryo-em样品制备和数据收集"><a class="header" href="#cryo-em样品制备和数据收集">Cryo-EM样品制备和数据收集</a></h3>
+<p>LbuCas13–crRNA–aRNA–AIcrVIA1复合物在cryo-EM缓冲液（20 mM Tris pH 7.0，30 mM KCl，5 mM MgCl2和2% (v/v) 甘油）中组装。LbuCas13a分别与crRNA、aRNA和AIcrVIA1以摩尔比1:1.2:1.4:5组合。每个添加步骤后依次进行组装，并在室温下进行5分钟的孵育以促进复合物的形成。随后，将100 µl组装好的复合物溶液纯化并过S200 Increase 3.2/300 SEC柱（在cryo-EM缓冲液中），该柱连接于AKTAMicro（Cytiva）。使用SDS–PAGE和12% (w/v) 尿素–PAGE验证各组分的纯度和组成。所得到的复合物立即用于制备cryo-EM网格，将其3.5 µl滴加到氨基胺辉光放电的UltrAufoil R1.2/1.3，300目金网格（Quantifoil）上，在4 °C、100%湿度条件下使用−3的力进行3秒的吸水处理，然后在液态乙烷中快速冷冻。cryo-EM数据使用Talos透射电镜仪器（Thermo Fisher Scientific）在200 kV下采集。总共录制了2,544个视频，每个视频包含50帧，像素大小为0.93 Å2，每帧暴露量为1 e− per Å2，导致总电子剂量为50 e− per Å2。为了优化图像对比度和分辨率，defocus的范围被设定在−0.8到−1.4 µm之间。</p>
+<h3 id="cryo-em数据处理和模型构建"><a class="header" href="#cryo-em数据处理和模型构建">Cryo-EM数据处理和模型构建</a></h3>
+<p>剂量分摊的帧使用MotionCor2（版本1.4.5）<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR71" title="Zheng, S. Q. et al. MotionCor2: anisotropic correction of beam-induced motion for improved cryo-electron microscopy. Nat. Methods 14, 331–332 (2017).">71</a>进行修正，以消除束诱导运动和辐射损伤。对齐并按剂量加权的平均图像随后导入cryoSPARC（版本4.5.2）进行进一步处理。使用CTFFIND（版本4.1.14）<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR72" title="Rohou, A. &amp; Grigorieff, N. CTFFIND4: fast and accurate defocus estimation from electron micrographs. J. Struct. Biol. 192, 216–221 (2015).">72</a>估算对比转移函数参数。在5 Å或更高分辨率下筛选显微图像。通过在cryoSPARC（版本4.5.2）<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR73" title="Punjani, A., Rubinstein, J. L., Fleet, D. J. &amp; Brubaker, M. A. cryoSPARC: algorithms for rapid unsupervised cryo-EM structure determination. Nat. Methods 14, 290–296 (2017).">73</a>中执行blob picking准备模板选择，随后执行五轮二维分类和异质性优化。从最高质量异质性优化密度图中选择的颗粒用于训练Topaz 0.2.5模型。使用Topaz（版本0.2.5）<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR74" title="Bepler, T., Kelley, K., Noble, A. J. &amp; Berger, B. Topaz-Denoise: general deep denoising models for cryoEM and cryoET. Nat. Commun. 11, 5208 (2020).">74</a>，<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR75" title="Bepler, T. et al. Positive-unlabeled convolutional neural networks for particle picking in cryo-electron micrographs. Nat. Methods 16, 1153–1160 (2019).">75</a>选取的所有颗粒在进行异质性优化和ab initio重构前，均被提取为256 × 256像素的盒子。所得颗粒堆经过三次迭代的三维（3D）分类和优化，使用cryoSPARC非均匀优化<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR76" title="Punjani, A., Zhang, H. &amp; Fleet, D. J. Non-uniform refinement: adaptive regularization improves single-particle cryo-EM reconstruction. Nat. Methods 17, 1214–1221 (2020).">76</a>。使用cryoSPARC三维可变性分析<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR77" title="Punjani, A. &amp; Fleet, D. J. 3D variability analysis: resolving continuous flexibility and discrete heterogeneity from single particle cryo-EM. J. Struct. Biol. 213, 107702 (2021).">77</a>研究最终颗粒堆（20,357颗粒）的构象灵活性和异质性（分辨率过滤器为8 Å，三个成分）。AIcrVIA1具有最广泛和连续运动的系列在ChimeraX中可视化，经过20帧。</p>
+<h3 id="模型构建"><a class="header" href="#模型构建">模型构建</a></h3>
+<p>LbuCas13a–crRNA–aRNA–AIcrVIA1 复合物的结构是从之前发表的 LbuCas13a–crRNA–aRNA 结构（PDB <a href="https://doi.org/10.2210/pdb5XWP/pdb">5XWP</a>）和本研究中描述的 AIcrVIA1 的 X 射线晶体结构构建的。初始模型在 ChimeraX 中拟合到密度图中，然后在 phenix.refine<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR68" title="Liebschner, D. et al. Macromolecular structure determination using X-rays, neutrons and electrons: recent developments in PHENIX. Acta Crystallogr. D Struct. Biol. 75, 861–877 (2019).">68</a>（版本 1.18.2；使用二级结构约束和 AIcrVIA1 参考模型约束进行刚体拟合、全局最小化和原子位移参数细化）以及 Coot（版本 0.9.4<a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR70" title="Emsley, P., Lohkamp, B., Scott, W. G. &amp; Cowtan, K. Features and development of Coot. Acta Crystallogr. D Biol. Crystallogr. 66, 486–501 (2010).">70</a>) 中进行真实空间细化。模型和数据已提交至 PDB， accession code 为 <a href="https://doi.org/10.2210/pdb9MVS/pdb">9MVS</a>。所有图表和可视化均使用 ChimeraX 生成。</p>
+<h3 id="噬菌体增殖和噬菌体限制实验"><a class="header" href="#噬菌体增殖和噬菌体限制实验">噬菌体增殖和噬菌体限制实验</a></h3>
+<p>T4 噬菌体在 <em>E</em>. <em>coli</em> B 培养株中使用 Luria–Bertani (LB) 培养基增殖。简要来说，将 100 微升的过夜 <em>E</em>. <em>coli</em> 培养物接种到 10 毫升的新鲜培养基中，并补充 10 毫摩尔的 MgSO4 和 10 毫摩尔的 CaCl2。培养至对数生长期（OD600 为 0.5）后，用 100 微升约 108 个斑点形成单位（PFU）每毫升的 T4 噬菌体裂解液进行感染，并在 37 °C 摇晃培养过夜。过夜培养物离心 4000<em>g</em>，清除细胞裂解液用 10%（v/v）氯仿处理以裂解任何剩余细胞，然后进一步离心。上清液通过 0.22 微米滤膜以获得纯噬菌体裂解液。</p>
+<p>所有噬菌体斑试验均在 <em>E</em>. <em>coli</em> DH10B（New England Biolabs）中使用双层顶部琼脂法进行。在 binder 抑制试验中，DH10B 细胞用携带 aTc 诱导型 pTET-LbuCas13a（参考 <a href="https://www.nature.com/articles/s41589-025-02136-3#ref-CR32" title="Adler, B. A. et al. Broad-spectrum CRISPR–Cas13a enables efficient phage genome editing. Nat. Microbiol. 7, 1967–1979 (2022).">32</a>）和共表达 crRNA 目标 T4 <em>soc</em> 的质粒进行转化，同时使用携带 binder 蛋白或空载体的 arabinose 诱导型 pBAD 载体。克隆通过 In-Fusion 克隆（Takara, 638947）进行，通过 PCR 扩增载体骨架和插入片段，并按照制造商说明进行重组。使用的引物列于补充数据 <a href="https://www.nature.com/articles/s41589-025-02136-3#MOESM3">1</a>。菌株在含有 100 微克每毫升氨苄青霉素和 35 微克每毫升氯霉素的 LB 培养基中过夜培养。从过夜培养物中取 100 微升接种到新鲜 Lennox 培养基中，并在对数生长期以 2.5 纳摩尔 aTc ± 2% 半乳糖诱导表达 Cas13 效应物和 binder。诱导培养过夜后，在 37 °C 摇动下培养。第二天，将 1 毫升过夜培养物补充到 0.5%（w/v）软 Lennox 琼脂中，并倒到含有抗生素和诱导剂的 Lennox 琼脂板上。噬菌体滴度通过在 109–101 PFU/mL 的噬菌体裂解液进行系列稀释并点种 3 微升，然后在 37 °C 下过夜培养来计算。培养后统计斑点，并表示为每毫升 PFU。当斑点形成被抑制时，第一个稀释液中统计一个斑点，没有斑点。所有 binder 的生物学三重复实验均进行，并绘制其在存在时的斑点效率（EOP）。</p>
+<p>所有液体噬菌体限制抑制实验均在 Tecan Infinite M200 板读数仪中进行。简要来说，携带 pTET-LbuCas13a 和共表达 crRNA 和 pBAD 载体的 <em>E</em>. <em>coli</em> DH10B 菌株（Addgene, 231127, 231126 和 231125）在 37 °C 和适当抗生素的情况下过夜培养。然后，将 100 微升过夜培养物接种到新鲜 Lennox 培养基中，并在对数生长期以 2.5 纳摩尔 aTc ±2% 半乳糖诱导表达 Cas 效应物和 binder。诱导培养过夜后，在 37 °C 下摇动培养。将过夜培养物按 1:100 比例加入到 96 孔板中，并使用板读数仪监测直至 OD 达到 0.1。随后向每个孔中添加 T4 噬菌体，感染倍数为 0.0005，并在摇动下培养 16 小时，每 20 分钟采集一次 OD600 读数。所有试验的生物学三重复均进行，数据使用 GraphPad Prism 版本 10 绘制。图示使用 <a href="https://www.biorender.com/">BioRender.com</a> 创建。</p>
+<h3 id="人类细胞培养"><a class="header" href="#人类细胞培养">人类细胞培养</a></h3>
+<p>HEK293T 细胞系（美国典型培养物保藏中心，CRL-3216）在含有 10% 热灭活 FBS（Thermo Fisher, 10100147）、100 毫克每毫升青霉素-链霉素（Thermo Fisher, 151401220）和 2 毫摩尔 GlutaMAX（Thermo Fisher, A1286001）的高葡萄糖 DMEM 培养基中培养（Thermo Fisher, 11965092）。HEK293T 细胞在 37 °C 培养箱中维持在 20-80% 的汇合度，并在 10% CO2 条件下培养。</p>
+<h3 id="抑制实验"><a class="header" href="#抑制实验">抑制实验</a></h3>
+<p>所有引物、gBlock 模板和 crRNA 序列列于补充数据 <a href="https://www.nature.com/articles/s41589-025-02136-3#MOESM3">1</a>。crRNA（U6 启动子）和 eGFP（EF1α 启动子）被共同编码到 plasmid pRDA_221（Addgene, 169142；赠与 J. Doench 和 D. Root）。crRNA PCR 扩增产物插入 pRDA_221 的 AgeI 和 EcoRI 限制酶位点之间，使用 Gibson 组装。人类密码优化的 AIcr 基因通过 PCR 扩增，并使用 In-Fusion 组装（Takara, 638947）克隆至 pLX_TRC311。pLX_TRC311 载体（Addgene, 113669；赠与 J. Doench）通过 EF1α 启动子驱动表达。NLS–LbuCas13a–NLS–3HA 由 lentiCRISPRv2 载体驱动表达，同样受 EF1α 启动子控制。LbuCas13a 表达载体通过 Gibson 组装合成了合成 gBlock（Integrated DNA Technologies）到 lentiCRISPRv2-Blast（Addgene, 98293；赠与 B. Stringer）的 AgeI 和 MluI 限制酶位点之间。为了监测旁观切割活性，mCherry 由 pMSCV-IRES-mCherry FP 载体表达。该载体由 D. Vignali（Addgene，质粒 52114；RRID: <a href="https://scicrunch.org/resolver/Addgene_52114/">Addgene_52114</a>）提供。</p>
+<p>所有 DNA 转染实验均使用优化的 Lipofectamine 3000 转染协议（Thermo Fisher，L3000015）进行。当细胞达到 70-90% 汇合度时，在 24 孔板中进行转染。对于每孔 500 微升培养基，将 500-600 纳克 DNA 载体与 1 微升 P3000 试剂和 1.5 微升 Lipofectamine 3000 混合在 Opti-MEM 无血清培养基（Thermo Fisher, 31985070）中，总混合体积为 53 微升。选择两个对靶切割效率最高的 crRNA 并与一个非靶向 crRNA 比较，作为负对照以建立相对抑制效率。将质粒混合液在室温下孵育 15 分钟，然后加入到每个孔中以高效递送质粒（crRNA 测试：350 纳克 LbuCas13–NLS–3HA + 250 纳克 crRNA；AIcr 实验：250 纳克 LbuCas13 + 150 纳克 crRNA + 100 纳克 mCherry + 100 纳克 AIcr；对照实验：250 纳克 RfxCas13d + 150 纳克 crRNA + 100 纳克 mCherry + 100 纳克 AIcrs）。转染后的细胞在 37 °C 和 10% CO2 条件下培养，并通过荧光显微镜在转染后 24 小时和 48 小时监测转染效果。荧光图像在转染后 48 小时进行采集。</p>
+<h3 id="流式细胞术"><a class="header" href="#流式细胞术">流式细胞术</a></h3>
+<p>细胞用 100 微升含 2% FBS（v/v）的 PBS 重悬，用于流式细胞术分析。使用 FACS Symphony Cell Analyzer A5（BD Biosciences）进行流式细胞术分析。所有流式细胞术数据均使用 FlowJo 版本 10 软件（Tree Star）进行分析。</p>
+<h3 id="western-blot"><a class="header" href="#western-blot">Western Blot</a></h3>
+<p>细胞用冰冷 PBS 洗涤三次，然后在冰上使用 RIPA 裂解缓冲液（50 毫摩尔 Tris（Sigma-Aldrich, T1530）pH 8.0，150 毫摩尔 NaCl，1% NP-40（Sigma-Aldrich, I18896），0.1% SDS，0.5% 碘化钾（Sigma-Aldrich, D6750））裂解，并含有蛋白酶抑制剂混合物（Roche, 04693159001）和磷酸酶抑制剂混合物（Roche, 4906845001）。样本在 4 °C 旋转条件下孵育 30 分钟（25 rpm），然后在 4 °C 下以 16,000<em>g</em> 离心 10 分钟。上清液转移至新的管中。使用 Pierce BCA 蛋白浓度测定试剂盒（Thermo Fisher, 23225）按照制造商说明测定蛋白浓度。将总 10 微克蛋白质稀释在 1× Bolt LDS 样本缓冲液（Thermo Fisher, B007）和 1× Bolt 样本还原剂（Thermo Fisher, B009）中，并在 95 °C 下变性 5 分钟。样本在 Bolt Bis–Tris Plus 4-12% 凝胶（Thermo Fisher, NW04120BOX）中于 1× MES SDS 运行缓冲液（Thermo Fisher, B0002）中进行电泳，并转移到 0.45 微米 PVDF 膜（Thermo Fisher, 88518）上，使用 Bio-Rad 的 Trans-Blot 半干电转移细胞，在 20 V 下转移 30 分钟。膜在 Tris 缓冲盐水中与 0.15% Tween 20（TBST；Sigma-Aldrich, P1379）的 5%（w/v）BSA（Sigma-Aldrich, A3059）缓冲液中室温孵育 1 小时，并在 4 °C 下过夜孵育一抗。膜在 TBST 中洗涤三次，然后与荧光标记或辣根过氧化物酶（HRP）标记的二抗在室温下孵育 1 小时。膜在 TBST 中洗涤三次，并使用 ChemiDoc 成像系统（Bio-Rad）检测化学发光。使用的抗体如下：小鼠 anti-HA 单克隆抗体（Cell Signaling, 2367；1:2000 稀释），小鼠 anti-β-actin 单克隆抗体（Sigma-Aldrich, A2228；1:10000 稀释）和兔 anti-mouse IgG–HRP（Dako, P0260；1:10000 稀释）。</p>
+<h3 id="荧光显微镜分析"><a class="header" href="#荧光显微镜分析">荧光显微镜分析</a></h3>
+<p>对于 RNA 抑制实验，使用 EVOS M5000 FL 细胞成像系统（Thermo Fisher）监测荧光强度。在转染后 48 小时，从每个孔中获取 4-6 张图像。使用 ImageJ 软件中的自编宏程序量化每张图像的荧光强度。简要来说，所有来自单个实验的图像均使用批处理模式宏同时处理。首先将图像转换为 8 位，进行阈值调节并转换为黑白图像，使用“convert to mask”功能；然后使用“analyze particles”功能测量每个像素的荧光强度。每个 crRNA 的单次平均荧光强度是从六个不同的视野中获得的，并随后归一化到非靶向对照 crRNA。荧光强度减少超过两倍被认为是生物学上有意义的变化。数据使用 GraphPad Prism 版本 9 进行分析。</p>
+<h3 id="报告摘要"><a class="header" href="#报告摘要">报告摘要</a></h3>
+<p>关于研究设计的更多信息请参见与本文链接的 <a href="https://www.nature.com/articles/s41589-025-02136-3#MOESM2">Nature Portfolio 报告摘要</a>。</p>
+<h1 id="总结"><a class="header" href="#总结">总结</a></h1>
+<p>该研究<strong>从头设计 AIcr 抗 CRISPR 蛋白</strong>，靶向抑制 LbuCas13a 的 HEPN 核酸酶结构域活性，整套工作分为**干实验（计算模拟 / AI 蛋白设计）<strong>与</strong>湿实验（分子生物学、结构生物学、细胞与噬菌体功能验证）**两大部分；<strong>ChimeraX 承担结构可视化、模型装配、结果绘图功能</strong>，贯穿计算与结构解析环节。</p>
+<h2 id="一干实验计算机模拟完整工作流"><a class="header" href="#一干实验计算机模拟完整工作流">一、干实验‑计算机模拟完整工作流</a></h2>
+<h3 id="1-靶标确定与设计靶点筛选"><a class="header" href="#1-靶标确定与设计靶点筛选">1. 靶标确定与设计靶点筛选</a></h3>
+<p>选定研究充分、无已知天然 Acrs 的 LbuCas13a，锁定保守<strong>HEPN 核酸酶口袋</strong>，确定关键热点残基 V411、V421、H473、F995 作为结合界面，设计目标为：AIcr 结合口袋，阻碍底物 RNA 识别，抑制 Cas13a 酶活。</p>
+<h3 id="2-rfdiffusion-从头生成候选蛋白支架"><a class="header" href="#2-rfdiffusion-从头生成候选蛋白支架">2. RFdiffusion 从头生成候选蛋白支架</a></h3>
+<ol>
+<li>
+<p>使用<strong>RFdiffusion v1.1</strong>生成 70‑130 氨基酸的 α/α‑β 拓扑的蛋白结合剂，共产出 10 000 条设计；</p>
+</li>
+<li>
+<p>ProteinMPNN 逆折叠生成对应氨基酸序列；FastRelax 做能量最小化优化构象；</p>
+</li>
+<li>
+<p>AlphaFold2 对设计做结构预测评估，过滤 PAE 相互作用得分＜10 的候选；</p>
+</li>
+<li>
+<p>对 80 个保留设计再次迭代 ProteinMPNN，降低界面 PAE；结合 AF2 模型、局部距离差异、靶标 RMSD 人工筛选，最终得到 96 个 AIcr 候选库。</p>
+</li>
+</ol>
+<h3 id="3-结构多样性与结合界面计算评估"><a class="header" href="#3-结构多样性与结合界面计算评估">3. 结构多样性与结合界面计算评估</a></h3>
+<ol>
+<li>
+<p><strong>FoldMason</strong>做多结构比对 MSTA，以 GFP 为根构建结构树；iTol 完成树的可视化注释；Jalview 处理多序列比对；</p>
+</li>
+<li>
+<p><strong>Foldseek</strong>（3Di/AA 模式）比对六大蛋白质数据库，评估 AIcr 是否存在天然同源折叠，判断设计蛋白的新颖性；</p>
+</li>
+<li>
+<p><strong>MDAnalysis、PISA</strong>批量计算复合物界面参数：界面面积、结合自由能 ΔG、Dmax、非球形度、水合半径，评价结合界面质量。</p>
+</li>
+</ol>
+<h3 id="4-chimerax-在干实验与结构建模中的核心作用"><a class="header" href="#4-chimerax-在干实验与结构建模中的核心作用">4. ChimeraX 在干实验与结构建模中的核心作用</a></h3>
+<ol>
+<li>
+<p>前期计算阶段：对 RFdiffusion、AlphaFold2 输出的 AIcr‑Cas13 复合物预测模型做<strong>可视化检查</strong>，查看 AIcr 与 HEPN 口袋对接姿态、界面残基匹配情况，辅助人工筛选 96 条候选；</p>
+</li>
+<li>
+<p>晶体结构解析：AIcrVIA1 晶体结构（PDB:9MVR）解析完成后，<strong>ChimeraX 用于结构绘图、构象展示</strong>；</p>
+</li>
+<li>
+<p>冷冻电镜建模：将已发表 LbuCas13a‑crRNA‑aRNA（PDB:5XWP）与 AIcrVIA1 晶体结构在 ChimeraX 中进行<strong>刚体拟合，搭建初始冷冻电镜复合物模型</strong>；</p>
+</li>
+<li>
+<p>电镜动态分析：cryoSPARC 三维可变性分析输出的构象系综，导入 ChimeraX 可视化 AIcrVIA1 连续运动模式，输出 20 帧动态构象；</p>
+</li>
+<li>
+<p>论文全部大分子结构示意图均由 ChimeraX 生成输出。</p>
+</li>
+</ol>
 <blockquote>
-<p>54学时（理论36，实验18）2学分
-期末闭卷60%
-平时成绩20% 学习通给出(视频早点完成)
-实验报告（6个）20%，批改后的实验报告上传到学习通讨论区。</p>
+<p>补充：后续模型在 Coot 手动修图、PHENIX 做真实空间精修，ChimeraX 负责前期装配与后期可视化出图。</p>
 </blockquote>
-<h3 id="12-简介"><a class="header" href="#12-简介">1.2 简介</a></h3>
-<blockquote>
-<p>医生为什么要学物理学</p>
-</blockquote>
-<p>在医学历史中的应用
-伽利略用单摆测心跳
-<strong>现代医学中的物理学应用</strong>
-B超与彩超（多普勒效应——血流速度与方向）
-核磁共振成像（NMRI）（氢离子浓度：高-发白发亮；低-发黑）
-电镜及各种显微镜
-激光与光镊——移动小分子；细胞融合；测量细胞的生物学特性</p>
-<h3 id="21-流体的运动"><a class="header" href="#21-流体的运动">2.1 流体的运动</a></h3>
-<h3 id="211-理想流体"><a class="header" href="#211-理想流体">2.1.1 理想流体</a></h3>
-<p>理想特性</p>
-<blockquote>
-<p>绝对不可压缩——即密度不变——实际液体和流动中的气体（各处密度在流动中趋向均匀），均可看作不可压缩</p>
-<p>完全没有粘性——无相对运动的内摩擦力——不考虑粘滞系数</p>
-</blockquote>
-<h3 id="212-流场流线与流管"><a class="header" href="#212-流场流线与流管">2.1.2 流场，流线与流管</a></h3>
-<blockquote>
-<p>流速
-流场
-流线：流线密度——速度大小
-流管：在运动流体中取一横截面，周边流线围成的管状体S，V，P</p>
-</blockquote>
-<h3 id="221-稳定流动的连续性方程"><a class="header" href="#221-稳定流动的连续性方程">2.2.1 稳定流动的连续性方程</a></h3>
-<p>稳定流动：流线上每一点的速度大小和方向不随<strong>时间</strong>变化，流线形状也不随时间变化。</p>
-<p>对理想流体（不可压缩）
-由质量流量守恒可得体积流量Q</p>
-<pre><code class="language-bash">Sv = 常量 = Q 
-</code></pre>
-<p>又称体积流量守恒定律</p>
-<h2 id="医用有机化学"><a class="header" href="#医用有机化学">医用有机化学</a></h2>
-<h3 id="111-有机化学的发展历史"><a class="header" href="#111-有机化学的发展历史">1.1.1 有机化学的发展历史</a></h3>
-<h3 id="112-有机化学的系统命名"><a class="header" href="#112-有机化学的系统命名">1.1.2 有机化学的系统命名</a></h3>
-<p><strong>一般步骤</strong>：选主链，编号和写出名称</p>
-<blockquote>
-<p>1.选择最长的碳链、取代基个数最多的为主链。
-2.编号时，主官能团的位次最小，从靠近取代基的一端开始编号。
-3.写出名称，例如3-乙基-3,5-二甲基庚烷（3-ethyl-3,5-dimethylheptane）；2,4,4,6-四甲基辛烷</p>
-</blockquote>
-<hr>
-<blockquote>
-<p><strong>常见官能团英文名</strong>
-甲基-methyl
-乙基-ethyl
-丙基-propyl
-异丙基-isoprophl
-叔丁基-Tert-butyl
-胺基-amino
-羟基-hydroxy
-苯基-phenyl
-氯-chloro
-溴-bromo
-硝基-nitro</p>
-</blockquote>
-<h3 id="121-有机化合物的特性"><a class="header" href="#121-有机化合物的特性">1.2.1 有机化合物的特性</a></h3>
-<blockquote>
-<p>同分异构现象</p>
-<p>==构造异构体==：</p>
-<blockquote>
-<p>碳架异构体、
-位置异构体（官能团在不同位置）、
-官能团异构体（不同官能团）、
-互变异构体（某一原子在不同位置快速移动产生的官能团异构体）</p>
-</blockquote>
-<p>立体异构体</p>
-</blockquote>
-<h3 id="122-有机反应"><a class="header" href="#122-有机反应">1.2.2 有机反应</a></h3>
-<blockquote>
-<p>分类：</p>
-<blockquote>
-<p>按化学键断裂和生成：分为协同反应、离子型反应（亲核亲电）、自由基型反应</p>
-<p>按反应物和产物结构关系：加成、取代、消去、氧化还原、缩合、聚合和热裂反应等。</p>
-</blockquote>
-</blockquote>
-<p>均裂-自由基型；异裂-离子型
-离子型反应有亲核反应和亲电反应。
-亲核试剂：能提供电子的试剂——负离子和有孤对电子化合物
-亲电试剂：缺点子的试剂——正离子和缺电子化合物如BF₃
-亲电反应：由亲电试剂的进攻而发生的反应。</p>
-<p><strong>知识点补充：
-1.电负性（Pauling，1932）
-概念：原子在分子中吸引电子的能力。</strong>
-2.键的极性（P4）
-其大小用偶极矩μ表示。</p>
-<blockquote>
-<p>$μ = q × d$
-q：正电荷或负电荷的中心电量
-d：正负电荷中心间距离
-单位：德拜D、库伦米C·m</p>
-</blockquote>
-<p>3.极化和极化度：在外电场影响下电子云密度分布的变化。极化度由化学键的长度决定。</p>
-<h3 id="24-烷烯和炔的化学性质"><a class="header" href="#24-烷烯和炔的化学性质">2.4 烷、烯和炔的化学性质</a></h3>
-<blockquote>
-<p>马氏规则：不对称烯烃和卤化氢加成时，氢容易加在氢多的碳原子上（9:1）。</p>
-<blockquote>
-<p>可以用碳正离子稳定性解释：稳定性仲C⁺&gt;伯C⁺</p>
-</blockquote>
-<p>过氧化物效应：加入过氧化物后的卤化氢加成，形成反马氏产物的效应。</p>
-<blockquote>
-<p>过氧化物效应实际上是自由基加成反应的结果。
-只有HBr有过氧化物效应</p>
-</blockquote>
-<p>电子效应：说明改变分子中电子云的分布对物质所产生的影响。
-﻿空间效应：说明分子中的空间结构对性质的影响。
-﻿电子效应又可分为诱导效应（Inductive Effect）和共轭效应(Conjugative Effect)
-诱导效应（I效应）：由键的极性产生的使分子的成键的电子云密度分布沿价键链(σ键)发生一定程度的改变的现象。
-![[诱导效应.png]]
-+I和-I诱导效应都能沿碳链传递，但属于短程效应（3个碳原子以上可忽略）</p>
-</blockquote>
-<h2 id="医用高等数学"><a class="header" href="#医用高等数学">医用高等数学</a></h2>
-<h3 id="11函数的概念和性质"><a class="header" href="#11函数的概念和性质">1.1函数的概念和性质</a></h3>
-<h3 id="12反函数"><a class="header" href="#12反函数">1.2反函数</a></h3>
-<h3 id="13复合函数与初等函数"><a class="header" href="#13复合函数与初等函数">1.3复合函数与初等函数</a></h3>
-<p>==初等函数==：
-常函数、幂函数、指数函数和对数函数等。
-==复合函数==</p>
-<blockquote>
-<p>设有函数链
-$y=f(u), u∈Df$
-$u=g(x),x∈D$, $u$ 称为中间变量
-则有复合函数$y=f[g(x)]$</p>
-<blockquote>
-<p>条件：$g$的值域与$f$的定义域的交集不为空集。</p>
-</blockquote>
-</blockquote>
-<h3 id="14函数的极限趋向有限值"><a class="header" href="#14函数的极限趋向有限值">1.4函数的极限(趋向有限值)</a></h3>
-<p>数列{$xₙ$}可看作$xₙ=f(n),n∈N⁺$
-数列极限是函数极限的一种特殊类型。
-==两种情形==：1)$x→x₀$ 2)$x→∞$</p>
+<h2 id="二湿实验完整流程"><a class="header" href="#二湿实验完整流程">二、湿实验完整流程</a></h2>
+<h3 id="1-蛋白表达纯化"><a class="header" href="#1-蛋白表达纯化">1. 蛋白表达纯化</a></h3>
+<ol>
+<li>
+<p><strong>Cas13 蛋白</strong>：大肠杆菌 TB 培养基表达；Ni‑NTA 亲和、SP 离子交换、凝胶过滤 SEC 多步纯化；SDS‑PAGE 质控，分装‑80℃保存；</p>
+</li>
+<li>
+<p><strong>AIcr 小规模纯化</strong>：BL21 (DE3) 表达，BPer 化学裂解，Ni‑NTA 亲和纯化，Bradford、SDS‑PAGE 鉴定纯度浓度；</p>
+</li>
+<li>
+<p><strong>AIcrVIA 大规模制备</strong>：冷休克 + IPTG 诱导表达；Ni‑NTA 亲和，S75 凝胶过滤；质谱确认蛋白序列正确性，‑80℃储存。</p>
+</li>
+</ol>
+<h3 id="2-体外生化功能实验"><a class="header" href="#2-体外生化功能实验">2. 体外生化功能实验</a></h3>
+<ol>
+<li>
+<p><strong>无细胞筛选</strong>：PCR 扩增 AIcr 开放阅读框，PUREFrex 2.0 体外翻译；组装 LbuCas13a‑crRNA RNP，加入 aRNA 与荧光报告 RNA，荧光读数筛选具备抑制活性 AIcr；</p>
+</li>
+<li>
+<p><strong>BLI 结合实验</strong>：GatorPrime 双层干涉测量，固定 His‑AIcr，检测不同状态 Cas13 RNP 的结合能力；</p>
+</li>
+<li>
+<p><strong>竞争抑制与 IC₅₀测定</strong>：体外切割竞争实验，梯度 AIcr 浓度，荧光检测 RNA 切割；GraphPad Prism 三参数拟合得到 IC₅₀，评估抑制效力与 Cas 同源物特异性；</p>
+</li>
+<li>
+<p><strong>荧光偏振</strong>：检测 AIcr 对 aRNA 结合的竞争效应，评估结合平衡；</p>
+</li>
+<li>
+<p><strong>圆二色 CD</strong>：测定 AIcr 二级结构与热变性，评估蛋白折叠稳定性；</p>
+</li>
+<li>
+<p><strong>热位移 TSA</strong>：SYPRO 染料监测熔解温度，检测 AIcr‑Cas 复合物形成对蛋白热稳定性的改变。</p>
+</li>
+</ol>
+<h3 id="3-结构生物学解析"><a class="header" href="#3-结构生物学解析">3. 结构生物学解析</a></h3>
+<ol>
+<li>
+<p><strong>AIcrVIA1 X‑ray 晶体结构</strong>：悬滴扩散法结晶；同步辐射 MX2 收集衍射；XDS 处理衍射数据；PHENIX 分子置换（AF2 模型为模板）；Coot 手动修正，phenix.refine 迭代精修，PDB:9MVR；</p>
+</li>
+<li>
+<p><strong>冷冻电镜复合物结构（Cas13‑crRNA‑aRNA‑AIcrVIA1）</strong>：按摩尔比组装复合物；SEC 纯化复合物；制备冷冻电镜金网；Talos 200 kV 电镜采集 2544 组视频；MotionCor2 运动校正、cryoSPARC 颗粒挑选、2D/3D 分类、非均匀优化；三维可变性分析研究蛋白动态；ChimeraX 装配初始模型；Coot+PHENIX 真实空间精修，得到 PDB:9MVS。</p>
+</li>
+</ol>
+<h3 id="4-体内功能验证"><a class="header" href="#4-体内功能验证">4. 体内功能验证</a></h3>
+<ol>
+<li>
+<p><strong>噬菌体实验</strong>：T4 噬菌体增殖；大肠杆菌双层琼脂斑试验，测定 EOP（成斑效率）；液体培养 96 孔板 OD 生长曲线，验证 AIcr 在细菌体内抑制 Cas13a 的抗噬菌体活性；</p>
+</li>
+<li>
+<p><strong>HEK293T 人细胞实验</strong>：构建 Cas13、crRNA、AIcr 表达质粒；Lipofectamine 3000 转染；</p>
 <ul>
-<li><strong>定义1</strong>:设函数f(x)在点 $x₀$的某一==邻域==内（点$x₀$可除外）有定义，当$x→x₀$时，$f(x)→A$，则称$A$为函数$f(x)$当$x→x₀$时的极限。</li>
-<li>x₀- 𝛿邻域：以x₀为中心，𝛿为半径的开区间。</li>
-<li>函数$f(x)$的极限与x₀有无定义无关。</li>
-<li>$f(x)→A⟺f(x)-A→0$</li>
-<li>$∣f(x)→A∣→0⇒f(x)-A→0$</li>
+<li>
+<p>荧光显微镜 + ImageJ 量化报告基因荧光，评估 RNA 抑制效果；</p>
+</li>
+<li>
+<p>流式细胞术分析细胞群体；</p>
+</li>
+<li>
+<p>Western‑Blot 检测 Cas13、AIcr 蛋白表达水平，验证哺乳动物细胞内 AIcr 抑制 Cas13 活性。</p>
+</li>
 </ul>
-<h3 id="15左右极限和x趋向无穷大函数的极限"><a class="header" href="#15左右极限和x趋向无穷大函数的极限">1.5左右极限和x趋向无穷大函数的极限</a></h3>
-<ol>
-<li>左极限x₀⁻和右极限x₀⁺
-看x₀在哪一侧，统称单侧极限。
-定理：$A为函数f(x)当x→x₀时的极限的充要条件为左右极限各自存在且相等为A$</li>
-<li>自变量x趋于无穷大时函数的极限
-定理：$x→+∞与x→-∞时，f(x)均趋于A$</li>
+</li>
 </ol>
-<h3 id="16极限四则运算法则和复合函数运算法则"><a class="header" href="#16极限四则运算法则和复合函数运算法则">1.6极限四则运算法则和复合函数运算法则</a></h3>
-<p>设$lim f(x)= A, 且lim g(x)=B , 则$
-$① lim[f(x)±g(x)]= limf(x)±limg(x)= A±B$
-$②lim[f(x)g(x)]= limf(x)×limg(x)= AB$
-例题：
-![[极限例题1.png|311]]</p>
-<p><strong>求复合函数极限时可使用变量代换方法与根式有理化方法。</strong></p>
-<h3 id="17两个重要极限"><a class="header" href="#17两个重要极限">1.7两个重要极限</a></h3>
-<ol>
-<li>第一个重要极限  ![[截屏2026-09-27 15.35.28.png|74]]</li>
-</ol>
-<p>![[第一个重要极限.jpg|340]]</p>
-<p>例题
-![[例题2.png|601]]</p>
-<p>2.第二个重要极限![[Pasted image 20260927153952.png|86]]</p>
-<p>![[第二个重要极限.png|605]]</p>
-<h3 id="18无穷小量"><a class="header" href="#18无穷小量">1.8无穷小量</a></h3>
-<blockquote>
-<p>定义</p>
-<blockquote>
-<p>$如果函数f(x)当x→x₀(或x→∞)时的极限为0，那么称函数f(x)为当x→x₀(或x→∞)时的无穷小量，简称无穷小.$
-![[截屏 2026-09-27 15.43.39.png|219]]
-性质
--有限个无穷小量的和、差、积仍未无穷小量。
--常数与无穷小量的乘积仍为无穷小量。
--有界变量与无穷小量的乘积仍为无穷小量。
-定理（无穷小与函数极限的关系）</p>
-</blockquote>
-<blockquote>
-<p>$在自变量的同一变化过程中x→x₀$,$函数f(x)具有极限A的充分必要条件是f(x)=A+α,其中α是无穷小。$</p>
-</blockquote>
-<p>注意充分和必要的逻辑证明。</p>
-</blockquote>
-<h3 id="19无穷大量"><a class="header" href="#19无穷大量">1.9无穷大量</a></h3>
-<blockquote>
-<p>定义：
-$如果当x→x₀(或x→∞)时∣f(x)∣无限增大，那么称函数f(x)为当x→x₀(或x→∞)时的无穷大量，简称无穷大.$
-分为正无穷大和负无穷大
-和无穷小量的关系</p>
-<p>定理：$在自变量的同一变化过程中。若f(x)是无穷大，则1/f(x)是无穷小；反之，若f(x)是无穷小且f(x)≠0,则1/f(x)是无穷大.$</p>
-</blockquote>
-<h3 id="110无穷小的比较与阶"><a class="header" href="#110无穷小的比较与阶">1.10无穷小的比较与阶</a></h3>
-<blockquote>
-<p>无穷小的高阶、低阶、同阶及等价定义
-![[无穷小量的阶.png|356]]
-![[截屏 2026-09-27 16.16.21.png|235]]
-等价无穷小的替换定理
-![[截屏 2026-09-27 16.20.28.png]]</p>
-</blockquote>
-<h2 id="选课神经保护与镇痛研究"><a class="header" href="#选课神经保护与镇痛研究">选课神经保护与镇痛研究</a></h2>
-<blockquote>
-<p>学分：2.0
-教师：陈鸿飞，姬世杰</p>
-</blockquote>
-<h3 id="什么是疼痛"><a class="header" href="#什么是疼痛">什么是疼痛</a></h3>
-<p>国际疼痛学会（IASP）
-定义
-分类</p>
-<p>解剖学机制：主要递质——谷氨酸和P物质
-外周神经分类：A类——快痛，C类——慢痛
-传输：从脊髓背角传入，换元，由脊髓丘脑束传入丘脑。</p>
-<blockquote>
-<p>丘脑——中转
-体感皮层——定位
-杏仁核——与情绪相关，激活疼痛记忆。
-脑干——疼痛信号的调制
-前扣带回皮层
-前额叶皮层
-岛叶</p>
-</blockquote>
-<p>中枢敏化——输出放大</p>
 
                     </main>
 
