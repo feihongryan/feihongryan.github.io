@@ -1,5 +1,5 @@
-# 使用Conda部署NanoBiT
+# 实验室
 
-```bash
-https://github.com/SantiagoMille/germinal/blob/main/environment_setup.md
-```
+AI+肿瘤免疫治疗，人工智能在肿瘤反应性T细胞鉴定、TCR-T细胞治疗及肿瘤精准医学中的创新应用。
+
+看情况上传学习过程中的实验步骤与心得。

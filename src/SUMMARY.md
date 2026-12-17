@@ -1,14 +1,15 @@
 # Summary
 
 - [简介](chapter_1.md)
-- [关于流程](chapter_2.md)
 
-- [通用笔记合集](notes/README.md)
-  - [Markdown集合](notes/Markdown.md)
-  - [Ollama调用](notes/ollama.md)
-  - [终端和homebrew](notes/terminal&brew.md)
+- [博客](diary/blog.md)
+
+- [声音](music/sound.md)
+
 - [实验室](lab/software_set.md)
-- [R语言笔记](notes_for_r/README.md)
-  - [基本操作](notes_for_r/R0.md)
-  - [数据处理与画图](notes_for_r/R-more.md)
-- [医学笔记](notes_for_class&tests/allnotes.md)
+  - [软件](lab/softwarecont1.md)
+    - [Pymol](lab/Pymol作图入门.md)
+    - [AlphaFold](lab/Alpha%20Fold%203实操.md)
+    - [RFD4-Proteina](lab/RFD4-Proteina.md)
+  - [Methods](lab/softwarecont2.md)
+    - [Denovo](lab/从头蛋白设计实验流程与方法论.md)
