@@ -1,8 +1,21 @@
-# 博客
+<div class="home-hero">
+  <p class="hero-kicker">HELIOFUN / JOURNAL</p>
+  <h1><span class="hero-line">一些记录，</span><span class="hero-line">一些想法，</span><span class="hero-line hero-accent">一些日常。</span></h1>
+  <p class="hero-lede">包括音乐上的分享，guitar上的进展，以及实验室里的问题与答案。</p>
+  <p class="hero-motto">UNDERSTAND · APPLY · CREATE</p>
+</div>
+
+<div class="feed-heading">
+  <span class="feed-label">最近写的</span>
+  <span class="feed-rule" aria-hidden="true"></span>
+  <span class="feed-count">近期记录</span>
+</div>
+
+<article class="post-card">
+
+<p class="post-tag">#2077#</p>
 
 ## 2026-12-21
-
-**#2077#**
 
 > 这篇笔记摘录自知乎
 
@@ -34,12 +47,18 @@ DLC更新：
 
 你赛博永生了
 
-## 2026-09-02
+</article>
 
-**#人生收获#**
+<article class="post-card">
+
+<p class="post-tag">#人生收获#</p>
+
+## 2026-09-02
 
 人真的应该多出去走走，一个地方有一个地方的风土人情和生活态度。与此同时，创造力与生活的无限可能，就更容易带来幸福。
 
 重塑了认知，更自信了。在异国他乡向前台提出需求，向服务员礼貌问好并点餐，那么已经没有什么交际场景会退缩了。
 
 人要学会保养、锻炼和打扮自己。不仅为自己，也为他人，为信仰，要过得精致些，“美”一些。
+
+</article>

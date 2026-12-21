@@ -1,0 +1,1088 @@
+/* HelioFun's Blog — a small, editorial theme layered over mdBook. */
+
+:root {
+    --font-sans: "Avenir Next", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", sans-serif;
+    --font-serif: "Iowan Old Style", "Noto Serif SC", "Songti SC", "STSong",
+        "SimSun", Georgia, serif;
+    --font-mono: "SFMono-Regular", "JetBrains Mono", "Source Code Pro",
+        Consolas, monospace;
+
+    --content-max-width: 790px;
+    --sidebar-target-width: 288px;
+    --menu-bar-height: 72px;
+    --page-padding: 20px;
+
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+}
+
+/* --------------------------------------------------------------------------
+   Colour systems: clean white (default), warm forest green, and pine-ink dark.
+   Keeping mdBook's variable names means search, code and sidebars follow along.
+   -------------------------------------------------------------------------- */
+
+html.light {
+    --bg: #ffffff;
+    --fg: #1f2a24;
+    --sidebar-bg: #f7f8f6;
+    --sidebar-fg: #33443b;
+    --sidebar-non-existant: #9aa39d;
+    --sidebar-active: #1c6b57;
+    --sidebar-spacer: #e4e8e4;
+    --scrollbar: #a5afa8;
+    --icons: #62736a;
+    --icons-hover: #164c3f;
+    --links: #1b6b57;
+    --inline-code-color: #9d4b31;
+    --theme-popup-bg: #ffffff;
+    --theme-popup-border: #d8ded9;
+    --theme-hover: #edf2ee;
+    --quote-bg: #f2f6f3;
+    --quote-border: #1e6b57;
+    --warning-border: #b46a1f;
+    --table-border-color: #e1e6e2;
+    --table-header-bg: #f0f3f1;
+    --table-alternate-bg: #f8faf8;
+    --searchbar-border-color: #c9d0ca;
+    --searchbar-bg: #ffffff;
+    --searchbar-fg: #1f2a24;
+    --searchbar-shadow-color: #dce2dc;
+    --searchresults-header-fg: #59695f;
+    --searchresults-border-color: #d5dcd6;
+    --searchresults-li-bg: #eaf2ed;
+    --search-mark-bg: #f4d58a;
+    --color-scheme: light;
+    --copy-button-filter: invert(45.49%);
+    --copy-button-filter-hover: invert(32%) sepia(24%) saturate(1971%)
+        hue-rotate(121deg) brightness(88%) contrast(92%);
+    --footnote-highlight: #1e6b57;
+    --overlay-bg: rgba(31, 42, 36, 0.28);
+
+    --accent: #1d6d58;
+    --accent-hover: #145440;
+    --accent-contrast: #ffffff;
+    --accent-soft: #e9f2ec;
+    --accent-line: #a8cbb9;
+    --surface: #ffffff;
+    --surface-muted: #f4f6f4;
+    --line: #e1e6e1;
+    --line-strong: #c9d2cb;
+    --muted: #66766d;
+    --header-bg: rgba(255, 255, 255, 0.9);
+    --selection: #d6e9dd;
+    --ambient-a: transparent;
+    --ambient-b: transparent;
+    --card-shadow: 0 1px 2px rgba(31, 52, 42, 0.035),
+        0 18px 48px rgba(31, 52, 42, 0.045);
+}
+
+html.rust {
+    --bg: #f6f2e8;
+    --fg: #22312b;
+    --sidebar-bg: #efeadd;
+    --sidebar-fg: #3a4b42;
+    --sidebar-non-existant: #a69f90;
+    --sidebar-active: #1c6b57;
+    --sidebar-spacer: #d8d0bf;
+    --scrollbar: #9da89f;
+    --icons: #5c6e64;
+    --icons-hover: #154f41;
+    --links: #1b6b57;
+    --inline-code-color: #9d4b31;
+    --theme-popup-bg: #fffdf6;
+    --theme-popup-border: #d6cebd;
+    --theme-hover: #eae3d5;
+    --quote-bg: #ebe6d8;
+    --quote-border: #1e6b57;
+    --warning-border: #b46a1f;
+    --table-border-color: #d8d0c0;
+    --table-header-bg: #e9e2d3;
+    --table-alternate-bg: #f2ede2;
+    --searchbar-border-color: #c4bcab;
+    --searchbar-bg: #fffdf7;
+    --searchbar-fg: #22312b;
+    --searchbar-shadow-color: #d6cebd;
+    --searchresults-header-fg: #59695f;
+    --searchresults-border-color: #d0c8b8;
+    --searchresults-li-bg: #e6efe8;
+    --search-mark-bg: #f4d58a;
+    --color-scheme: light;
+    --copy-button-filter: invert(45.49%);
+    --copy-button-filter-hover: invert(32%) sepia(24%) saturate(1971%)
+        hue-rotate(121deg) brightness(88%) contrast(92%);
+    --footnote-highlight: #1e6b57;
+    --overlay-bg: rgba(34, 49, 43, 0.3);
+
+    --accent: #1d6d58;
+    --accent-hover: #145440;
+    --accent-contrast: #fbfdf9;
+    --accent-soft: #e6eee6;
+    --accent-line: #a5c3b5;
+    --surface: #fffdf8;
+    --surface-muted: #f0ebe0;
+    --line: #dcd4c4;
+    --line-strong: #c7beab;
+    --muted: #69786f;
+    --header-bg: rgba(246, 242, 232, 0.88);
+    --selection: #cfe3d6;
+    --ambient-a: rgba(65, 122, 99, 0.1);
+    --ambient-b: rgba(196, 143, 78, 0.09);
+    --card-shadow: 0 1px 0 rgba(255, 255, 255, 0.65) inset,
+        0 18px 50px rgba(52, 68, 58, 0.055);
+}
+
+html.navy {
+    --bg: #111916;
+    --fg: #e4ebe4;
+    --sidebar-bg: #0c1411;
+    --sidebar-fg: #b5c5ba;
+    --sidebar-non-existant: #56665c;
+    --sidebar-active: #8fd6b5;
+    --sidebar-spacer: #26362e;
+    --scrollbar: #60776a;
+    --icons: #91a69a;
+    --icons-hover: #f0f7f1;
+    --links: #8cd4b3;
+    --inline-code-color: #f3b789;
+    --theme-popup-bg: #19251f;
+    --theme-popup-border: #34483e;
+    --theme-hover: #203128;
+    --quote-bg: #19251f;
+    --quote-border: #6da88e;
+    --warning-border: #e0a25f;
+    --table-border-color: #2e3e35;
+    --table-header-bg: #22342b;
+    --table-alternate-bg: #17231d;
+    --searchbar-border-color: #52695b;
+    --searchbar-bg: #1c2a23;
+    --searchbar-fg: #ecf4ed;
+    --searchbar-shadow-color: #52695b;
+    --searchresults-header-fg: #9bada2;
+    --searchresults-border-color: #3a5044;
+    --searchresults-li-bg: #21352d;
+    --search-mark-bg: #745d2d;
+    --color-scheme: dark;
+    --copy-button-filter: invert(72%);
+    --copy-button-filter-hover: invert(88%) sepia(13%) saturate(558%)
+        hue-rotate(107deg) brightness(95%) contrast(90%);
+    --footnote-highlight: #8fd6b5;
+    --overlay-bg: rgba(4, 10, 8, 0.55);
+
+    --accent: #91d8b6;
+    --accent-hover: #b1e9cd;
+    --accent-contrast: #102119;
+    --accent-soft: #1b2d25;
+    --accent-line: #3c6252;
+    --surface: #16231d;
+    --surface-muted: #1b2a23;
+    --line: #2b3d33;
+    --line-strong: #40564a;
+    --muted: #9aaa9f;
+    --header-bg: rgba(17, 25, 22, 0.89);
+    --selection: #2e5141;
+    --ambient-a: rgba(79, 148, 120, 0.13);
+    --ambient-b: rgba(186, 130, 71, 0.055);
+    --card-shadow: 0 1px 0 rgba(255, 255, 255, 0.025) inset,
+        0 20px 54px rgba(0, 0, 0, 0.16);
+}
+
+html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    line-height: 1.75;
+}
+
+::selection {
+    background: var(--selection);
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Header and primary navigation
+   -------------------------------------------------------------------------- */
+
+#mdbook-menu-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(8px, 2vw, 24px);
+    height: var(--menu-bar-height);
+    box-sizing: border-box;
+    margin: 0 calc(0px - var(--page-padding));
+    padding: 0 clamp(14px, 3vw, 40px);
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--line);
+    -webkit-backdrop-filter: saturate(140%) blur(16px);
+    backdrop-filter: saturate(140%) blur(16px);
+}
+
+.site-leading {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    justify-self: start;
+}
+
+.menu-title {
+    display: none !important;
+}
+
+.site-brand {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    color: var(--fg) !important;
+    text-decoration: none !important;
+    border-radius: 12px;
+}
+
+.site-brand-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 3px;
+}
+
+.site-name {
+    color: var(--fg);
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.025em;
+    white-space: nowrap;
+}
+
+.site-tagline {
+    color: var(--muted);
+    font-family: var(--font-sans);
+    font-size: 8px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.16em;
+    white-space: nowrap;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    justify-self: center;
+    padding: 4px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: 0 5px 18px rgba(49, 65, 55, 0.04);
+}
+
+.site-nav-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    padding: 0 18px;
+    border-radius: 999px;
+    color: var(--muted) !important;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: color 180ms ease, background-color 180ms ease;
+}
+
+.site-nav-link:hover {
+    color: var(--accent) !important;
+    background: var(--accent-soft);
+}
+
+html.site-blog .nav-blog,
+html.site-sound .nav-music,
+html.site-docs .nav-lab {
+    color: var(--accent-contrast) !important;
+    background: var(--accent);
+}
+
+.site-tools {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-self: end;
+}
+
+.site-tools .left-buttons,
+.site-tools .right-buttons {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+}
+
+.site-tools .right-buttons {
+    display: none;
+}
+
+#mdbook-menu-bar .icon-button,
+#mdbook-menu-bar .right-buttons a {
+    display: inline-grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 50%;
+    color: var(--icons);
+    line-height: 1;
+    transition: color 180ms ease, background-color 180ms ease;
+}
+
+#mdbook-menu-bar .icon-button:hover,
+#mdbook-menu-bar .right-buttons a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
+#mdbook-menu-bar .icon-button .fa-svg,
+#mdbook-menu-bar .right-buttons a .fa-svg {
+    display: inline-flex;
+    padding: 0;
+    line-height: 1;
+}
+
+#mdbook-menu-bar .icon-button svg,
+#mdbook-menu-bar .right-buttons a svg {
+    width: 17px;
+    height: 17px;
+}
+
+.site-tools .theme-popup {
+    top: calc(100% + 9px);
+    right: 36px;
+    left: auto !important;
+    min-width: 118px;
+    padding: 5px;
+    border-radius: 12px;
+    box-shadow: 0 14px 38px rgba(26, 42, 34, 0.14);
+    font-size: 13px;
+}
+
+html[dir="rtl"] .site-tools .theme-popup {
+    right: auto;
+    left: 36px !important;
+}
+
+.theme-popup .theme {
+    padding: 6px 14px;
+    border-radius: 8px;
+    line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Page frame and reading typography
+   -------------------------------------------------------------------------- */
+
+#mdbook-page-wrapper {
+    min-height: 100vh;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#mdbook-content {
+    flex: 1;
+    padding: 38px 24px 24px;
+}
+
+.content main {
+    max-width: var(--content-max-width);
+}
+
+.content {
+    color: var(--fg);
+    font-size: 1.65rem;
+}
+
+.content p,
+.content li {
+    line-height: 1.85;
+}
+
+.content a {
+    color: var(--links);
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+}
+
+.content a:hover {
+    color: var(--accent-hover);
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+    color: var(--fg);
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+}
+
+.content h1 {
+    margin: 0 0 24px;
+    font-size: clamp(3.6rem, 5vw, 5.2rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.content h2 {
+    margin-top: 2.2em;
+    font-size: 2.15rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.content h3 {
+    font-size: 1.75rem;
+}
+
+.content h4 {
+    font-size: 1.5rem;
+}
+
+.content blockquote {
+    margin: 1.6em 0;
+    padding: 10px 18px;
+    border-inline-start: 3px solid var(--accent);
+    border-radius: 0 12px 12px 0;
+    background: var(--accent-soft);
+    color: var(--muted);
+}
+
+.content blockquote p {
+    color: inherit;
+    line-height: 1.85;
+}
+
+.content img,
+.content video {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+}
+
+.content pre {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.content :not(pre) > code {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface-muted);
+    padding: 0.1em 0.35em;
+}
+
+.table-wrapper {
+    max-width: 100%;
+    margin: 1.5em 0;
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.table-wrapper table {
+    margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Blog home
+   -------------------------------------------------------------------------- */
+
+html.site-blog .page-wrapper,
+html.site-sound .page-wrapper {
+    background-image:
+        radial-gradient(ellipse at 12% 3%, var(--ambient-a), transparent 31rem),
+        radial-gradient(ellipse at 90% 24%, var(--ambient-b), transparent 28rem);
+    background-repeat: no-repeat;
+}
+
+html.site-blog #mdbook-sidebar,
+html.site-blog #mdbook-sidebar-toggle,
+html.site-sound #mdbook-sidebar,
+html.site-sound #mdbook-sidebar-toggle {
+    display: none;
+}
+
+html.site-blog #mdbook-page-wrapper,
+html.site-sound #mdbook-page-wrapper {
+    margin-inline-start: 0 !important;
+    transform: none !important;
+}
+
+html.site-blog .nav-wrapper,
+html.site-blog .nav-wide-wrapper,
+html.site-sound .nav-wrapper,
+html.site-sound .nav-wide-wrapper {
+    display: none;
+}
+
+html.site-blog #mdbook-content {
+    padding: 0 clamp(18px, 4vw, 40px) 22px;
+}
+
+html.site-blog #mdbook-content main {
+    max-width: 960px;
+}
+
+.home-hero {
+    padding: clamp(56px, 8.5vw, 108px) 0 clamp(44px, 6vw, 72px);
+    border-bottom: 1px solid var(--line);
+}
+
+.hero-kicker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 24px;
+    color: var(--accent);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.22em;
+}
+
+.hero-kicker::before {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+    content: "";
+}
+
+.home-hero h1 {
+    max-width: 850px;
+    margin: 0;
+    color: var(--fg);
+    font-family: var(--font-serif);
+    font-size: clamp(4.1rem, 6.8vw, 7.4rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.05em;
+}
+
+.home-hero h1 .hero-accent {
+    color: var(--accent);
+}
+
+.home-hero h1 .hero-line:last-child {
+    display: block;
+}
+
+.hero-lede {
+    max-width: 610px;
+    margin: 28px 0 0;
+    color: var(--muted);
+    font-size: clamp(15px, 1.6vw, 18px);
+    line-height: 1.95;
+    letter-spacing: 0.02em;
+}
+
+.hero-motto {
+    display: inline-block;
+    margin: 25px 0 0;
+    padding-inline-start: 12px;
+    border-inline-start: 2px solid var(--accent);
+    color: var(--fg);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.2em;
+    opacity: 0.78;
+}
+
+.feed-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 48px 0 26px;
+}
+
+.feed-label {
+    flex: 0 0 auto;
+    color: var(--fg);
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.feed-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+}
+
+.feed-count {
+    flex: 0 0 auto;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.08em;
+}
+
+.post-card {
+    position: relative;
+    box-sizing: border-box;
+    margin: 0 0 26px;
+    padding: clamp(28px, 4.4vw, 48px);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    box-shadow: var(--card-shadow);
+}
+
+.post-card::before {
+    position: absolute;
+    top: 0;
+    left: clamp(28px, 4.4vw, 48px);
+    width: 54px;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: var(--accent);
+    content: "";
+}
+
+.post-tag {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.06em;
+}
+
+.post-card h2 {
+    margin: 24px 0 24px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+    color: var(--fg);
+    font-family: var(--font-serif);
+    font-size: clamp(3.1rem, 4vw, 4.1rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    font-variant-numeric: tabular-nums;
+}
+
+.post-card p {
+    max-width: 790px;
+    margin: 1.05em 0;
+    color: var(--fg);
+    font-size: 16.5px;
+    line-height: 1.95;
+}
+
+.post-card blockquote {
+    max-width: 790px;
+    margin: 25px 0;
+    padding: 11px 17px;
+    font-size: 14.5px;
+    line-height: 1.8;
+}
+
+.post-card blockquote p {
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+/* --------------------------------------------------------------------------
+   Sound and lab section pages
+   -------------------------------------------------------------------------- */
+
+html.site-sound #mdbook-content {
+    padding-top: 52px;
+    padding-inline: clamp(18px, 4vw, 40px);
+}
+
+html.site-sound #mdbook-content main {
+    max-width: 900px;
+}
+
+html.site-docs .content main > h1:first-child,
+html.site-sound .content main > h1:first-child {
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--line);
+}
+
+html.site-docs .content main > h1:first-child::before,
+html.site-sound .content main > h1:first-child::before {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--accent);
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.22em;
+}
+
+html.site-docs .content main > h1:first-child::before {
+    content: "LABORATORY NOTES";
+}
+
+html.site-sound .content main > h1:first-child::before {
+    content: "SOUND & GUITAR";
+}
+
+.section-lede {
+    max-width: 700px;
+    margin: 0 0 32px;
+    color: var(--muted);
+    font-size: 1.7rem;
+    line-height: 1.95;
+}
+
+.section-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 38px 0 14px;
+}
+
+.section-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 220px;
+    box-sizing: border-box;
+    padding: 27px 27px 23px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--surface);
+    color: var(--fg) !important;
+    text-decoration: none !important;
+    box-shadow: var(--card-shadow);
+    transition: transform 200ms ease, border-color 200ms ease;
+}
+
+.section-card:hover {
+    border-color: var(--accent-line);
+    color: var(--fg) !important;
+    text-decoration: none !important;
+    transform: translateY(-3px);
+}
+
+.section-card-number {
+    margin-bottom: 30px;
+    color: var(--accent);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.18em;
+}
+
+.section-card-title {
+    font-family: var(--font-serif);
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.section-card-desc {
+    flex: 1;
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.section-card-arrow {
+    align-self: flex-end;
+    margin-top: 19px;
+    color: var(--accent);
+    font-size: 22px;
+    line-height: 1;
+    transition: transform 200ms ease;
+}
+
+.section-card:hover .section-card-arrow {
+    transform: translateX(4px);
+}
+
+.video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    max-width: 100%;
+    margin: 22px 0 32px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--surface-muted);
+    box-shadow: var(--card-shadow);
+}
+
+.video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+html.site-sound .content blockquote {
+    display: inline-block;
+    margin: 0.8em 0 0;
+    padding: 5px 13px;
+    border-inline-start-width: 2px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+html.site-sound .content subtitle,
+html.site-sound .content strong {
+    color: var(--fg);
+}
+
+/* --------------------------------------------------------------------------
+   Footer and mdBook sidebars
+   -------------------------------------------------------------------------- */
+
+.sidebar {
+    border-inline-end: 1px solid var(--line);
+}
+
+.site-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    width: min(960px, calc(100% - 2 * clamp(18px, 4vw, 40px)));
+    margin: 12px auto 0;
+    padding: 24px 0 30px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+    letter-spacing: 0.06em;
+}
+
+html.site-docs .site-footer {
+    width: min(790px, calc(100% - 48px));
+}
+
+.site-footer-motto {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive adjustments
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 900px) {
+    .site-tagline {
+        display: none;
+    }
+}
+
+@media (max-width: 760px) {
+    :root {
+        --menu-bar-height: 64px;
+        --page-padding: 16px;
+    }
+
+    #mdbook-menu-bar {
+        grid-template-columns: auto 1fr auto;
+        gap: 8px;
+        padding-inline: 14px;
+    }
+
+    .site-name {
+        font-size: 20px;
+    }
+
+    .site-nav {
+        padding: 3px;
+    }
+
+    .site-nav-link {
+        min-height: 32px;
+        padding-inline: 14px;
+        font-size: 12.5px;
+    }
+
+    #mdbook-menu-bar .icon-button,
+    #mdbook-menu-bar .right-buttons a {
+        width: 34px;
+        height: 34px;
+    }
+
+    #mdbook-content {
+        padding: 28px 18px 20px;
+    }
+
+    .content h1 {
+        font-size: clamp(3.2rem, 8vw, 4rem);
+    }
+
+    .section-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section-card {
+        min-height: 0;
+    }
+
+    .section-card-number {
+        margin-bottom: 20px;
+    }
+
+    .feed-heading {
+        margin-top: 36px;
+    }
+
+    .post-card {
+        border-radius: 20px;
+    }
+}
+
+@media (max-width: 560px) {
+    .home-hero h1 .hero-line {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    #mdbook-menu-bar {
+        gap: 6px;
+        padding-inline: 14px;
+    }
+
+    .site-leading {
+        gap: 3px;
+    }
+
+    .site-name {
+        font-size: 18px;
+    }
+
+    html.site-docs .site-brand {
+        display: none;
+    }
+
+    .site-nav {
+        gap: 1px;
+    }
+
+    .site-nav-link {
+        padding-inline: 10px;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+    }
+
+    #mdbook-menu-bar .icon-button {
+        width: 31px;
+        height: 31px;
+    }
+
+    #mdbook-menu-bar .icon-button svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .site-tools .theme-popup {
+        right: 31px;
+    }
+
+    .home-hero {
+        padding-top: 44px;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(3.7rem, 11vw, 4.8rem);
+    }
+
+    .hero-lede {
+        font-size: 15px;
+    }
+
+    .post-card {
+        padding: 28px 22px 24px;
+        border-radius: 18px;
+    }
+
+    .post-card::before {
+        left: 22px;
+    }
+
+    .post-card p {
+        font-size: 15.5px;
+    }
+
+    .site-footer {
+        width: calc(100% - 36px);
+        padding-bottom: 24px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .site-nav-link {
+        padding-inline: 8px;
+        font-size: 11.5px;
+    }
+
+    #mdbook-menu-bar .icon-button {
+        width: 29px;
+        height: 29px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}

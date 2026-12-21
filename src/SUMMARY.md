@@ -1,7 +1,5 @@
 # Summary
 
-- [简介](chapter_1.md)
-
 - [博客](diary/blog.md)
 
 - [声音](music/sound.md)

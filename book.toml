@@ -1,4 +1,11 @@
 [book]
 title = "HelioFun's Blog"
-authors = []
-language = "zh-cn"
+authors = ["HelioFun"]
+language = "zh-CN"
+description = "记录生活、音乐与实验室日常的个人博客。"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-css = ["theme/site.css"]
+additional-js = ["theme/site.js"]
