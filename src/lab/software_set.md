@@ -6,15 +6,15 @@
 
 <div class="section-cards">
   <a class="section-card" href="softwarecont1.html">
-    <span class="section-card-number">01 / SOFTWARE</span>
+    <span class="section-card-number">1 / SOFTWARE</span>
     <span class="section-card-title">软件</span>
-    <span class="section-card-desc">必不可少的软件技能 · Pymol · AlphaFold · RFD4-Proteina</span>
+    <span class="section-card-desc">必不可少的软件技能</span>
     <span class="section-card-arrow" aria-hidden="true">→</span>
   </a>
   <a class="section-card" href="softwarecont2.html">
-    <span class="section-card-number">02 / METHODS</span>
+    <span class="section-card-number">2 / METHODS</span>
     <span class="section-card-title">Methods</span>
-    <span class="section-card-desc">读论文时积累的方法论 · 从头蛋白设计</span>
+    <span class="section-card-desc">读论文时积累的方法论</span>
     <span class="section-card-arrow" aria-hidden="true">→</span>
   </a>
 </div>
