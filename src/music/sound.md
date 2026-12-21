@@ -8,24 +8,6 @@
 
 ## 吉他练习
 
-> 梦开始的地方
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PwHWmu7v7FY" frameborder="0" allowfullscreen></iframe>
 
-<div class="video-frame">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/PwHWmu7v7FY"
-    title="吉他练习：梦开始的地方"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen></iframe>
-</div>
-
-> 第一段完整solo
-
-<div class="video-frame">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/Fgp9NcMNRrs"
-    title="吉他练习：第一段完整 solo"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen></iframe>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Fgp9NcMNRrs" frameborder="0" allowfullscreen></iframe>
