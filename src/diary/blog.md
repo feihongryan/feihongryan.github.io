@@ -1,8 +1,8 @@
 <div class="home-hero">
   <p class="hero-kicker">HELIOFUN / JOURNAL</p>
-  <h1><span class="hero-line">一些记录，</span><span class="hero-line">一些想法，</span><span class="hero-line hero-accent">一些日常。</span></h1>
+  <h1><span class="hero-line">一些记录，</span><span class="hero-line">一些想法，</span><span class="hero-line">一些日常</span></h1>
   <p class="hero-lede">包括音乐上的分享，guitar上的进展，以及实验室里的问题与答案。</p>
-  <p class="hero-motto">UNDERSTAND · APPLY · CREATE</p>
+  <p class="hero-motto">feihong.ryan@wmu.edu.cn</p>
 </div>
 
 <div class="feed-heading">
