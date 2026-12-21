@@ -16,6 +16,6 @@ mdbook serve
 ```bash
 mdbook build
 git add .
-git commit -m "更新文档内容"
+git commit -m "更新内容"
 git push origin main
 ```
