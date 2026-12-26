@@ -1,4 +1,4 @@
-<img class="home-banner" src="/images/home-banner0.png" alt="横幅">
+<img class="home-banner" src="/images/home-banner.jpg" alt="横幅">
 
 <div class="home-hero">
   <p class="hero-motto">HELIOFUN / 个人博客</p>
