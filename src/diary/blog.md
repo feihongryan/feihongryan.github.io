@@ -1,9 +1,10 @@
+<img class="home-banner" src="/images/home-banner0.png" alt="横幅">
+
 <div class="home-hero">
   <p class="hero-motto">HELIOFUN / 个人博客</p>
   <p class="hero-kicker">feihong.ryan@wmu.edu.cn</p>
   <h1><span class="hero-line">一些记录，</span><span class="hero-line">一些想法，</span><span class="hero-line">一些日常。</span></h1>
   <p class="hero-lede">包括音乐上的分享，guitar上的进展，以及实验室里的问题与答案。</p>
-
 </div>
 
 <div class="feed-heading">

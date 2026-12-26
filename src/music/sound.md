@@ -1,3 +1,7 @@
+<img class="home-banner" src="/images/home-banner.jpg" alt="横幅">
+
+---
+
 # 声音
 
 <p class="section-lede">音乐嗜好，以及正在练习的吉他片段。</p>

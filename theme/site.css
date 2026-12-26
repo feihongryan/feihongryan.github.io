@@ -584,6 +584,26 @@ html.site-blog #mdbook-content main {
     max-width: 960px;
 }
 
+/* More specific than the default `.content img` rule so the image can bleed. */
+.content img.home-banner {
+    display: block;
+    box-sizing: border-box;
+    width: 100vw;
+    max-width: none;
+    height: clamp(84px, 12.75vw, 162px);
+    margin: 0 calc(50% - 50vw);
+    object-fit: cover;
+    object-position: center;
+    border: 0;
+    border-radius: 0;
+    background: var(--surface-muted);
+}
+
+/* The banner now occupies the space that used to be the hero's top padding. */
+.home-banner + .home-hero {
+    padding-top: 0;
+}
+
 .home-hero {
     padding: clamp(56px, 8.5vw, 108px) 0 clamp(44px, 6vw, 72px);
     border-bottom: 1px solid var(--line);
